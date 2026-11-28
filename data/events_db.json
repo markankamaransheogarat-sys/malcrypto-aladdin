@@ -1,5 +1,45 @@
 [
   {
+    "id": "rss_CoinDesk_926759039",
+    "timestamp": 1795892771000,
+    "title": "Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization",
+    "source": "CoinDesk",
+    "category": "CRYPTO",
+    "url": "https://www.coindesk.com/business/2026/11/28/latvia-s-central-bank-pushes-back-on-bitcoin-reserve-plans-takes-cautious-line-on-tokenization",
+    "matchedNodes": [
+      "CRYPTO_BTC"
+    ],
+    "surpriseScore": -0.63,
+    "impact": "CRITICAL"
+  },
+  {
+    "id": "rss_CoinDesk_777380679",
+    "timestamp": 1795881714000,
+    "title": "Tether adds $10 million in Bitdeer stock after holding through an 87% drop",
+    "source": "CoinDesk",
+    "category": "CRYPTO",
+    "url": "https://www.coindesk.com/business/2026/11/28/tether-adds-usd10-million-in-bitdeer-stock-after-holding-through-an-87-drop",
+    "matchedNodes": [
+      "ACTOR_TETHER",
+      "INFRA_USDT"
+    ],
+    "surpriseScore": 0,
+    "impact": "HIGH"
+  },
+  {
+    "id": "rss_CoinDesk_56239963",
+    "timestamp": 1795874400000,
+    "title": "Bybit’s $1.4 billion hack postmortem is ready. You won’t get to see it.",
+    "source": "CoinDesk",
+    "category": "CRYPTO",
+    "url": "https://www.coindesk.com/business/2026/11/28/bybit-s-usd1-4-billion-hack-postmortem-is-ready-you-won-t-get-to-see-it",
+    "matchedNodes": [
+      "INFRA_BYBIT"
+    ],
+    "surpriseScore": -0.66,
+    "impact": "CRITICAL"
+  },
+  {
     "id": "rss_Cointelegraph_1925363388",
     "timestamp": 1795872480000,
     "title": "Justin Sun calls for Trump family-linked WLFI token to be delisted",
