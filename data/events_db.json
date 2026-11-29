@@ -1,5 +1,30 @@
 [
   {
+    "id": "rss_Cointelegraph_552022031",
+    "timestamp": 1795948680000,
+    "title": "Pots Money IBS exploit drains $5.71M in USDT on BNB Chain",
+    "source": "Cointelegraph",
+    "category": "CRYPTO",
+    "url": "https://cointelegraph.com/news/pots-money-ibs-exploit-drains-571m-in-usdt-on-bnb-chain?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "matchedNodes": [
+      "INFRA_USDT",
+      "PROTO_BINANCE_CEX"
+    ],
+    "surpriseScore": -0.66,
+    "impact": "CRITICAL"
+  },
+  {
+    "id": "rss_Cointelegraph_1010583031",
+    "timestamp": 1795938900000,
+    "title": "Musk says Google is interested in renting more computing capacity from SpaceX",
+    "source": "Cointelegraph",
+    "category": "CRYPTO",
+    "url": "https://cointelegraph.com/news/musk-says-google-is-interested-in-renting-more-computing-capacity-from-spacex?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "matchedNodes": [],
+    "surpriseScore": 0,
+    "impact": "MEDIUM"
+  },
+  {
     "id": "rss_CoinDesk_926759039",
     "timestamp": 1795892771000,
     "title": "Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization",
