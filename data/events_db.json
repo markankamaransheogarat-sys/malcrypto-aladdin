@@ -1,5 +1,38 @@
 [
   {
+    "id": "rss_Cointelegraph_1120276949",
+    "timestamp": 1795993847000,
+    "title": "Anthropic lattice breakthrough report, K-shaped crypto recovery: Hodler’s Digest",
+    "source": "Cointelegraph",
+    "category": "CRYPTO",
+    "url": "https://cointelegraph.com/magazine/anthropic-lattice-breakthrough-report-but-many-rumors-wrong-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "matchedNodes": [],
+    "surpriseScore": 0,
+    "impact": "MEDIUM"
+  },
+  {
+    "id": "rss_CoinDesk_520027769",
+    "timestamp": 1795991820000,
+    "title": "Russia's crypto pivot shows sanctions work as evasion networks evolve, Latvia FIU says",
+    "source": "CoinDesk",
+    "category": "CRYPTO",
+    "url": "https://www.coindesk.com/policy/2026/11/28/russia-s-crypto-pivot-shows-sanctions-work-as-evasion-networks-evolve-latvia-fiu-says",
+    "matchedNodes": [],
+    "surpriseScore": -0.63,
+    "impact": "CRITICAL"
+  },
+  {
+    "id": "rss_CoinDesk_2122315597",
+    "timestamp": 1795990964000,
+    "title": "Prediction market court moves will take some time: State of Crypto",
+    "source": "CoinDesk",
+    "category": "CRYPTO",
+    "url": "https://www.coindesk.com/policy/2026/11/29/prediction-market-court-moves-will-take-some-time-state-of-crypto",
+    "matchedNodes": [],
+    "surpriseScore": 0,
+    "impact": "MEDIUM"
+  },
+  {
     "id": "rss_CoinDesk_1156750441",
     "timestamp": 1795976825000,
     "title": "Top cryptographers form review group as rumors swirl over AI breakthroughs in encryption",
