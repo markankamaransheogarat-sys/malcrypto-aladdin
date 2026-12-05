@@ -1,5 +1,19 @@
 [
   {
+    "id": "rss_CoinDesk_1059599532",
+    "timestamp": 1796493360000,
+    "title": "Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat",
+    "source": "CoinDesk",
+    "category": "CRYPTO",
+    "url": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat",
+    "matchedNodes": [
+      "CRYPTO_BTC",
+      "NAR_AI_COMPUTE"
+    ],
+    "surpriseScore": 0,
+    "impact": "HIGH"
+  },
+  {
     "id": "rss_CoinDesk_1195085798",
     "timestamp": 1796487048000,
     "title": "Iran restricts bank withdrawals at 8 crypto exchanges as rial weakens against dollar",
