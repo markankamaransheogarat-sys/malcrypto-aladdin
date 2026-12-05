@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "exportedAt": 1796428905490,
+  "exportedAt": 1796456712697,
   "nodes": [
     {
       "id": "ACTOR_HUANG",
@@ -122,8 +122,8 @@
       ],
       "systemicWeight": 0.96,
       "description": "Bellwether of global AI capex cycle and risk-on equity momentum.",
-      "price": 134.0315,
-      "change24hPct": -3.32
+      "price": 138.63,
+      "change24hPct": -7.93
     },
     {
       "id": "EQ_TSMC",
@@ -138,8 +138,8 @@
       ],
       "systemicWeight": 0.85,
       "description": "Sole leading-edge fab for NVIDIA, Apple, and AMD GPUs.",
-      "price": 352.9178,
-      "change24hPct": -1.55
+      "price": 358.47,
+      "change24hPct": -4.67
     },
     {
       "id": "EQ_AMD",
@@ -152,8 +152,8 @@
         "advanced micro devices"
       ],
       "systemicWeight": 0.76,
-      "price": 443,
-      "change24hPct": -1.69
+      "price": 450.63,
+      "change24hPct": -8.12
     },
     {
       "id": "EQ_QQQ",
@@ -182,8 +182,8 @@
         "microstrategy stock"
       ],
       "systemicWeight": 0.8,
-      "price": 63.12,
-      "change24hPct": -1.95
+      "price": 64.375,
+      "change24hPct": -9.28
     },
     {
       "id": "EQ_COIN",
@@ -197,8 +197,8 @@
         "brian armstrong"
       ],
       "systemicWeight": 0.82,
-      "price": 89.6001,
-      "change24hPct": -1.87
+      "price": 91.31,
+      "change24hPct": -6.23
     },
     {
       "id": "MACRO_DXY",
@@ -255,7 +255,7 @@
         "tether"
       ],
       "systemicWeight": 0.96,
-      "price": 0.9981252974999999
+      "price": 0.99853
     },
     {
       "id": "INFRA_USDC",
@@ -268,7 +268,7 @@
         "circle"
       ],
       "systemicWeight": 0.89,
-      "price": 0.99979712
+      "price": 0.9999529770000002
     },
     {
       "id": "INFRA_BINANCE",
@@ -611,6 +611,19 @@
       ],
       "systemicWeight": 0.66,
       "description": "DeFiLlama TVL: $5.51B (CEX)"
+    },
+    {
+      "id": "PROTO_ETHENA_USDE",
+      "label": "Ethena USDe (ENA)",
+      "ticker": "ENA",
+      "tier": "INFRA_STABLE",
+      "sector": "Basis Trading",
+      "aliases": [
+        "ethena usde",
+        "ena"
+      ],
+      "systemicWeight": 0.65,
+      "description": "DeFiLlama TVL: $4.65B (Basis Trading)"
     }
   ],
   "edges": [
@@ -1423,6 +1436,21 @@
       "validFrom": 1794605707598,
       "validTo": null,
       "evidence": "DeFiLlama TVL $5.51B"
+    },
+    {
+      "id": "CRYPTO_ETH__COLLATERAL_LINK__PROTO_ETHENA_USDE",
+      "source": "CRYPTO_ETH",
+      "target": "PROTO_ETHENA_USDE",
+      "relation": "COLLATERAL_LINK",
+      "weight": 0.65,
+      "stressWeight": 0.85,
+      "lagMinutes": 10,
+      "polarity": 1,
+      "confidence": 0.72,
+      "origin": "SKELETON",
+      "validFrom": 1796456712554,
+      "validTo": null,
+      "evidence": "DeFiLlama TVL $4.65B"
     }
   ]
 }

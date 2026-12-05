@@ -1,5 +1,31 @@
 [
   {
+    "id": "rss_CoinDesk_1657856104",
+    "timestamp": 1796436669000,
+    "title": "Bitcoin falls below $42,000, leaving leveraged traders and bitcoin-backed borrowers exposed",
+    "source": "CoinDesk",
+    "category": "CRYPTO",
+    "url": "https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed",
+    "matchedNodes": [
+      "CRYPTO_BTC"
+    ],
+    "surpriseScore": 0,
+    "impact": "HIGH"
+  },
+  {
+    "id": "rss_CoinDesk_796162140",
+    "timestamp": 1796434383000,
+    "title": "Margin calls are going out across the industry as bitcoin nosedives, Maple Finance says",
+    "source": "CoinDesk",
+    "category": "CRYPTO",
+    "url": "https://www.coindesk.com/business/2026/12/04/margin-calls-are-going-out-across-the-industry-as-bitcoin-nosedives-maple-finance-says",
+    "matchedNodes": [
+      "CRYPTO_BTC"
+    ],
+    "surpriseScore": 0,
+    "impact": "HIGH"
+  },
+  {
     "id": "sec_NVDA_NT 10-Q@2026-12-04",
     "timestamp": 1796428905498,
     "title": "SEC EDGAR: NVDA — 4 инсайдерских форм Form 4/144 за 30д (последняя: NT 10-Q@2026-12-04)",
