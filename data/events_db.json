@@ -1,5 +1,193 @@
 [
   {
+    "id": "sec_NVDA_NT 10-Q@2026-12-04",
+    "timestamp": 1796428905498,
+    "title": "SEC EDGAR: NVDA — 4 инсайдерских форм Form 4/144 за 30д (последняя: NT 10-Q@2026-12-04)",
+    "source": "SEC EDGAR",
+    "category": "INSIDER",
+    "matchedNodes": [
+      "EQ_NVDA"
+    ],
+    "surpriseScore": 0.1,
+    "impact": "MEDIUM"
+  },
+  {
+    "id": "sec_MSTR_SCHEDULE 13G@2026-12-04",
+    "timestamp": 1796428905498,
+    "title": "SEC EDGAR: MSTR — 1 инсайдерских форм Form 4/144 за 30д (последняя: SCHEDULE 13G@2026-12-04)",
+    "source": "SEC EDGAR",
+    "category": "INSIDER",
+    "matchedNodes": [
+      "EQ_MSTR"
+    ],
+    "surpriseScore": 0.1,
+    "impact": "MEDIUM"
+  },
+  {
+    "id": "rss_Federal Reserve_610516275",
+    "timestamp": 1796428900226,
+    "title": "Federal Reserve Board announces approval of application by First Bancorp",
+    "source": "Federal Reserve",
+    "category": "MACRO",
+    "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
+    "matchedNodes": [
+      "ACTOR_POWELL"
+    ],
+    "surpriseScore": 0.02,
+    "impact": "HIGH"
+  },
+  {
+    "id": "rss_CoinDesk_258095666",
+    "timestamp": 1796428774000,
+    "title": "Custody firm Anchorage says it was never Trump Media's bitcoin custodian, despite SEC filings",
+    "source": "CoinDesk",
+    "category": "CRYPTO",
+    "url": "https://www.coindesk.com/markets/2026/12/04/custody-firm-anchorage-says-it-was-never-trump-media-s-bitcoin-custodian-despite-sec-filings",
+    "matchedNodes": [
+      "ACTOR_SEC",
+      "CRYPTO_BTC"
+    ],
+    "surpriseScore": 0,
+    "impact": "HIGH"
+  },
+  {
+    "id": "rss_CoinDesk_1267998242",
+    "timestamp": 1796428300000,
+    "title": "Trump Media reportedly hit by margin call on bitcoin-backed $200 million loan",
+    "source": "CoinDesk",
+    "category": "CRYPTO",
+    "url": "https://www.coindesk.com/markets/2026/12/04/trump-media-hit-reportedly-hit-by-margin-call-on-bitcoin-backed-usd200-million-loan",
+    "matchedNodes": [
+      "CRYPTO_BTC"
+    ],
+    "surpriseScore": 0,
+    "impact": "HIGH"
+  },
+  {
+    "id": "rss_CoinDesk_1515258492",
+    "timestamp": 1796425702000,
+    "title": "Kraken parent Payward clears key hurdle to become U.S. crypto trust bank",
+    "source": "CoinDesk",
+    "category": "CRYPTO",
+    "url": "https://www.coindesk.com/policy/2026/12/04/kraken-parent-payward-clears-key-hurdle-to-become-u-s-crypto-trust-bank",
+    "matchedNodes": [],
+    "surpriseScore": -0.63,
+    "impact": "CRITICAL"
+  },
+  {
+    "id": "rss_Cointelegraph_1232980680",
+    "timestamp": 1796424366000,
+    "title": "Why Metaplanet might sell Bitcoin to buy back its stock",
+    "source": "Cointelegraph",
+    "category": "CRYPTO",
+    "url": "https://cointelegraph.com/news/why-metaplanet-might-sell-bitcoin-to-buy-back-its-stock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "matchedNodes": [
+      "CRYPTO_BTC"
+    ],
+    "surpriseScore": 0,
+    "impact": "HIGH"
+  },
+  {
+    "id": "rss_Cointelegraph_32060427",
+    "timestamp": 1796420913000,
+    "title": "FinCEN delays MEXC transfer ban by 30 days as exchange seeks resolution",
+    "source": "Cointelegraph",
+    "category": "CRYPTO",
+    "url": "https://cointelegraph.com/news/fincen-delays-mexc-transfer-ban-30-days-exchange-seeks-resolution?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "matchedNodes": [],
+    "surpriseScore": -0.63,
+    "impact": "CRITICAL"
+  },
+  {
+    "id": "rss_Cointelegraph_752031165",
+    "timestamp": 1796419132000,
+    "title": "Binance warns Chrome flaw could expose Android users’ saved passwords",
+    "source": "Cointelegraph",
+    "category": "CRYPTO",
+    "url": "https://cointelegraph.com/news/binance-warns-chrome-flaw-could-expose-android-users-saved-passwords?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "matchedNodes": [
+      "INFRA_BINANCE"
+    ],
+    "surpriseScore": 0,
+    "impact": "HIGH"
+  },
+  {
+    "id": "rss_Cointelegraph_716936989",
+    "timestamp": 1796416785000,
+    "title": "‘Memecoins had to walk’ so tokenized RWAs could run: Solana exec",
+    "source": "Cointelegraph",
+    "category": "CRYPTO",
+    "url": "https://cointelegraph.com/interview/memecoins-had-to-walk-so-tokenized-rwas-could-run-solana-exec?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "matchedNodes": [
+      "CRYPTO_SOL"
+    ],
+    "surpriseScore": 0,
+    "impact": "HIGH"
+  },
+  {
+    "id": "rss_CoinDesk_734445953",
+    "timestamp": 1796415760000,
+    "title": "Bitcoin’s plunge raises liquidation risk for Trump Media’s $200 million loan",
+    "source": "CoinDesk",
+    "category": "CRYPTO",
+    "url": "https://www.coindesk.com/markets/2026/12/04/bitcoin-s-plunge-raises-liquidation-risk-for-trump-media-s-usd200-million-loan",
+    "matchedNodes": [
+      "CRYPTO_BTC"
+    ],
+    "surpriseScore": -0.76,
+    "impact": "CRITICAL"
+  },
+  {
+    "id": "rss_Cointelegraph_639245399",
+    "timestamp": 1796415303000,
+    "title": "Bitcoin exchange inflows reach highest level since FTX collapse",
+    "source": "Cointelegraph",
+    "category": "CRYPTO",
+    "url": "https://cointelegraph.com/news/bitcoin-exchange-inflows-hit-four-year-high-investor-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "matchedNodes": [
+      "CRYPTO_BTC"
+    ],
+    "surpriseScore": 0.16,
+    "impact": "HIGH"
+  },
+  {
+    "id": "rss_Cointelegraph_26728865",
+    "timestamp": 1796413930000,
+    "title": "Token Terminal to acquire Artemis’ crypto data business",
+    "source": "Cointelegraph",
+    "category": "CRYPTO",
+    "url": "https://cointelegraph.com/news/token-terminal-acquire-artemis-crypto-data-business?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "matchedNodes": [],
+    "surpriseScore": 0,
+    "impact": "MEDIUM"
+  },
+  {
+    "id": "rss_Cointelegraph_560385082",
+    "timestamp": 1796406529000,
+    "title": "CFTC sets out public-interest test for prediction markets",
+    "source": "Cointelegraph",
+    "category": "CRYPTO",
+    "url": "https://cointelegraph.com/news/cftc-public-interest-test-prediction-markets-rules?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "matchedNodes": [
+      "ACTOR_SEC"
+    ],
+    "surpriseScore": 0,
+    "impact": "HIGH"
+  },
+  {
+    "id": "rss_Cointelegraph_1278340792",
+    "timestamp": 1796404737000,
+    "title": "US economy loses 6,000 jobs in November ahead of Fed rate decision",
+    "source": "Cointelegraph",
+    "category": "CRYPTO",
+    "url": "https://cointelegraph.com/news/us-economy-loses-6000-jobs-november-fed-rate-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "matchedNodes": [
+      "ACTOR_POWELL"
+    ],
+    "surpriseScore": 0,
+    "impact": "HIGH"
+  },
+  {
     "id": "rss_CoinDesk_952225416",
     "timestamp": 1796404264000,
     "title": "U.S. CFTC issues prediction markets rule to ensure trades are in public interest",
@@ -24,6 +212,19 @@
       "CRYPTO_BTC"
     ],
     "surpriseScore": -0.6,
+    "impact": "CRITICAL"
+  },
+  {
+    "id": "rss_CoinDesk_1580518895",
+    "timestamp": 1796402407000,
+    "title": "Bitcoin adds to plunge, falling under $46,000 for first time in nearly three years",
+    "source": "CoinDesk",
+    "category": "CRYPTO",
+    "url": "https://www.coindesk.com/markets/2026/12/04/bitcoin-adds-to-plunge-falling-under-usd50-000-for-first-time-in-nearly-three-years",
+    "matchedNodes": [
+      "CRYPTO_BTC"
+    ],
+    "surpriseScore": -0.63,
     "impact": "CRITICAL"
   },
   {
@@ -153,6 +354,19 @@
     "id": "rss_CoinDesk_1412281815",
     "timestamp": 1796382012000,
     "title": "Live updates: Bitcoin holds near multi-year lows as quantum threat remains in focus",
+    "source": "CoinDesk",
+    "category": "CRYPTO",
+    "url": "https://www.coindesk.com/tech/2026/12/04/live-news-bitcoin-tests-usd50-000-as-openai-revenue-report-sparks-global-tech-selloff",
+    "matchedNodes": [
+      "CRYPTO_BTC"
+    ],
+    "surpriseScore": 0,
+    "impact": "HIGH"
+  },
+  {
+    "id": "rss_CoinDesk_1774503034",
+    "timestamp": 1796382012000,
+    "title": "Live updates: No bottom in sight as bitcoin falls below $50,000, then $49,000",
     "source": "CoinDesk",
     "category": "CRYPTO",
     "url": "https://www.coindesk.com/tech/2026/12/04/live-news-bitcoin-tests-usd50-000-as-openai-revenue-report-sparks-global-tech-selloff",
