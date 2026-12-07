@@ -1,5 +1,38 @@
 [
   {
+    "id": "rss_Cointelegraph_1788164897",
+    "timestamp": 1796605020000,
+    "title": "NSA mulls restrictions on AI-powered cryptography research: Reuters",
+    "source": "Cointelegraph",
+    "category": "CRYPTO",
+    "url": "https://cointelegraph.com/news/nsa-mulls-restrictions-on-ai-powered-cryptography-research-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "matchedNodes": [],
+    "surpriseScore": -0.62,
+    "impact": "CRITICAL"
+  },
+  {
+    "id": "rss_Cointelegraph_1971503938",
+    "timestamp": 1796600971000,
+    "title": "Cryptography behind Tornado Cash can ‘no longer be trusted,’ EF says",
+    "source": "Cointelegraph",
+    "category": "CRYPTO",
+    "url": "https://cointelegraph.com/news/cryptography-behind-tornado-cash-can-no-longer-be-trusted-ef-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "matchedNodes": [],
+    "surpriseScore": 0,
+    "impact": "MEDIUM"
+  },
+  {
+    "id": "rss_Cointelegraph_378797993",
+    "timestamp": 1796599098000,
+    "title": "Crypto fights back! Did AI find a secret NSA backdoor? Hodler’s Digest",
+    "source": "Cointelegraph",
+    "category": "CRYPTO",
+    "url": "https://cointelegraph.com/magazine/crypto-fights-back-did-ai-find-a-secret-nsa-backdoor-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "matchedNodes": [],
+    "surpriseScore": 0,
+    "impact": "MEDIUM"
+  },
+  {
     "id": "rss_CoinDesk_1287375676",
     "timestamp": 1796585400000,
     "title": "Unpacking the way AI threats to cryptography were disclosed: State of Crypto",

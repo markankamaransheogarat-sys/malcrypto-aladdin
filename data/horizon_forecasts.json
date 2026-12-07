@@ -648,5 +648,15 @@
     "p90Price": 72782,
     "probUpPct": 33,
     "probDownPct": 27
+  },
+  {
+    "id": "hz24_1796610060379",
+    "timestamp": 1796610060379,
+    "startPrice": 68340,
+    "p10Price": 64720,
+    "p50Price": 68575,
+    "p90Price": 72430,
+    "probUpPct": 31,
+    "probDownPct": 26
   }
 ]
