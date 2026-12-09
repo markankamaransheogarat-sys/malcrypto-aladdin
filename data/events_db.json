@@ -1,5 +1,158 @@
 [
   {
+    "id": "rss_CoinDesk_477007698",
+    "timestamp": 1796800920000,
+    "title": "Ethereum Foundation enters 'war mode' to protect network against quantum and AI attacks",
+    "source": "CoinDesk",
+    "category": "CRYPTO",
+    "url": "https://www.coindesk.com/tech/2026/12/09/ethereum-foundation-enters-war-mode-to-protect-network-against-quantum-and-ai-attacks",
+    "matchedNodes": [
+      "CRYPTO_ETH"
+    ],
+    "surpriseScore": 0,
+    "impact": "HIGH"
+  },
+  {
+    "id": "rss_CoinDesk_1877220504",
+    "timestamp": 1796800191000,
+    "title": "A 2009 miner moved 19,300 bitcoin, and not a single coin went to an exchange",
+    "source": "CoinDesk",
+    "category": "CRYPTO",
+    "url": "https://www.coindesk.com/markets/2026/12/09/a-2009-miner-moved-19-300-bitcoin-and-not-a-single-coin-went-to-an-exchange",
+    "matchedNodes": [
+      "CRYPTO_BTC"
+    ],
+    "surpriseScore": 0,
+    "impact": "HIGH"
+  },
+  {
+    "id": "rss_CoinDesk_435926977",
+    "timestamp": 1796799225000,
+    "title": "Senate military bill bans troops and spies from trading classified info on prediction markets, includes sports in definition",
+    "source": "CoinDesk",
+    "category": "CRYPTO",
+    "url": "https://www.coindesk.com/policy/2026/12/09/u-s-military-bill-bars-soldiers-from-using-classified-information-to-trade-on-prediction-markets-includes-sports-in-definition",
+    "matchedNodes": [],
+    "surpriseScore": -0.63,
+    "impact": "CRITICAL"
+  },
+  {
+    "id": "rss_Cointelegraph_840136855",
+    "timestamp": 1796795047000,
+    "title": "Ethereum’s post-quantum testnet hums along 18 hours after launch",
+    "source": "Cointelegraph",
+    "category": "CRYPTO",
+    "url": "https://cointelegraph.com/news/ethereums-post-quantum-testnet-hums-along-for-18-hours-and-counting?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "matchedNodes": [
+      "CRYPTO_ETH"
+    ],
+    "surpriseScore": 0,
+    "impact": "HIGH"
+  },
+  {
+    "id": "rss_CoinDesk_1222592382",
+    "timestamp": 1796793370000,
+    "title": "Crypto trading firm Amber Group is looking for a buyer ‘well below’ previous valuation",
+    "source": "CoinDesk",
+    "category": "CRYPTO",
+    "url": "https://www.coindesk.com/business/2026/12/09/crypto-trading-firm-amber-group-looking-for-a-buyer-at-well-below-previous-valuation",
+    "matchedNodes": [],
+    "surpriseScore": 0,
+    "impact": "MEDIUM"
+  },
+  {
+    "id": "rss_CoinDesk_1710410393",
+    "timestamp": 1796791353000,
+    "title": "Zcash's quantum-safe signatures go live on testnet after 99.95% vote in favor",
+    "source": "CoinDesk",
+    "category": "CRYPTO",
+    "url": "https://www.coindesk.com/markets/2026/12/09/zcash-s-quantum-safe-signatures-go-live-on-testnet-after-99-95-vote-in-favor",
+    "matchedNodes": [],
+    "surpriseScore": 0,
+    "impact": "MEDIUM"
+  },
+  {
+    "id": "rss_CoinDesk_151925098",
+    "timestamp": 1796790333000,
+    "title": "Anthropic’s Claude can no longer be used to break widely used encryption",
+    "source": "CoinDesk",
+    "category": "CRYPTO",
+    "url": "https://www.coindesk.com/tech/2026/12/09/anthropic-s-claude-can-no-longer-be-used-to-break-widely-used-encryption",
+    "matchedNodes": [],
+    "surpriseScore": 0,
+    "impact": "MEDIUM"
+  },
+  {
+    "id": "rss_CoinDesk_1810481996",
+    "timestamp": 1796789643000,
+    "title": "How a 50 BTC transfer sparked a dispute over Polymarket's $21 million 'Satoshi moves bitcoin' bet",
+    "source": "CoinDesk",
+    "category": "CRYPTO",
+    "url": "https://www.coindesk.com/markets/2026/12/09/how-a-50-btc-transfer-sparked-a-dispute-over-polymarket-s-usd21-million-satoshi-moves-bitcoin-bet",
+    "matchedNodes": [
+      "CRYPTO_BTC"
+    ],
+    "surpriseScore": 0,
+    "impact": "HIGH"
+  },
+  {
+    "id": "rss_Cointelegraph_905160726",
+    "timestamp": 1796786441000,
+    "title": "Megaport confirms 5 Latitude.sh servers breached amid crypto theft claims",
+    "source": "Cointelegraph",
+    "category": "CRYPTO",
+    "url": "https://cointelegraph.com/news/megaport-confirms-5-latitudesh-servers-compromised-amid-crypto-theft-reports?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "matchedNodes": [],
+    "surpriseScore": 0,
+    "impact": "MEDIUM"
+  },
+  {
+    "id": "rss_CoinDesk_591965825",
+    "timestamp": 1796782622000,
+    "title": "U.S. derivatives agency aims to shield blockchain developers with pending proposal",
+    "source": "CoinDesk",
+    "category": "CRYPTO",
+    "url": "https://www.coindesk.com/policy/2026/12/08/u-s-derivatives-agency-aims-to-shield-blockchain-developers-with-pending-proposal",
+    "matchedNodes": [],
+    "surpriseScore": 0,
+    "impact": "MEDIUM"
+  },
+  {
+    "id": "rss_Cointelegraph_1409349446",
+    "timestamp": 1796779651000,
+    "title": "Anthropic restricts frontier AI models from code-breaking research",
+    "source": "Cointelegraph",
+    "category": "CRYPTO",
+    "url": "https://cointelegraph.com/news/claudes-frontier-ai-models-now-restricted-from-code-breaking-research?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "matchedNodes": [],
+    "surpriseScore": 0,
+    "impact": "MEDIUM"
+  },
+  {
+    "id": "rss_CoinDesk_263191367",
+    "timestamp": 1796773216000,
+    "title": "Wall Street heavyweight Broadridge tokenizes its own stock as it builds out blockchain business",
+    "source": "CoinDesk",
+    "category": "CRYPTO",
+    "url": "https://www.coindesk.com/business/2026/12/08/wall-street-heavyweight-broadridge-tokenizes-its-own-stock-as-it-builds-out-blockchain-business",
+    "matchedNodes": [],
+    "surpriseScore": 0,
+    "impact": "MEDIUM"
+  },
+  {
+    "id": "rss_Cointelegraph_552915193",
+    "timestamp": 1796772903000,
+    "title": "GameStop empties Bitcoin holdings less than 18 months after first buy",
+    "source": "Cointelegraph",
+    "category": "CRYPTO",
+    "url": "https://cointelegraph.com/news/gamestop-empties-bitcoin-holdings-less-than-18-months-after-first-buy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "matchedNodes": [
+      "CRYPTO_BTC"
+    ],
+    "surpriseScore": 0,
+    "impact": "HIGH"
+  },
+  {
     "id": "rss_CoinDesk_2042969659",
     "timestamp": 1796770256000,
     "title": "GameStop exits its entire bitcoin position at nearly 20% below purchase price",
@@ -16,6 +169,17 @@
     "id": "rss_Cointelegraph_779295698",
     "timestamp": 1796764753000,
     "title": "Nexo eyes two crypto exchange deals before year-end as funding tightens",
+    "source": "Cointelegraph",
+    "category": "CRYPTO",
+    "url": "https://cointelegraph.com/news/nexo-two-crypto-exchange-deals-year-end-2026-funding-tightens?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "matchedNodes": [],
+    "surpriseScore": 0,
+    "impact": "MEDIUM"
+  },
+  {
+    "id": "rss_Cointelegraph_1692123960",
+    "timestamp": 1796764753000,
+    "title": "Nexo eyes 2 crypto exchange deals before year-end as funding tightens",
     "source": "Cointelegraph",
     "category": "CRYPTO",
     "url": "https://cointelegraph.com/news/nexo-two-crypto-exchange-deals-year-end-2026-funding-tightens?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
