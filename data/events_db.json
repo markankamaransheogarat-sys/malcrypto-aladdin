@@ -1,5 +1,76 @@
 [
   {
+    "id": "sec_NVDA_4@2026-12-11",
+    "timestamp": 1797074728344,
+    "title": "SEC EDGAR: NVDA — 16 инсайдерских форм Form 4/144 за 30д (последняя: 4@2026-12-11)",
+    "source": "SEC EDGAR",
+    "category": "INSIDER",
+    "matchedNodes": [
+      "EQ_NVDA"
+    ],
+    "surpriseScore": -0.35,
+    "impact": "HIGH"
+  },
+  {
+    "id": "rss_Cointelegraph_136966290",
+    "timestamp": 1797066780000,
+    "title": "Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report",
+    "source": "Cointelegraph",
+    "category": "CRYPTO",
+    "url": "https://cointelegraph.com/news/scaramucci-says-bitcoin-price-may-drop-into-the-low-30000-range-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "matchedNodes": [
+      "CRYPTO_BTC"
+    ],
+    "surpriseScore": 0,
+    "impact": "HIGH"
+  },
+  {
+    "id": "rss_Cointelegraph_1949245392",
+    "timestamp": 1797057840000,
+    "title": "ECB considering adaptable digital euro protected by ‘cryptoagility,’ report says",
+    "source": "Cointelegraph",
+    "category": "CRYPTO",
+    "url": "https://cointelegraph.com/news/ecb-considering-adaptable-digital-euro-protected-by-cryptoagility-report-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "matchedNodes": [],
+    "surpriseScore": 0,
+    "impact": "MEDIUM"
+  },
+  {
+    "id": "rss_CoinDesk_1546960562",
+    "timestamp": 1797032281000,
+    "title": "After AI ate the seed funding, crypto venture faces 2027 reckoning",
+    "source": "CoinDesk",
+    "category": "CRYPTO",
+    "url": "https://www.coindesk.com/business/2026/12/11/after-ai-ate-the-seed-funding-crypto-venture-faces-2027-reckoning",
+    "matchedNodes": [],
+    "surpriseScore": 0,
+    "impact": "MEDIUM"
+  },
+  {
+    "id": "rss_Cointelegraph_213716075",
+    "timestamp": 1797025945000,
+    "title": "US lawmaker moves to block CFTC’s prediction market framework",
+    "source": "Cointelegraph",
+    "category": "CRYPTO",
+    "url": "https://cointelegraph.com/news/us-lawmaker-seeks-overturn-cftcs-new-prediction-market-rule?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "matchedNodes": [
+      "ACTOR_SEC"
+    ],
+    "surpriseScore": 0,
+    "impact": "HIGH"
+  },
+  {
+    "id": "rss_Cointelegraph_810929886",
+    "timestamp": 1797024758000,
+    "title": "Mesh expands into Brazil with Aurex acquisition, tapping Pix payment network",
+    "source": "Cointelegraph",
+    "category": "CRYPTO",
+    "url": "https://cointelegraph.com/news/mesh-brazil-aurex-acquisition-pix-payment-network?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "matchedNodes": [],
+    "surpriseScore": 0,
+    "impact": "MEDIUM"
+  },
+  {
     "id": "rss_Federal Reserve_1706242833",
     "timestamp": 1797024481901,
     "title": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
