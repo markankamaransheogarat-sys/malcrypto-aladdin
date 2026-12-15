@@ -1,5 +1,337 @@
 [
   {
+    "id": "sec_NVDA_144@2026-12-14",
+    "timestamp": 1797306182889,
+    "title": "SEC EDGAR: NVDA — 17 инсайдерских форм Form 4/144 за 30д (последняя: 144@2026-12-14)",
+    "source": "SEC EDGAR",
+    "category": "INSIDER",
+    "matchedNodes": [
+      "EQ_NVDA"
+    ],
+    "surpriseScore": -0.35,
+    "impact": "HIGH"
+  },
+  {
+    "id": "rss_Cointelegraph_688291012",
+    "timestamp": 1797298987000,
+    "title": "US states sue to block CFTC’s new prediction market rule",
+    "source": "Cointelegraph",
+    "category": "CRYPTO",
+    "url": "https://cointelegraph.com/news/coalition-of-24-us-states-sue-to-block-cftcs-new-prediction-market-rule?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "matchedNodes": [
+      "ACTOR_SEC"
+    ],
+    "surpriseScore": 0,
+    "impact": "HIGH"
+  },
+  {
+    "id": "rss_Cointelegraph_415114440",
+    "timestamp": 1797291542000,
+    "title": "Trezor says more data leaked from Skladon, affecting 114K customers",
+    "source": "Cointelegraph",
+    "category": "CRYPTO",
+    "url": "https://cointelegraph.com/news/trezor-says-more-data-leaked-from-skladon-affecting-114k-customers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "matchedNodes": [],
+    "surpriseScore": 0,
+    "impact": "MEDIUM"
+  },
+  {
+    "id": "rss_CoinDesk_674124930",
+    "timestamp": 1797289996000,
+    "title": "Twenty-four U.S. states sue CFTC over prediction markets 'public interest' rule",
+    "source": "CoinDesk",
+    "category": "CRYPTO",
+    "url": "https://www.coindesk.com/policy/2026/12/14/twenty-four-u-s-states-sue-cftc-over-prediction-markets-public-interest-rule",
+    "matchedNodes": [
+      "ACTOR_SEC"
+    ],
+    "surpriseScore": 0,
+    "impact": "HIGH"
+  },
+  {
+    "id": "rss_Cointelegraph_1277458427",
+    "timestamp": 1797287365000,
+    "title": "Massachusetts top court upholds ban on Kalshi sports contracts",
+    "source": "Cointelegraph",
+    "category": "CRYPTO",
+    "url": "https://cointelegraph.com/news/massachusetts-top-court-upholds-ban-kalshi-sports-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "matchedNodes": [],
+    "surpriseScore": -0.63,
+    "impact": "CRITICAL"
+  },
+  {
+    "id": "rss_Cointelegraph_558701093",
+    "timestamp": 1797285101000,
+    "title": "US regulator kicks off stablecoin licensing under new federal rules",
+    "source": "Cointelegraph",
+    "category": "CRYPTO",
+    "url": "https://cointelegraph.com/news/us-regulator-occ-genius-act-stablecoin-licensing-new-rules?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "matchedNodes": [],
+    "surpriseScore": 0,
+    "impact": "MEDIUM"
+  },
+  {
+    "id": "rss_Cointelegraph_1528793781",
+    "timestamp": 1797283626000,
+    "title": "US disrupts Akira ransomware network following $3M USDT seizure",
+    "source": "Cointelegraph",
+    "category": "CRYPTO",
+    "url": "https://cointelegraph.com/news/us-3m-usdt-seizure-crackdown-400m-ransomware-network?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "matchedNodes": [
+      "INFRA_USDT"
+    ],
+    "surpriseScore": 0,
+    "impact": "HIGH"
+  },
+  {
+    "id": "rss_Cointelegraph_2012240732",
+    "timestamp": 1797278937000,
+    "title": "Etherscan discloses server breach linked to Microsoft vulnerabilities",
+    "source": "Cointelegraph",
+    "category": "CRYPTO",
+    "url": "https://cointelegraph.com/news/etherscan-server-breach-linked-microsoft-vulnerabilities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "matchedNodes": [],
+    "surpriseScore": 0,
+    "impact": "MEDIUM"
+  },
+  {
+    "id": "rss_Cointelegraph_1226701904",
+    "timestamp": 1797272299000,
+    "title": "Drift’s $150M recovery plan falls apart as successor exchange shuts down",
+    "source": "Cointelegraph",
+    "category": "CRYPTO",
+    "url": "https://cointelegraph.com/news/drifts-recovery-plan-falls-apart-successor-exchange-velocity-shuts-down?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "matchedNodes": [],
+    "surpriseScore": 0,
+    "impact": "MEDIUM"
+  },
+  {
+    "id": "rss_CoinDesk_209725208",
+    "timestamp": 1797271200000,
+    "title": "U.S. application window opens for stablecoin issuers, and OCC urges rapid action",
+    "source": "CoinDesk",
+    "category": "CRYPTO",
+    "url": "https://www.coindesk.com/policy/2026/12/14/u-s-application-window-opens-for-stablecoin-issuers-and-occ-urges-rapid-action",
+    "matchedNodes": [],
+    "surpriseScore": 0,
+    "impact": "MEDIUM"
+  },
+  {
+    "id": "rss_Cointelegraph_587630449",
+    "timestamp": 1797269262000,
+    "title": "Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks",
+    "source": "Cointelegraph",
+    "category": "CRYPTO",
+    "url": "https://cointelegraph.com/markets/bitcoin-hovers-47k-crypto-markets-fall-despite-wall-street-gains?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "matchedNodes": [
+      "CRYPTO_BTC"
+    ],
+    "surpriseScore": 0,
+    "impact": "HIGH"
+  },
+  {
+    "id": "rss_CoinDesk_1234393496",
+    "timestamp": 1797266707000,
+    "title": "Massachusetts' top court re-opens door for state to halt Kalshi sports betting",
+    "source": "CoinDesk",
+    "category": "CRYPTO",
+    "url": "https://www.coindesk.com/policy/2026/12/14/massachusetts-top-court-re-opens-door-for-state-to-halt-kalshi-sports-betting",
+    "matchedNodes": [],
+    "surpriseScore": 0,
+    "impact": "MEDIUM"
+  },
+  {
+    "id": "rss_CoinDesk_1950660197",
+    "timestamp": 1797265988000,
+    "title": "In the age of AI, cryptography cannot stand still",
+    "source": "CoinDesk",
+    "category": "CRYPTO",
+    "url": "https://www.coindesk.com/opinion/2026/12/14/in-the-age-of-ai-cryptography-cannot-stand-still",
+    "matchedNodes": [],
+    "surpriseScore": 0,
+    "impact": "MEDIUM"
+  },
+  {
+    "id": "rss_CoinDesk_819644798",
+    "timestamp": 1797260986000,
+    "title": "Bitcoin has bounced from its lows, but history suggests the recovery could take months",
+    "source": "CoinDesk",
+    "category": "CRYPTO",
+    "url": "https://www.coindesk.com/markets/2026/12/10/bitcoin-has-bounced-from-its-lows-but-history-suggests-the-recovery-could-take-months",
+    "matchedNodes": [
+      "CRYPTO_BTC"
+    ],
+    "surpriseScore": 0,
+    "impact": "HIGH"
+  },
+  {
+    "id": "rss_CoinDesk_525073357",
+    "timestamp": 1797256800000,
+    "title": "Crypto’s tough IPO market could push more firms to sell in 2027, investment bank Houlihan Lokey says",
+    "source": "CoinDesk",
+    "category": "CRYPTO",
+    "url": "https://www.coindesk.com/business/2026/12/14/crypto-s-tough-ipo-market-could-push-more-firms-to-sell-in-2027-houlihan-lokey-says",
+    "matchedNodes": [],
+    "surpriseScore": -0.63,
+    "impact": "CRITICAL"
+  },
+  {
+    "id": "rss_Cointelegraph_1217359397",
+    "timestamp": 1797254574000,
+    "title": "Strategy buys 500 Bitcoin, raises preferred stock buyback limit to $5B",
+    "source": "Cointelegraph",
+    "category": "CRYPTO",
+    "url": "https://cointelegraph.com/news/strategy-500-bitcoin-buy-buyback-program-5-billion?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "matchedNodes": [
+      "CRYPTO_BTC"
+    ],
+    "surpriseScore": 0,
+    "impact": "HIGH"
+  },
+  {
+    "id": "rss_Cointelegraph_409073209",
+    "timestamp": 1797253203000,
+    "title": "UK launches inquiry into stablecoins, digital pound and tokenization",
+    "source": "Cointelegraph",
+    "category": "CRYPTO",
+    "url": "https://cointelegraph.com/news/uk-inquiry-stablecoins-britcoin-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "matchedNodes": [],
+    "surpriseScore": 0,
+    "impact": "MEDIUM"
+  },
+  {
+    "id": "rss_CoinDesk_511115501",
+    "timestamp": 1797250500000,
+    "title": "The bond market is trying to tell us something. Risk assets may not like it",
+    "source": "CoinDesk",
+    "category": "CRYPTO",
+    "url": "https://www.coindesk.com/daybook-us/2026/12/14/the-bond-market-is-trying-to-tell-us-something-risk-assets-may-not-like-it",
+    "matchedNodes": [],
+    "surpriseScore": 0,
+    "impact": "MEDIUM"
+  },
+  {
+    "id": "rss_CoinDesk_1737620868",
+    "timestamp": 1797250484000,
+    "title": "Cayman Islands court strips BitMart board of power and hands control to provisional liquidators",
+    "source": "CoinDesk",
+    "category": "CRYPTO",
+    "url": "https://www.coindesk.com/policy/2026/12/14/cayman-islands-court-strips-bitmart-board-of-power-and-hands-control-to-provisional-liquidators",
+    "matchedNodes": [],
+    "surpriseScore": 0,
+    "impact": "MEDIUM"
+  },
+  {
+    "id": "rss_Cointelegraph_203666673",
+    "timestamp": 1797248994000,
+    "title": "Vitalik Buterin floats 2-day window to cancel crypto transfers",
+    "source": "Cointelegraph",
+    "category": "CRYPTO",
+    "url": "https://cointelegraph.com/news/vitalik-buterin-two-day-transfer-delay-fraud?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "matchedNodes": [],
+    "surpriseScore": 0,
+    "impact": "MEDIUM"
+  },
+  {
+    "id": "rss_CoinDesk_605549379",
+    "timestamp": 1797245684000,
+    "title": "Kremlin-backed A7 took in $10.4 billion of Tether's USDT to pay for Russian imports",
+    "source": "CoinDesk",
+    "category": "CRYPTO",
+    "url": "https://www.coindesk.com/business/2026/12/14/kremlin-backed-a7-took-in-usd10-4-billion-of-tether-s-usdt-to-pay-for-russian-imports",
+    "matchedNodes": [
+      "ACTOR_TETHER",
+      "INFRA_USDT"
+    ],
+    "surpriseScore": 0,
+    "impact": "HIGH"
+  },
+  {
+    "id": "rss_Cointelegraph_1583434148",
+    "timestamp": 1797245407000,
+    "title": "Bitwise lines up 10 crypto ETPs for Italy’s retail market",
+    "source": "Cointelegraph",
+    "category": "CRYPTO",
+    "url": "https://cointelegraph.com/news/bitwise-crypto-etps-italy-retail-market?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "matchedNodes": [],
+    "surpriseScore": 0,
+    "impact": "MEDIUM"
+  },
+  {
+    "id": "rss_Cointelegraph_276673022",
+    "timestamp": 1797243949000,
+    "title": "Japan’s SBI and Upbit’s banking partner eye cross-border stablecoin payments",
+    "source": "Cointelegraph",
+    "category": "CRYPTO",
+    "url": "https://cointelegraph.com/news/japans-sbi-upbit-banking-partner-cross-border-stablecoin-payments?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "matchedNodes": [],
+    "surpriseScore": -0.63,
+    "impact": "CRITICAL"
+  },
+  {
+    "id": "rss_CoinDesk_1753970320",
+    "timestamp": 1797243362000,
+    "title": "Ethereum's Glamsterdam test, central bank rate decisions: Crypto Week Ahead",
+    "source": "CoinDesk",
+    "category": "CRYPTO",
+    "url": "https://www.coindesk.com/markets/2026/12/14/ethereum-s-glamsterdam-test-central-bank-rate-decisions-crypto-week-ahead",
+    "matchedNodes": [
+      "CRYPTO_ETH"
+    ],
+    "surpriseScore": -0.63,
+    "impact": "CRITICAL"
+  },
+  {
+    "id": "rss_CoinDesk_281323643",
+    "timestamp": 1797242944000,
+    "title": "Live updates: Bitcoin slips to $46,000 as promising session for stocks turns ugly",
+    "source": "CoinDesk",
+    "category": "CRYPTO",
+    "url": "https://www.coindesk.com/tech/2026/12/14/bitcoin-slips-below-usd47-000-after-snapping-a-nine-week-losing-streak",
+    "matchedNodes": [
+      "CRYPTO_BTC"
+    ],
+    "surpriseScore": 0,
+    "impact": "HIGH"
+  },
+  {
+    "id": "rss_CoinDesk_348519261",
+    "timestamp": 1797239698000,
+    "title": "AI chip-backed debt climbs to $232 billion as tech stocks tumble",
+    "source": "CoinDesk",
+    "category": "CRYPTO",
+    "url": "https://www.coindesk.com/markets/2026/12/14/ai-chip-backed-debt-climbs-to-usd232-billion-as-tech-stocks-tumble",
+    "matchedNodes": [],
+    "surpriseScore": 0,
+    "impact": "MEDIUM"
+  },
+  {
+    "id": "rss_Cointelegraph_86599996",
+    "timestamp": 1797236039000,
+    "title": "Worst December in 13 years? Three things to know in Bitcoin this week",
+    "source": "Cointelegraph",
+    "category": "CRYPTO",
+    "url": "https://cointelegraph.com/markets/worst-december-13-years-three-things-know-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "matchedNodes": [
+      "CRYPTO_BTC"
+    ],
+    "surpriseScore": 0,
+    "impact": "HIGH"
+  },
+  {
+    "id": "rss_CoinDesk_281360162",
+    "timestamp": 1797234855000,
+    "title": "Bitcoin block packs 11,423 transactions, most since 2015, yet generates just $80 in fees",
+    "source": "CoinDesk",
+    "category": "CRYPTO",
+    "url": "https://www.coindesk.com/markets/2026/12/14/bitcoin-block-packs-11-423-transactions-most-since-2015-yet-generates-just-usd80-in-fees",
+    "matchedNodes": [
+      "CRYPTO_BTC"
+    ],
+    "surpriseScore": 0,
+    "impact": "HIGH"
+  },
+  {
     "id": "rss_CoinDesk_754993225",
     "timestamp": 1797229794000,
     "title": "Bitcoin’s forced selling is over, says analyst who called the crash from $126,000",
