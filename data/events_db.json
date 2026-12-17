@@ -1,5 +1,147 @@
 [
   {
+    "id": "rss_Cointelegraph_1481115947",
+    "timestamp": 1797516000000,
+    "title": "Crypto theft hits record $10B in 2026 as AI reshapes security threats: Chainalysis",
+    "source": "Cointelegraph",
+    "category": "CRYPTO",
+    "url": "https://cointelegraph.com/news/crypto-theft-hits-record-10b-2026-ai-security-threats-chainalysis?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "matchedNodes": [],
+    "surpriseScore": 0,
+    "impact": "MEDIUM"
+  },
+  {
+    "id": "rss_Cointelegraph_1966513755",
+    "timestamp": 1797513197000,
+    "title": "Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
+    "source": "Cointelegraph",
+    "category": "CRYPTO",
+    "url": "https://cointelegraph.com/news/crypto-etfs-recovery-uncertain-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "matchedNodes": [],
+    "surpriseScore": -0.74,
+    "impact": "CRITICAL"
+  },
+  {
+    "id": "rss_CoinDesk_2049754571",
+    "timestamp": 1797512400000,
+    "title": "Kraken's parent bets on tokenization to help private companies raise capital without an IPO",
+    "source": "CoinDesk",
+    "category": "CRYPTO",
+    "url": "https://www.coindesk.com/tokenization/2026/12/16/kraken-parent-wants-to-help-private-companies-raise-money-through-tokenization-without-going-public",
+    "matchedNodes": [],
+    "surpriseScore": 0,
+    "impact": "MEDIUM"
+  },
+  {
+    "id": "rss_Cointelegraph_326628487",
+    "timestamp": 1797512400000,
+    "title": "Tokenized stocks find an unlikely growth engine in memecoins",
+    "source": "Cointelegraph",
+    "category": "CRYPTO",
+    "url": "https://cointelegraph.com/news/tokenized-stocks-find-unlikely-growth-engine-memecoins?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "matchedNodes": [],
+    "surpriseScore": 0,
+    "impact": "MEDIUM"
+  },
+  {
+    "id": "rss_Cointelegraph_35322997",
+    "timestamp": 1797510646000,
+    "title": "Fireblocks claims its security tool prevented $500M in potential crypto theft",
+    "source": "Cointelegraph",
+    "category": "CRYPTO",
+    "url": "https://cointelegraph.com/news/fireblocks-api-system-prevented-500m-crypto-theft?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "matchedNodes": [],
+    "surpriseScore": 0,
+    "impact": "MEDIUM"
+  },
+  {
+    "id": "rss_CoinDesk_1893337228",
+    "timestamp": 1797510137000,
+    "title": "Bitcoin's scariest signal is here and it has a bullish history",
+    "source": "CoinDesk",
+    "category": "CRYPTO",
+    "url": "https://www.coindesk.com/daybook-us/2026/12/17/bitcoin-s-scariest-signal-is-here-and-it-has-a-bullish-history",
+    "matchedNodes": [
+      "CRYPTO_BTC"
+    ],
+    "surpriseScore": 0,
+    "impact": "HIGH"
+  },
+  {
+    "id": "rss_Cointelegraph_1401899648",
+    "timestamp": 1797507551000,
+    "title": "Solana co-founder eyes quantum-resistant block finality in Q1 2027",
+    "source": "Cointelegraph",
+    "category": "CRYPTO",
+    "url": "https://cointelegraph.com/news/solana-founder-q1-2027-quantum-resistant-consensus-finality?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "matchedNodes": [
+      "CRYPTO_SOL"
+    ],
+    "surpriseScore": 0,
+    "impact": "HIGH"
+  },
+  {
+    "id": "rss_CoinDesk_1250727384",
+    "timestamp": 1797505575000,
+    "title": "Live updates: Bitcoin reclaims $45,000 as dollar eases and tech stocks rally",
+    "source": "CoinDesk",
+    "category": "CRYPTO",
+    "url": "https://www.coindesk.com/tech/2026/12/17/live-updates-bitcoin-reclaims-usd45-000-as-dollar-eases-and-tech-stocks-rally",
+    "matchedNodes": [
+      "CRYPTO_BTC"
+    ],
+    "surpriseScore": 0.58,
+    "impact": "CRITICAL"
+  },
+  {
+    "id": "rss_Cointelegraph_1064098517",
+    "timestamp": 1797504714000,
+    "title": "EU adopts 22nd Russia sanctions package targeting crypto firms",
+    "source": "Cointelegraph",
+    "category": "CRYPTO",
+    "url": "https://cointelegraph.com/news/eu-22-russia-sanctions-package-crypto-firms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "matchedNodes": [],
+    "surpriseScore": -0.63,
+    "impact": "CRITICAL"
+  },
+  {
+    "id": "rss_CoinDesk_913075523",
+    "timestamp": 1797500334000,
+    "title": "Nobody is leaving bitcoin futures even at bear market depths. Here's why that matters",
+    "source": "CoinDesk",
+    "category": "CRYPTO",
+    "url": "https://www.coindesk.com/markets/2026/12/17/nobody-is-leaving-bitcoin-futures-even-at-bear-market-depths-here-s-why-that-matters",
+    "matchedNodes": [
+      "CRYPTO_BTC"
+    ],
+    "surpriseScore": 0,
+    "impact": "HIGH"
+  },
+  {
+    "id": "rss_Cointelegraph_349508959",
+    "timestamp": 1797499562000,
+    "title": "Zcash activates quantum-resistant payments in latest network upgrade",
+    "source": "Cointelegraph",
+    "category": "CRYPTO",
+    "url": "https://cointelegraph.com/news/zcash-introduces-quantum-resistant-payments-nu8-mainnet-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "matchedNodes": [],
+    "surpriseScore": 0,
+    "impact": "MEDIUM"
+  },
+  {
+    "id": "rss_Cointelegraph_2019136494",
+    "timestamp": 1797495455000,
+    "title": "Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
+    "source": "Cointelegraph",
+    "category": "CRYPTO",
+    "url": "https://cointelegraph.com/markets/bitcoin-45k-tech-stocks-rally-us-china-chips?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "matchedNodes": [
+      "CRYPTO_BTC"
+    ],
+    "surpriseScore": 0.58,
+    "impact": "CRITICAL"
+  },
+  {
     "id": "rss_Cointelegraph_2102779100",
     "timestamp": 1797487200000,
     "title": "Here’s what happened in crypto today",
@@ -12152,155 +12294,5 @@
     ],
     "surpriseScore": -0.6,
     "impact": "CRITICAL"
-  },
-  {
-    "id": "sec_NVDA_8-K@2026-11-12",
-    "timestamp": 1794565471563,
-    "title": "SEC EDGAR: NVDA — 1 инсайдерских форм Form 4/144 за 30д (последняя: 8-K@2026-11-12)",
-    "source": "SEC EDGAR",
-    "category": "INSIDER",
-    "matchedNodes": [
-      "EQ_NVDA"
-    ],
-    "surpriseScore": 0.1,
-    "impact": "MEDIUM"
-  },
-  {
-    "id": "sec_MSTR_3@2026-11-10",
-    "timestamp": 1794565471563,
-    "title": "SEC EDGAR: MSTR — 4 инсайдерских форм Form 4/144 за 30д (последняя: 3@2026-11-10)",
-    "source": "SEC EDGAR",
-    "category": "INSIDER",
-    "matchedNodes": [
-      "EQ_MSTR"
-    ],
-    "surpriseScore": 0.1,
-    "impact": "MEDIUM"
-  },
-  {
-    "id": "rss_Federal Reserve_1867828086",
-    "timestamp": 1794565465809,
-    "title": "Federal Reserve Board announces pricing, effective January 1, 2027, for payment services the Federal Reserve Banks provide to banks and credit unions, and changes to streamline and adjust their check services",
-    "source": "Federal Reserve",
-    "category": "MACRO",
-    "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261112a.htm",
-    "matchedNodes": [
-      "ACTOR_POWELL"
-    ],
-    "surpriseScore": -0.63,
-    "impact": "CRITICAL"
-  },
-  {
-    "id": "rss_Federal Reserve_1500545075",
-    "timestamp": 1794565465809,
-    "title": "Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027",
-    "source": "Federal Reserve",
-    "category": "MACRO",
-    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm",
-    "matchedNodes": [
-      "ACTOR_POWELL"
-    ],
-    "surpriseScore": 0,
-    "impact": "HIGH"
-  },
-  {
-    "id": "rss_Federal Reserve_1435651713",
-    "timestamp": 1794565465809,
-    "title": "Federal Reserve Board issues enforcement action with former employee of United Community Bank",
-    "source": "Federal Reserve",
-    "category": "MACRO",
-    "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261112a.htm",
-    "matchedNodes": [
-      "ACTOR_POWELL"
-    ],
-    "surpriseScore": -0.63,
-    "impact": "CRITICAL"
-  },
-  {
-    "id": "rss_Federal Reserve_2087150718",
-    "timestamp": 1794565465809,
-    "title": "Federal Reserve Board announces approval of two applications by Mutual Federal Bancorp, MHC, and MFB Bancorp, Inc.",
-    "source": "Federal Reserve",
-    "category": "MACRO",
-    "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261109a.htm",
-    "matchedNodes": [
-      "ACTOR_POWELL"
-    ],
-    "surpriseScore": 0.02,
-    "impact": "HIGH"
-  },
-  {
-    "id": "rss_Federal Reserve_345440409",
-    "timestamp": 1794565465809,
-    "title": "Federal Reserve Board announces termination of enforcement action with Allegiant United Holdings, LLC, Nano Financial Holdings, Inc., and Nano Banc",
-    "source": "Federal Reserve",
-    "category": "MACRO",
-    "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261105a.htm",
-    "matchedNodes": [
-      "ACTOR_POWELL"
-    ],
-    "surpriseScore": -0.63,
-    "impact": "CRITICAL"
-  },
-  {
-    "id": "rss_Federal Reserve_1630943191",
-    "timestamp": 1794565465809,
-    "title": "Federal Reserve Board announces approval of application by The Bank of Nova Scotia",
-    "source": "Federal Reserve",
-    "category": "MACRO",
-    "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261029a.htm",
-    "matchedNodes": [
-      "ACTOR_POWELL"
-    ],
-    "surpriseScore": 0.02,
-    "impact": "HIGH"
-  },
-  {
-    "id": "rss_Federal Reserve_1875399149",
-    "timestamp": 1794565465809,
-    "title": "Federal Reserve issues FOMC statement",
-    "source": "Federal Reserve",
-    "category": "MACRO",
-    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
-    "matchedNodes": [
-      "ACTOR_POWELL"
-    ],
-    "surpriseScore": 0,
-    "impact": "HIGH"
-  },
-  {
-    "id": "rss_Federal Reserve_656485945",
-    "timestamp": 1794565465809,
-    "title": "Minutes of the Board's discount rate meetings on August 17, September 9, and September 16, 2026",
-    "source": "Federal Reserve",
-    "category": "MACRO",
-    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261013a.htm",
-    "matchedNodes": [],
-    "surpriseScore": 0,
-    "impact": "MEDIUM"
-  },
-  {
-    "id": "rss_Federal Reserve_985226176",
-    "timestamp": 1794565465809,
-    "title": "Federal Reserve Board releases results of the 2025 Survey of Consumer Finances, which provides the public and policymakers with detailed insights into the economic condition of American families",
-    "source": "Federal Reserve",
-    "category": "MACRO",
-    "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261009a.htm",
-    "matchedNodes": [
-      "ACTOR_POWELL"
-    ],
-    "surpriseScore": 0,
-    "impact": "HIGH"
-  },
-  {
-    "id": "rss_Cointelegraph_923575944",
-    "timestamp": 1794563901000,
-    "title": "Unocoin keeps deposits and withdrawals halted over suspect transfers",
-    "source": "Cointelegraph",
-    "category": "CRYPTO",
-    "url": "https://cointelegraph.com/news/unocoin-withdrawals-halted-bitgo-wallet-transfer-probe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "matchedNodes": [],
-    "surpriseScore": 0,
-    "impact": "MEDIUM"
   }
 ]
