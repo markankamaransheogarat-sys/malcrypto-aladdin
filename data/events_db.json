@@ -1,5 +1,38 @@
 [
   {
+    "id": "rss_Cointelegraph_2102779100",
+    "timestamp": 1797487200000,
+    "title": "Here’s what happened in crypto today",
+    "source": "Cointelegraph",
+    "category": "CRYPTO",
+    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "matchedNodes": [],
+    "surpriseScore": 0,
+    "impact": "MEDIUM"
+  },
+  {
+    "id": "rss_CoinDesk_1993225558",
+    "timestamp": 1797484796000,
+    "title": "Major privacy coin debuts quantum defenses on its mainnet",
+    "source": "CoinDesk",
+    "category": "CRYPTO",
+    "url": "https://www.coindesk.com/tech/2026/12/17/major-privacy-coin-debuts-quantum-defenses-on-its-mainnet-with-a-catch",
+    "matchedNodes": [],
+    "surpriseScore": 0,
+    "impact": "MEDIUM"
+  },
+  {
+    "id": "rss_Cointelegraph_1308109811",
+    "timestamp": 1797484469000,
+    "title": "Justin Drake urges Tornado Cash users to exit ‘over the coming days’",
+    "source": "Cointelegraph",
+    "category": "CRYPTO",
+    "url": "https://cointelegraph.com/news/justin-drake-urges-tornado-cash-users-to-exit-over-the-coming-days?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "matchedNodes": [],
+    "surpriseScore": 0,
+    "impact": "MEDIUM"
+  },
+  {
     "id": "sec_NVDA_4@2026-12-16",
     "timestamp": 1797471119141,
     "title": "SEC EDGAR: NVDA — 18 инсайдерских форм Form 4/144 за 30д (последняя: 4@2026-12-16)",
@@ -12269,44 +12302,5 @@
     "matchedNodes": [],
     "surpriseScore": 0,
     "impact": "MEDIUM"
-  },
-  {
-    "id": "rss_Cointelegraph_1128913331",
-    "timestamp": 1794562745000,
-    "title": "Bitcoin returns to 200-week trend line as analyst sees risk of $57.7K next",
-    "source": "Cointelegraph",
-    "category": "CRYPTO",
-    "url": "https://cointelegraph.com/markets/bitcoin-returns-200-week-trend-line-analyst-sees-risk-57k-next?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "matchedNodes": [
-      "CRYPTO_BTC"
-    ],
-    "surpriseScore": 0,
-    "impact": "HIGH"
-  },
-  {
-    "id": "rss_Cointelegraph_1967011517",
-    "timestamp": 1794562034000,
-    "title": "DOJ moves to seize $1.2B from Binance hack, disrupts FaceStealer scam",
-    "source": "Cointelegraph",
-    "category": "CRYPTO",
-    "url": "https://cointelegraph.com/news/doj-12b-north-korean-crypto-seizure-400m-facestealer-scheme?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "matchedNodes": [
-      "INFRA_BINANCE"
-    ],
-    "surpriseScore": -0.66,
-    "impact": "CRITICAL"
-  },
-  {
-    "id": "rss_CoinDesk_242065975",
-    "timestamp": 1794561418000,
-    "title": "Live news: Bitcoin drops below 200-week moving average as dollar strength pressures risk assets",
-    "source": "CoinDesk",
-    "category": "CRYPTO",
-    "url": "https://www.coindesk.com/tech/2026/11/13/live-news-bitcoin-drops-below-200-week-moving-average-as-dollar-strength-pressures-risk-assets",
-    "matchedNodes": [
-      "CRYPTO_BTC"
-    ],
-    "surpriseScore": 0,
-    "impact": "HIGH"
   }
 ]
