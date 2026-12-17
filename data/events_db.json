@@ -1,5 +1,115 @@
 [
   {
+    "id": "rss_Federal Reserve_1776143803",
+    "timestamp": 1797535907861,
+    "title": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
+    "source": "Federal Reserve",
+    "category": "MACRO",
+    "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
+    "matchedNodes": [
+      "ACTOR_POWELL"
+    ],
+    "surpriseScore": -0.63,
+    "impact": "CRITICAL"
+  },
+  {
+    "id": "rss_Federal Reserve_353263418",
+    "timestamp": 1797535907861,
+    "title": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
+    "source": "Federal Reserve",
+    "category": "MACRO",
+    "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm",
+    "matchedNodes": [
+      "ACTOR_POWELL"
+    ],
+    "surpriseScore": -0.63,
+    "impact": "CRITICAL"
+  },
+  {
+    "id": "rss_Federal Reserve_1875399149",
+    "timestamp": 1797535907861,
+    "title": "Federal Reserve issues FOMC statement",
+    "source": "Federal Reserve",
+    "category": "MACRO",
+    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+    "matchedNodes": [
+      "ACTOR_POWELL"
+    ],
+    "surpriseScore": 0,
+    "impact": "HIGH"
+  },
+  {
+    "id": "rss_Cointelegraph_1596015826",
+    "timestamp": 1797533133000,
+    "title": "Russia, Brazil move to close gaps in crypto regulation",
+    "source": "Cointelegraph",
+    "category": "CRYPTO",
+    "url": "https://cointelegraph.com/news/russia-brazil-move-close-gaps-crypto-regulation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "matchedNodes": [],
+    "surpriseScore": 0,
+    "impact": "MEDIUM"
+  },
+  {
+    "id": "rss_CoinDesk_1079153410",
+    "timestamp": 1797530400000,
+    "title": "Coinbase’s Base enlists Aave, Uniswap and 31 others to prepare for quantum threats",
+    "source": "CoinDesk",
+    "category": "CRYPTO",
+    "url": "https://www.coindesk.com/tech/2026/12/17/coinbase-s-base-enlists-aave-uniswap-and-31-others-to-prepare-for-quantum-threats",
+    "matchedNodes": [
+      "EQ_COIN",
+      "INFRA_AAVE"
+    ],
+    "surpriseScore": 0,
+    "impact": "HIGH"
+  },
+  {
+    "id": "rss_Cointelegraph_373543702",
+    "timestamp": 1797528938000,
+    "title": "Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
+    "source": "Cointelegraph",
+    "category": "CRYPTO",
+    "url": "https://cointelegraph.com/news/bitcoin-reclaims-45k-tech-stocks-rally-ecb-raises-rates?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "matchedNodes": [
+      "CRYPTO_BTC"
+    ],
+    "surpriseScore": 0.58,
+    "impact": "CRITICAL"
+  },
+  {
+    "id": "rss_Cointelegraph_116962655",
+    "timestamp": 1797527526000,
+    "title": "Crypto lobby resets Washington strategy as Democrats take Congress",
+    "source": "Cointelegraph",
+    "category": "CRYPTO",
+    "url": "https://cointelegraph.com/news/crypto-advocacy-groups-seek-to-depoliticize-industry-after-us-midterms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "matchedNodes": [],
+    "surpriseScore": 0,
+    "impact": "MEDIUM"
+  },
+  {
+    "id": "rss_CoinDesk_657327327",
+    "timestamp": 1797523898000,
+    "title": "Crypto for Advisors: Payments, trust and AI: the year in digital assets",
+    "source": "CoinDesk",
+    "category": "CRYPTO",
+    "url": "https://www.coindesk.com/coindesk-indices/2026/12/17/crypto-for-advisors-payments-trust-and-ai-the-year-in-digital-assets",
+    "matchedNodes": [],
+    "surpriseScore": 0,
+    "impact": "MEDIUM"
+  },
+  {
+    "id": "rss_CoinDesk_618773855",
+    "timestamp": 1797523757000,
+    "title": "EU cuts off Kyrgyzstan’s entire crypto sector in latest Russia sanctions package",
+    "source": "CoinDesk",
+    "category": "CRYPTO",
+    "url": "https://www.coindesk.com/policy/2026/12/17/eu-cuts-off-kyrgyzstan-s-entire-crypto-sector-in-latest-russia-sanctions-package",
+    "matchedNodes": [],
+    "surpriseScore": -0.63,
+    "impact": "CRITICAL"
+  },
+  {
     "id": "rss_Cointelegraph_1481115947",
     "timestamp": 1797516000000,
     "title": "Crypto theft hits record $10B in 2026 as AI reshapes security threats: Chainalysis",
@@ -92,6 +202,19 @@
     ],
     "surpriseScore": 0.58,
     "impact": "CRITICAL"
+  },
+  {
+    "id": "rss_CoinDesk_5706666",
+    "timestamp": 1797505575000,
+    "title": "Live updates: Bitcoin reclaims $45,000 as markets go to risk-on mode on Thursday",
+    "source": "CoinDesk",
+    "category": "CRYPTO",
+    "url": "https://www.coindesk.com/tech/2026/12/17/live-updates-bitcoin-reclaims-usd45-000-as-dollar-eases-and-tech-stocks-rally",
+    "matchedNodes": [
+      "CRYPTO_BTC"
+    ],
+    "surpriseScore": 0,
+    "impact": "HIGH"
   },
   {
     "id": "rss_Cointelegraph_1064098517",
@@ -12169,130 +12292,6 @@
       "CRYPTO_BTC"
     ],
     "surpriseScore": -0.63,
-    "impact": "CRITICAL"
-  },
-  {
-    "id": "rss_Cointelegraph_1705315143",
-    "timestamp": 1794594509000,
-    "title": "Metaplanet swings to $170M loss as Bitcoin sale hits earnings",
-    "source": "Cointelegraph",
-    "category": "CRYPTO",
-    "url": "https://cointelegraph.com/news/metaplanet-swings-170m-loss-bitcoin-sale-earnings?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "matchedNodes": [
-      "CRYPTO_BTC"
-    ],
-    "surpriseScore": 0,
-    "impact": "HIGH"
-  },
-  {
-    "id": "rss_CoinDesk_37081723",
-    "timestamp": 1794589543000,
-    "title": "U.S. Senate Banking Committee races toward hearing on new SEC nominations",
-    "source": "CoinDesk",
-    "category": "CRYPTO",
-    "url": "https://www.coindesk.com/policy/2026/11/13/u-s-senate-banking-committee-races-toward-hearing-on-new-sec-nominations",
-    "matchedNodes": [
-      "ACTOR_SEC"
-    ],
-    "surpriseScore": -0.63,
-    "impact": "CRITICAL"
-  },
-  {
-    "id": "rss_Cointelegraph_1029388475",
-    "timestamp": 1794587951000,
-    "title": "Bitcoin holds below $70K as stocks slip despite a cooler US PPI print",
-    "source": "Cointelegraph",
-    "category": "CRYPTO",
-    "url": "https://cointelegraph.com/markets/bitcoin-below-70k-stocks-slip-cooler-us-ppi-print?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "matchedNodes": [
-      "CRYPTO_BTC"
-    ],
-    "surpriseScore": 0,
-    "impact": "HIGH"
-  },
-  {
-    "id": "rss_CoinDesk_310897362",
-    "timestamp": 1794585687000,
-    "title": "Bitcoin heads for sixth weekly loss as Anthropic’s blockbuster IPO looms",
-    "source": "CoinDesk",
-    "category": "CRYPTO",
-    "url": "https://www.coindesk.com/markets/2026/11/13/bitcoin-heads-for-sixth-weekly-loss-as-anthropic-s-blockbuster-ipo-looms",
-    "matchedNodes": [
-      "CRYPTO_BTC"
-    ],
-    "surpriseScore": 0,
-    "impact": "HIGH"
-  },
-  {
-    "id": "rss_CoinDesk_1234403825",
-    "timestamp": 1794578520000,
-    "title": "Kraken parent Payward says expansion outside crypto trading helps cushion revenue decline",
-    "source": "CoinDesk",
-    "category": "CRYPTO",
-    "url": "https://www.coindesk.com/business/2026/11/13/kraken-parent-payward-says-expansion-outside-crypto-trading-helps-cushion-revenue-decline",
-    "matchedNodes": [],
-    "surpriseScore": 0,
-    "impact": "MEDIUM"
-  },
-  {
-    "id": "rss_Cointelegraph_650619550",
-    "timestamp": 1794577286000,
-    "title": "Arthur Hayes ‘flattered’ as Coinbase backs US stock perps",
-    "source": "Cointelegraph",
-    "category": "CRYPTO",
-    "url": "https://cointelegraph.com/news/arthur-hayes-coinbase-us-stock-perps-cftc?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "matchedNodes": [
-      "EQ_COIN"
-    ],
-    "surpriseScore": 0,
-    "impact": "HIGH"
-  },
-  {
-    "id": "rss_Cointelegraph_1380198882",
-    "timestamp": 1794575059000,
-    "title": "Nakamoto shares fall 6% premarket after Q3 revenue turns negative",
-    "source": "Cointelegraph",
-    "category": "CRYPTO",
-    "url": "https://cointelegraph.com/markets/nakamoto-shares-fall-after-negative-q3-revenue?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "matchedNodes": [],
-    "surpriseScore": 0,
-    "impact": "MEDIUM"
-  },
-  {
-    "id": "rss_Cointelegraph_628010911",
-    "timestamp": 1794572341000,
-    "title": "Israeli police arrest five in $5M WhatsApp crypto trading probe",
-    "source": "Cointelegraph",
-    "category": "CRYPTO",
-    "url": "https://cointelegraph.com/news/israel-police-arrest-five-5m-whatsapp-crypto-scheme?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "matchedNodes": [],
-    "surpriseScore": 0,
-    "impact": "MEDIUM"
-  },
-  {
-    "id": "rss_CoinDesk_705860156",
-    "timestamp": 1794572062000,
-    "title": "Bitcoin's momentum gauge is turning red, could send prices back below $60,000",
-    "source": "CoinDesk",
-    "category": "CRYPTO",
-    "url": "https://www.coindesk.com/daybook-us/2026/11/13/bitcoin-s-momentum-gauge-is-turning-red-could-send-prices-back-below-usd60-000",
-    "matchedNodes": [
-      "CRYPTO_BTC"
-    ],
-    "surpriseScore": 0,
-    "impact": "HIGH"
-  },
-  {
-    "id": "rss_CoinDesk_1585992148",
-    "timestamp": 1794570745000,
-    "title": "Bitcoin hits 12-week low as dollar rallies on interest-rate outlook, liquidations top $1.6 billion",
-    "source": "CoinDesk",
-    "category": "CRYPTO",
-    "url": "https://www.coindesk.com/markets/2026/11/13/bitcoin-hits-12-week-low-as-dollar-rallies-on-interest-rate-outlook-liquidations-top-usd1-6-billion",
-    "matchedNodes": [
-      "CRYPTO_BTC"
-    ],
-    "surpriseScore": -0.6,
     "impact": "CRITICAL"
   }
 ]
