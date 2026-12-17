@@ -1,5 +1,90 @@
 [
   {
+    "id": "sec_NVDA_4@2026-12-16",
+    "timestamp": 1797471119141,
+    "title": "SEC EDGAR: NVDA — 18 инсайдерских форм Form 4/144 за 30д (последняя: 4@2026-12-16)",
+    "source": "SEC EDGAR",
+    "category": "INSIDER",
+    "matchedNodes": [
+      "EQ_NVDA"
+    ],
+    "surpriseScore": -0.35,
+    "impact": "HIGH"
+  },
+  {
+    "id": "rss_Cointelegraph_2028028519",
+    "timestamp": 1797468255000,
+    "title": "SEC staff says certain DeFi lending activities don’t require registration",
+    "source": "Cointelegraph",
+    "category": "CRYPTO",
+    "url": "https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "matchedNodes": [
+      "ACTOR_SEC",
+      "INFRA_AAVE"
+    ],
+    "surpriseScore": 0,
+    "impact": "HIGH"
+  },
+  {
+    "id": "rss_Cointelegraph_1277440847",
+    "timestamp": 1797465263000,
+    "title": "Robinhood joins crypto firms seeking US national bank charters",
+    "source": "Cointelegraph",
+    "category": "CRYPTO",
+    "url": "https://cointelegraph.com/news/robinhood-joins-crypto-firms-seeking-us-national-bank-charters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "matchedNodes": [
+      "PROTO_ROBINHOOD"
+    ],
+    "surpriseScore": -0.63,
+    "impact": "CRITICAL"
+  },
+  {
+    "id": "rss_Cointelegraph_2054596985",
+    "timestamp": 1797457486000,
+    "title": "Bitcoin mining could make a comeback as AI economics shift: Schwab strategist",
+    "source": "Cointelegraph",
+    "category": "CRYPTO",
+    "url": "https://cointelegraph.com/interview/bitcoin-mining-comeback-ai-economics-shift-schwab-strategist?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "matchedNodes": [
+      "CRYPTO_BTC"
+    ],
+    "surpriseScore": 0,
+    "impact": "HIGH"
+  },
+  {
+    "id": "rss_Cointelegraph_1938453313",
+    "timestamp": 1797455993000,
+    "title": "Commodity markets split on 24/7 trading as crypto platforms gain ground",
+    "source": "Cointelegraph",
+    "category": "CRYPTO",
+    "url": "https://cointelegraph.com/news/commodity-markets-split-24-trading-crypto-platforms-gain-ground?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "matchedNodes": [],
+    "surpriseScore": 0,
+    "impact": "MEDIUM"
+  },
+  {
+    "id": "rss_CoinDesk_665939559",
+    "timestamp": 1797455638000,
+    "title": "Next U.S. House Speaker pushing AI bill of rights that starts with power to switch it off",
+    "source": "CoinDesk",
+    "category": "CRYPTO",
+    "url": "https://www.coindesk.com/policy/2026/12/16/next-u-s-house-speaker-pushing-ai-bill-of-rights-that-starts-with-power-to-switch-it-off",
+    "matchedNodes": [],
+    "surpriseScore": 0,
+    "impact": "MEDIUM"
+  },
+  {
+    "id": "rss_Cointelegraph_702631287",
+    "timestamp": 1797452456000,
+    "title": "Drift Foundation says recovery efforts will continue despite Velocity closure",
+    "source": "Cointelegraph",
+    "category": "CRYPTO",
+    "url": "https://cointelegraph.com/news/drift-frozen-crypto-assets-recovery-efforts-velocity?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "matchedNodes": [],
+    "surpriseScore": 0,
+    "impact": "MEDIUM"
+  },
+  {
     "id": "sec_MSTR_144@2026-12-16",
     "timestamp": 1797452264277,
     "title": "SEC EDGAR: MSTR — 6 инсайдерских форм Form 4/144 за 30д (последняя: 144@2026-12-16)",
@@ -197,6 +282,19 @@
     ],
     "surpriseScore": 0.58,
     "impact": "CRITICAL"
+  },
+  {
+    "id": "rss_CoinDesk_1604167854",
+    "timestamp": 1797422463000,
+    "title": "Live updates: Bitcoin recovers from worst levels as stocks post big gains",
+    "source": "CoinDesk",
+    "category": "CRYPTO",
+    "url": "https://www.coindesk.com/tech/2026/12/16/live-updates-bitcoin-re-testing-lows-as-stocks-and-u-s-dollar-surge",
+    "matchedNodes": [
+      "CRYPTO_BTC"
+    ],
+    "surpriseScore": 0,
+    "impact": "HIGH"
   },
   {
     "id": "rss_CoinDesk_994373399",
@@ -12210,108 +12308,5 @@
     ],
     "surpriseScore": 0,
     "impact": "HIGH"
-  },
-  {
-    "id": "rss_CoinDesk_988982225",
-    "timestamp": 1794561418000,
-    "title": "Live updates: Bitcoin plunges back towards bear market lows, wiping out late summer rally",
-    "source": "CoinDesk",
-    "category": "CRYPTO",
-    "url": "https://www.coindesk.com/tech/2026/11/13/live-news-bitcoin-drops-below-200-week-moving-average-as-dollar-strength-pressures-risk-assets",
-    "matchedNodes": [
-      "CRYPTO_BTC"
-    ],
-    "surpriseScore": -0.07,
-    "impact": "HIGH"
-  },
-  {
-    "id": "rss_CoinDesk_260462387",
-    "timestamp": 1794561418000,
-    "title": "Live updates: Bitcoin eyes bear market lows as late summer rally mostly wiped out",
-    "source": "CoinDesk",
-    "category": "CRYPTO",
-    "url": "https://www.coindesk.com/tech/2026/11/13/live-news-bitcoin-drops-below-200-week-moving-average-as-dollar-strength-pressures-risk-assets",
-    "matchedNodes": [
-      "CRYPTO_BTC"
-    ],
-    "surpriseScore": 0.58,
-    "impact": "CRITICAL"
-  },
-  {
-    "id": "rss_Cointelegraph_1936751710",
-    "timestamp": 1794560710000,
-    "title": "Jane Street boosts Fidelity Bitcoin ETF holdings nearly 8x, trims IBIT",
-    "source": "Cointelegraph",
-    "category": "CRYPTO",
-    "url": "https://cointelegraph.com/news/jane-street-add-fidelity-bitcoin-etf-ibit-cut-q3-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "matchedNodes": [
-      "ACTOR_BLACKROCK",
-      "CRYPTO_BTC"
-    ],
-    "surpriseScore": 0,
-    "impact": "HIGH"
-  },
-  {
-    "id": "rss_Cointelegraph_1146839103",
-    "timestamp": 1794558361000,
-    "title": "Microsoft 365 outage hits Outlook email and Teams calendars worldwide",
-    "source": "Cointelegraph",
-    "category": "CRYPTO",
-    "url": "https://cointelegraph.com/news/microsoft-365-global-outage-outlook-teams-ai-services?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "matchedNodes": [],
-    "surpriseScore": 0,
-    "impact": "MEDIUM"
-  },
-  {
-    "id": "rss_CoinDesk_810701039",
-    "timestamp": 1794553529000,
-    "title": "Ethereum treasury firm BTCS sold ether at a loss to keep $64 million Aave loan healthy",
-    "source": "CoinDesk",
-    "category": "CRYPTO",
-    "url": "https://www.coindesk.com/markets/2026/11/13/ethereum-treasury-firm-btcs-sold-ether-at-a-loss-to-keep-usd64-million-aave-loan-healthy",
-    "matchedNodes": [
-      "INFRA_AAVE",
-      "CRYPTO_ETH"
-    ],
-    "surpriseScore": 0,
-    "impact": "HIGH"
-  },
-  {
-    "id": "rss_Cointelegraph_2102779100",
-    "timestamp": 1794550606000,
-    "title": "Here’s what happened in crypto today",
-    "source": "Cointelegraph",
-    "category": "CRYPTO",
-    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "matchedNodes": [],
-    "surpriseScore": 0,
-    "impact": "MEDIUM"
-  },
-  {
-    "id": "rss_CoinDesk_1675739186",
-    "timestamp": 1794549821000,
-    "title": "Bitcoin firm Nakamoto owes Kraken $165 million, more than its entire market value",
-    "source": "CoinDesk",
-    "category": "CRYPTO",
-    "url": "https://www.coindesk.com/markets/2026/11/13/bitcoin-firm-nakamoto-owes-kraken-usd165-million-more-than-its-entire-market-value",
-    "matchedNodes": [
-      "CRYPTO_BTC"
-    ],
-    "surpriseScore": 0,
-    "impact": "HIGH"
-  },
-  {
-    "id": "rss_Cointelegraph_1857152273",
-    "timestamp": 1794549615000,
-    "title": "Bitcoin slides below $70K amid thin liquidity, ETF outflows",
-    "source": "Cointelegraph",
-    "category": "CRYPTO",
-    "url": "https://cointelegraph.com/markets/bitcoin-falls-below-70k-crypto-extreme-fear?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "matchedNodes": [
-      "CRYPTO_BTC",
-      "NAR_SPOT_ETF"
-    ],
-    "surpriseScore": -0.74,
-    "impact": "CRITICAL"
   }
 ]
