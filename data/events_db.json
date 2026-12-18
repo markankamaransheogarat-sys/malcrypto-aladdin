@@ -1,5 +1,95 @@
 [
   {
+    "id": "rss_Cointelegraph_1945604539",
+    "timestamp": 1797604531000,
+    "title": "Bitget secures Dubai license for spot and margin crypto trading",
+    "source": "Cointelegraph",
+    "category": "CRYPTO",
+    "url": "https://cointelegraph.com/news/bitget-receives-full-vasp-license-dubais-vara?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "matchedNodes": [
+      "PROTO_BITGET"
+    ],
+    "surpriseScore": 0,
+    "impact": "HIGH"
+  },
+  {
+    "id": "rss_Cointelegraph_166331782",
+    "timestamp": 1797601907000,
+    "title": "World Liberty Financial agrees to pay $36.5K in Justin Sun legal costs",
+    "source": "Cointelegraph",
+    "category": "CRYPTO",
+    "url": "https://cointelegraph.com/news/world-liberty-pay-365k-justin-sun-legal-fees?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "matchedNodes": [],
+    "surpriseScore": 0,
+    "impact": "MEDIUM"
+  },
+  {
+    "id": "rss_CoinDesk_1043684189",
+    "timestamp": 1797596560000,
+    "title": "Bitcoin’s year in summary: More pain, less gain",
+    "source": "CoinDesk",
+    "category": "CRYPTO",
+    "url": "https://www.coindesk.com/daybook-us/2026/12/18/bitcoin-s-year-in-summary-more-pain-less-gain",
+    "matchedNodes": [
+      "CRYPTO_BTC"
+    ],
+    "surpriseScore": 0,
+    "impact": "HIGH"
+  },
+  {
+    "id": "rss_Cointelegraph_1615753189",
+    "timestamp": 1797595207000,
+    "title": "Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum",
+    "source": "Cointelegraph",
+    "category": "CRYPTO",
+    "url": "https://cointelegraph.com/news/aave-weighs-treasury-contribution-clear-kelp-exploit-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "matchedNodes": [
+      "INFRA_AAVE",
+      "CRYPTO_ETH"
+    ],
+    "surpriseScore": 0,
+    "impact": "HIGH"
+  },
+  {
+    "id": "rss_Cointelegraph_1237944841",
+    "timestamp": 1797591797000,
+    "title": "OKX credits regulated derivatives for its European volume surge",
+    "source": "Cointelegraph",
+    "category": "CRYPTO",
+    "url": "https://cointelegraph.com/news/perps-okx-22x-surge-europe-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "matchedNodes": [
+      "PROTO_OKX"
+    ],
+    "surpriseScore": 0.58,
+    "impact": "CRITICAL"
+  },
+  {
+    "id": "rss_CoinDesk_2029250190",
+    "timestamp": 1797590266000,
+    "title": "Live updates: Bitcoin pulls off worst levels as stocks edge higher",
+    "source": "CoinDesk",
+    "category": "CRYPTO",
+    "url": "https://www.coindesk.com/tech/2026/12/18/live-updates-bitcoin-slips-to-usd44-000-as-tech-stocks-hold-most-of-thursday-s-gains",
+    "matchedNodes": [
+      "CRYPTO_BTC"
+    ],
+    "surpriseScore": 0,
+    "impact": "HIGH"
+  },
+  {
+    "id": "rss_Cointelegraph_1431821620",
+    "timestamp": 1797587659000,
+    "title": "Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft",
+    "source": "Cointelegraph",
+    "category": "CRYPTO",
+    "url": "https://cointelegraph.com/news/bitcoin-developers-controversial-quantum-security-plan-waystone?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "matchedNodes": [
+      "CRYPTO_BTC"
+    ],
+    "surpriseScore": 0,
+    "impact": "HIGH"
+  },
+  {
     "id": "rss_CoinDesk_411711183",
     "timestamp": 1797580330000,
     "title": "BOJ lifts rates to 31-year high as global tightening picks up. Bitcoin barely budges.",
@@ -11,6 +101,17 @@
     ],
     "surpriseScore": 0,
     "impact": "HIGH"
+  },
+  {
+    "id": "rss_CoinDesk_1621180982",
+    "timestamp": 1797580330000,
+    "title": "Bank of Japan lifts rates to 31-year high as global tightening picks up",
+    "source": "CoinDesk",
+    "category": "CRYPTO",
+    "url": "https://www.coindesk.com/markets/2026/12/18/bank-of-japan-lift-rates-to-31-year-high-as-global-tightening-continues-bitcoin-barely-budges",
+    "matchedNodes": [],
+    "surpriseScore": -0.63,
+    "impact": "CRITICAL"
   },
   {
     "id": "rss_Cointelegraph_575435499",
@@ -12200,102 +12301,6 @@
     "url": "https://cointelegraph.com/markets/bitcoin-four-month-low-62k-crypto-market-selloff?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "matchedNodes": [
       "CRYPTO_BTC"
-    ],
-    "surpriseScore": 0,
-    "impact": "HIGH"
-  },
-  {
-    "id": "rss_Cointelegraph_2072590097",
-    "timestamp": 1794730078000,
-    "title": "Coinone warns of phishing, identity theft after customer data breach",
-    "source": "Cointelegraph",
-    "category": "CRYPTO",
-    "url": "https://cointelegraph.com/news/coinone-data-breach-phishing-identity-theft-customer-information?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "matchedNodes": [],
-    "surpriseScore": 0,
-    "impact": "MEDIUM"
-  },
-  {
-    "id": "rss_Cointelegraph_296142414",
-    "timestamp": 1794724046000,
-    "title": "RWA protocol stUSDT winds down three years after $2.3B TVL peak",
-    "source": "Cointelegraph",
-    "category": "CRYPTO",
-    "url": "https://cointelegraph.com/news/rwa-protocol-stusdt-winds-down-three-years-after-23b-tvl-peak?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "matchedNodes": [],
-    "surpriseScore": 0,
-    "impact": "MEDIUM"
-  },
-  {
-    "id": "rss_Cointelegraph_1636345853",
-    "timestamp": 1794724046000,
-    "title": "RWA protocol stUSDT winds down 3 years after $2.3B TVL peak",
-    "source": "Cointelegraph",
-    "category": "CRYPTO",
-    "url": "https://cointelegraph.com/news/rwa-protocol-stusdt-winds-down-three-years-after-23b-tvl-peak?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "matchedNodes": [],
-    "surpriseScore": 0,
-    "impact": "MEDIUM"
-  },
-  {
-    "id": "rss_CoinDesk_1068848587",
-    "timestamp": 1794711057000,
-    "title": "XRP crashes to its lowest since November 2024 as money leaves crypto",
-    "source": "CoinDesk",
-    "category": "CRYPTO",
-    "url": "https://www.coindesk.com/markets/2026/11/15/xrp-crashes-to-its-lowest-since-november-2024-as-money-leaves-crypto",
-    "matchedNodes": [],
-    "surpriseScore": -0.64,
-    "impact": "CRITICAL"
-  },
-  {
-    "id": "rss_CoinDesk_2106946812",
-    "timestamp": 1794674009000,
-    "title": "Bitcoin slides to 3-month low of $65,000 as analyst flags fourth capitulation wave",
-    "source": "CoinDesk",
-    "category": "CRYPTO",
-    "url": "https://www.coindesk.com/markets/2026/11/14/bitcoin-drifts-back-to-usd65-000-deep-value-zone-says-analyst",
-    "matchedNodes": [
-      "CRYPTO_BTC"
-    ],
-    "surpriseScore": 0,
-    "impact": "HIGH"
-  },
-  {
-    "id": "rss_CoinDesk_142250416",
-    "timestamp": 1794674009000,
-    "title": "Bitcoin crashes to 3-month low below $64,000 as analyst flags fourth capitulation wave",
-    "source": "CoinDesk",
-    "category": "CRYPTO",
-    "url": "https://www.coindesk.com/markets/2026/11/14/bitcoin-drifts-back-to-usd65-000-deep-value-zone-says-analyst",
-    "matchedNodes": [
-      "CRYPTO_BTC"
-    ],
-    "surpriseScore": -0.64,
-    "impact": "CRITICAL"
-  },
-  {
-    "id": "rss_CoinDesk_2113189873",
-    "timestamp": 1794674009000,
-    "title": "Bitcoin crashes to 3-month low below $63,000 as analyst flags fourth capitulation wave",
-    "source": "CoinDesk",
-    "category": "CRYPTO",
-    "url": "https://www.coindesk.com/markets/2026/11/14/bitcoin-drifts-back-to-usd65-000-deep-value-zone-says-analyst",
-    "matchedNodes": [
-      "CRYPTO_BTC"
-    ],
-    "surpriseScore": -0.64,
-    "impact": "CRITICAL"
-  },
-  {
-    "id": "rss_CoinDesk_236761251",
-    "timestamp": 1794674003000,
-    "title": "Ethereum scaling project MegaETH slashes staff by 20% as it pursues AI business",
-    "source": "CoinDesk",
-    "category": "CRYPTO",
-    "url": "https://www.coindesk.com/business/2026/11/14/ethereum-scaling-project-megaeth-slashes-staff-by-20-as-it-pursues-ai-business",
-    "matchedNodes": [
-      "CRYPTO_ETH"
     ],
     "surpriseScore": 0,
     "impact": "HIGH"
