@@ -1,5 +1,30 @@
 [
   {
+    "id": "rss_Cointelegraph_584493124",
+    "timestamp": 1797558314000,
+    "title": "Coinbase joins OKX in offering retail perpetual futures in Australia",
+    "source": "Cointelegraph",
+    "category": "CRYPTO",
+    "url": "https://cointelegraph.com/news/coinbase-joins-okx-in-offering-retail-perpetual-futures-in-australia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "matchedNodes": [
+      "EQ_COIN",
+      "PROTO_OKX"
+    ],
+    "surpriseScore": 0,
+    "impact": "HIGH"
+  },
+  {
+    "id": "rss_Cointelegraph_1042912069",
+    "timestamp": 1797553082000,
+    "title": "Block agrees to $964M penalty over Cash App anti-money laundering failures",
+    "source": "Cointelegraph",
+    "category": "CRYPTO",
+    "url": "https://cointelegraph.com/news/block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "matchedNodes": [],
+    "surpriseScore": 0,
+    "impact": "MEDIUM"
+  },
+  {
     "id": "sec_MSTR_4@2026-12-17",
     "timestamp": 1797548742356,
     "title": "SEC EDGAR: MSTR — 7 инсайдерских форм Form 4/144 за 30д (последняя: 4@2026-12-17)",
@@ -12269,27 +12294,5 @@
     ],
     "surpriseScore": 0,
     "impact": "HIGH"
-  },
-  {
-    "id": "rss_Cointelegraph_1105492275",
-    "timestamp": 1794652446000,
-    "title": "Microsoft confirms global outage resolved, rules out cyberattack",
-    "source": "Cointelegraph",
-    "category": "CRYPTO",
-    "url": "https://cointelegraph.com/news/microsoft-365-outage-resolved-cyberattack-ruled-out?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "matchedNodes": [],
-    "surpriseScore": 0,
-    "impact": "MEDIUM"
-  },
-  {
-    "id": "rss_Cointelegraph_1600884324",
-    "timestamp": 1794643950000,
-    "title": "MegaETH parent cuts 20% of staff amid restructuring, AI push",
-    "source": "Cointelegraph",
-    "category": "CRYPTO",
-    "url": "https://cointelegraph.com/news/megaeth-parent-cuts-20-percent-staff-ai-push?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "matchedNodes": [],
-    "surpriseScore": 0,
-    "impact": "MEDIUM"
   }
 ]

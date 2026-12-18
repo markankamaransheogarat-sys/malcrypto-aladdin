@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "exportedAt": 1797548742345,
+  "exportedAt": 1797560387502,
   "nodes": [
     {
       "id": "ACTOR_HUANG",
@@ -122,8 +122,8 @@
       ],
       "systemicWeight": 0.96,
       "description": "Bellwether of global AI capex cycle and risk-on equity momentum.",
-      "price": 135.051,
-      "change24hPct": -1.97
+      "price": 137.77,
+      "change24hPct": 11.75
     },
     {
       "id": "EQ_TSMC",
@@ -138,8 +138,8 @@
       ],
       "systemicWeight": 0.85,
       "description": "Sole leading-edge fab for NVIDIA, Apple, and AMD GPUs.",
-      "price": 348.57,
-      "change24hPct": -2.38
+      "price": 357.1,
+      "change24hPct": 7.11
     },
     {
       "id": "EQ_AMD",
@@ -152,8 +152,8 @@
         "advanced micro devices"
       ],
       "systemicWeight": 0.76,
-      "price": 492.13,
-      "change24hPct": -2.97
+      "price": 507.18,
+      "change24hPct": 11.6
     },
     {
       "id": "EQ_QQQ",
@@ -182,8 +182,8 @@
         "microstrategy stock"
       ],
       "systemicWeight": 0.8,
-      "price": 57.48,
-      "change24hPct": -2.24
+      "price": 58.8,
+      "change24hPct": 9.64
     },
     {
       "id": "EQ_COIN",
@@ -197,8 +197,8 @@
         "brian armstrong"
       ],
       "systemicWeight": 0.82,
-      "price": 91.48,
-      "change24hPct": -1.5
+      "price": 92.87,
+      "change24hPct": 7.28
     },
     {
       "id": "MACRO_DXY",
@@ -255,7 +255,7 @@
         "tether"
       ],
       "systemicWeight": 0.96,
-      "price": 0.99875
+      "price": 0.9985
     },
     {
       "id": "INFRA_USDC",
@@ -268,7 +268,7 @@
         "circle"
       ],
       "systemicWeight": 0.89,
-      "price": 0.9998233500000002
+      "price": 0.9998428817
     },
     {
       "id": "INFRA_BINANCE",
