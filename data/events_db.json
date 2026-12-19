@@ -1,5 +1,16 @@
 [
   {
+    "id": "rss_CoinDesk_666665114",
+    "timestamp": 1797692400000,
+    "title": "Auditor downgraded pricing flaw 5 months before it cost Hylo depositors $9.9 million",
+    "source": "CoinDesk",
+    "category": "CRYPTO",
+    "url": "https://www.coindesk.com/business/2026/12/19/auditor-downgraded-pricing-flaw-5-months-before-it-cost-hylo-depositors-usd9-9-million",
+    "matchedNodes": [],
+    "surpriseScore": 0,
+    "impact": "MEDIUM"
+  },
+  {
     "id": "rss_CoinDesk_171539981",
     "timestamp": 1797685200000,
     "title": "Tether says it can put more money behind USDT after risky bitcoin, gold bets revive scrutiny",
@@ -18,6 +29,20 @@
     "id": "rss_CoinDesk_496064366",
     "timestamp": 1797683940000,
     "title": "Bitcoin tops $47,000 in 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts",
+    "source": "CoinDesk",
+    "category": "CRYPTO",
+    "url": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts",
+    "matchedNodes": [
+      "CRYPTO_BTC",
+      "CRYPTO_ETH"
+    ],
+    "surpriseScore": 0.58,
+    "impact": "CRITICAL"
+  },
+  {
+    "id": "rss_CoinDesk_772196805",
+    "timestamp": 1797683940000,
+    "title": "Bitcoin tops $47,000 after 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts",
     "source": "CoinDesk",
     "category": "CRYPTO",
     "url": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts",
@@ -12282,29 +12307,5 @@
     ],
     "surpriseScore": 0,
     "impact": "HIGH"
-  },
-  {
-    "id": "rss_CoinDesk_1350830242",
-    "timestamp": 1794815475000,
-    "title": "Bitcoin miners were hijacked and their BTC rewards redirected to an attacker",
-    "source": "CoinDesk",
-    "category": "CRYPTO",
-    "url": "https://www.coindesk.com/tech/2026/11/16/bitcoin-miners-were-hijacked-and-their-btc-rewards-redirected-to-an-attacker",
-    "matchedNodes": [
-      "CRYPTO_BTC"
-    ],
-    "surpriseScore": 0,
-    "impact": "HIGH"
-  },
-  {
-    "id": "rss_CoinDesk_1539538562",
-    "timestamp": 1794810462000,
-    "title": "Cardano holders vote down $5 million bid to buy warehouse copper",
-    "source": "CoinDesk",
-    "category": "CRYPTO",
-    "url": "https://www.coindesk.com/markets/2026/11/16/cardano-holders-vote-down-usd5-million-bid-to-buy-warehouse-copper",
-    "matchedNodes": [],
-    "surpriseScore": 0,
-    "impact": "MEDIUM"
   }
 ]
