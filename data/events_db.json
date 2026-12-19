@@ -1,5 +1,34 @@
 [
   {
+    "id": "rss_CoinDesk_171539981",
+    "timestamp": 1797685200000,
+    "title": "Tether says it can put more money behind USDT after risky bitcoin, gold bets revive scrutiny",
+    "source": "CoinDesk",
+    "category": "CRYPTO",
+    "url": "https://www.coindesk.com/business/2026/12/19/tether-says-it-can-put-more-money-behind-usdt-after-risky-bitcoin-gold-bets-revive-scrutiny",
+    "matchedNodes": [
+      "ACTOR_TETHER",
+      "INFRA_USDT",
+      "CRYPTO_BTC"
+    ],
+    "surpriseScore": 0,
+    "impact": "HIGH"
+  },
+  {
+    "id": "rss_CoinDesk_496064366",
+    "timestamp": 1797683940000,
+    "title": "Bitcoin tops $47,000 in 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts",
+    "source": "CoinDesk",
+    "category": "CRYPTO",
+    "url": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts",
+    "matchedNodes": [
+      "CRYPTO_BTC",
+      "CRYPTO_ETH"
+    ],
+    "surpriseScore": 0.58,
+    "impact": "CRITICAL"
+  },
+  {
     "id": "rss_CoinDesk_1907314144",
     "timestamp": 1797637348000,
     "title": "Army sergeant who won $400,000 on Polymarket Maduro trade convicted of wire fraud",
@@ -12277,30 +12306,5 @@
     "matchedNodes": [],
     "surpriseScore": 0,
     "impact": "MEDIUM"
-  },
-  {
-    "id": "rss_CoinDesk_1519446877",
-    "timestamp": 1794808901000,
-    "title": "Trump administration to name Nvidia, OpenAI and several others as AI national champions",
-    "source": "CoinDesk",
-    "category": "CRYPTO",
-    "url": "https://www.coindesk.com/markets/2026/11/16/trump-administration-to-name-nvidia-openai-and-several-others-as-u-s-ai-national-champions",
-    "matchedNodes": [
-      "EQ_NVDA",
-      "NAR_AI_COMPUTE"
-    ],
-    "surpriseScore": 0,
-    "impact": "HIGH"
-  },
-  {
-    "id": "rss_Cointelegraph_1943451797",
-    "timestamp": 1794806920000,
-    "title": "Aster CEO suspects foul play after token plunges 32% in minutes",
-    "source": "Cointelegraph",
-    "category": "CRYPTO",
-    "url": "https://cointelegraph.com/markets/aster-ceo-suspects-foul-play-after-token-plunges-32-in-minutes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "matchedNodes": [],
-    "surpriseScore": -0.63,
-    "impact": "CRITICAL"
   }
 ]
