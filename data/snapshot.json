@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "exportedAt": 1797647408146,
+  "exportedAt": 1797668923602,
   "nodes": [
     {
       "id": "ACTOR_HUANG",
@@ -138,8 +138,8 @@
       ],
       "systemicWeight": 0.85,
       "description": "Sole leading-edge fab for NVIDIA, Apple, and AMD GPUs.",
-      "price": 354.865,
-      "change24hPct": -0.62
+      "price": 355.06,
+      "change24hPct": -0.56
     },
     {
       "id": "EQ_AMD",
@@ -255,7 +255,7 @@
         "tether"
       ],
       "systemicWeight": 0.96,
-      "price": 0.99911
+      "price": 0.9992
     },
     {
       "id": "INFRA_USDC",
@@ -268,7 +268,7 @@
         "circle"
       ],
       "systemicWeight": 0.89,
-      "price": 0.9998143804999999
+      "price": 0.9998045229999999
     },
     {
       "id": "INFRA_BINANCE",
