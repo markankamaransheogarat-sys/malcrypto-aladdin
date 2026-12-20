@@ -1,5 +1,18 @@
 [
   {
+    "id": "rss_Cointelegraph_125950170",
+    "timestamp": 1797793200000,
+    "title": "Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
+    "source": "Cointelegraph",
+    "category": "CRYPTO",
+    "url": "https://cointelegraph.com/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "matchedNodes": [
+      "CRYPTO_BTC"
+    ],
+    "surpriseScore": 0,
+    "impact": "HIGH"
+  },
+  {
     "id": "rss_Cointelegraph_1317278194",
     "timestamp": 1797775200000,
     "title": "How the fight against financial crime is helping criminals",
@@ -12288,20 +12301,6 @@
     "matchedNodes": [
       "EQ_QQQ",
       "CRYPTO_BTC"
-    ],
-    "surpriseScore": 0,
-    "impact": "HIGH"
-  },
-  {
-    "id": "rss_CoinDesk_508422932",
-    "timestamp": 1794820987000,
-    "title": "FOMC minutes, Nvidia earnings, Russia’s retail crypto rules: Crypto Week Ahead",
-    "source": "CoinDesk",
-    "category": "CRYPTO",
-    "url": "https://www.coindesk.com/markets/2026/11/16/fomc-minutes-nvidia-earnings-russia-s-retail-crypto-rules-crypto-week-ahead",
-    "matchedNodes": [
-      "ACTOR_POWELL",
-      "EQ_NVDA"
     ],
     "surpriseScore": 0,
     "impact": "HIGH"
