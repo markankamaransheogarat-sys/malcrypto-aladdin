@@ -1,5 +1,27 @@
 [
   {
+    "id": "rss_Cointelegraph_1317278194",
+    "timestamp": 1797775200000,
+    "title": "How the fight against financial crime is helping criminals",
+    "source": "Cointelegraph",
+    "category": "CRYPTO",
+    "url": "https://cointelegraph.com/opinion/how-the-fight-against-financial-crime-is-helping-criminals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "matchedNodes": [],
+    "surpriseScore": 0,
+    "impact": "MEDIUM"
+  },
+  {
+    "id": "rss_Cointelegraph_1697146822",
+    "timestamp": 1797767580000,
+    "title": "Microsoft accelerates post-quantum encryption development: Reuters",
+    "source": "Cointelegraph",
+    "category": "CRYPTO",
+    "url": "https://cointelegraph.com/news/microsoft-speeds-up-post-quantum-encryption-overhaul-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "matchedNodes": [],
+    "surpriseScore": 0,
+    "impact": "MEDIUM"
+  },
+  {
     "id": "rss_Cointelegraph_2042701708",
     "timestamp": 1797757500000,
     "title": "Ethereum wallets should be quantum-safe without moving funds in 2027",
@@ -12283,27 +12305,5 @@
     ],
     "surpriseScore": 0,
     "impact": "HIGH"
-  },
-  {
-    "id": "rss_Cointelegraph_243311358",
-    "timestamp": 1794819050000,
-    "title": "DBS, JPMorgan’s Kinexys launch 24/7 transfers of tokenized deposits",
-    "source": "Cointelegraph",
-    "category": "CRYPTO",
-    "url": "https://cointelegraph.com/news/dbs-jpmorgans-kinexys-launch-tokenized-transfers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "matchedNodes": [],
-    "surpriseScore": 0,
-    "impact": "MEDIUM"
-  },
-  {
-    "id": "rss_CoinDesk_656415332",
-    "timestamp": 1794818760000,
-    "title": "JPMorgan and DBS let clients move dollars across borders on weekends",
-    "source": "CoinDesk",
-    "category": "CRYPTO",
-    "url": "https://www.coindesk.com/business/2026/11/16/j-p-morgan-and-dbs-let-clients-move-dollars-across-borders-on-weekends",
-    "matchedNodes": [],
-    "surpriseScore": 0,
-    "impact": "MEDIUM"
   }
 ]
