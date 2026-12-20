@@ -1,5 +1,18 @@
 [
   {
+    "id": "rss_CoinDesk_1928646339",
+    "timestamp": 1797805287000,
+    "title": "U.S. Senate confirms SEC, CFTC nominees who will have say over crypto rules",
+    "source": "CoinDesk",
+    "category": "CRYPTO",
+    "url": "https://www.coindesk.com/policy/2026/12/20/u-s-senate-confirms-sec-cftc-nominees-who-will-have-say-over-crypto-rules",
+    "matchedNodes": [
+      "ACTOR_SEC"
+    ],
+    "surpriseScore": 0,
+    "impact": "HIGH"
+  },
+  {
     "id": "rss_Cointelegraph_125950170",
     "timestamp": 1797793200000,
     "title": "Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
@@ -12281,20 +12294,6 @@
     "id": "rss_CoinDesk_1706008213",
     "timestamp": 1794821658000,
     "title": "Live updates: Bitcoin holds near weekend lows as Nasdaq sinks 2%",
-    "source": "CoinDesk",
-    "category": "CRYPTO",
-    "url": "https://www.coindesk.com/tech/2026/11/16/live-news-bitcoin-posts-sixth-weekly-loss-as-tech-stocks-and-metals-slide",
-    "matchedNodes": [
-      "EQ_QQQ",
-      "CRYPTO_BTC"
-    ],
-    "surpriseScore": 0,
-    "impact": "HIGH"
-  },
-  {
-    "id": "rss_CoinDesk_104554298",
-    "timestamp": 1794821658000,
-    "title": "Live updates: Bitcoin trades near $65,000 as Nasdaq closes with 2.5% loss",
     "source": "CoinDesk",
     "category": "CRYPTO",
     "url": "https://www.coindesk.com/tech/2026/11/16/live-news-bitcoin-posts-sixth-weekly-loss-as-tech-stocks-and-metals-slide",
