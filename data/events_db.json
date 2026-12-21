@@ -1,5 +1,29 @@
 [
   {
+    "id": "rss_Cointelegraph_942951424",
+    "timestamp": 1797816723000,
+    "title": "Microsoft CEO warns AI risks tipping the scales in favor of hackers",
+    "source": "Cointelegraph",
+    "category": "CRYPTO",
+    "url": "https://cointelegraph.com/news/microsoft-ceo-warns-ai-risks-tipping-the-scales-in-favor-of-hackers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "matchedNodes": [],
+    "surpriseScore": -0.66,
+    "impact": "CRITICAL"
+  },
+  {
+    "id": "rss_CoinDesk_426816464",
+    "timestamp": 1797812522000,
+    "title": "Adam Back sparks speculation with comment about Satoshi moving bitcoin",
+    "source": "CoinDesk",
+    "category": "CRYPTO",
+    "url": "https://www.coindesk.com/markets/2026/12/20/adam-back-tweet-about-satoshi-moving-his-bitcoin-sparks-sunday-speculations",
+    "matchedNodes": [
+      "CRYPTO_BTC"
+    ],
+    "surpriseScore": 0,
+    "impact": "HIGH"
+  },
+  {
     "id": "rss_CoinDesk_1928646339",
     "timestamp": 1797805287000,
     "title": "U.S. Senate confirms SEC, CFTC nominees who will have say over crypto rules",
@@ -12275,33 +12299,5 @@
     "matchedNodes": [],
     "surpriseScore": 0,
     "impact": "MEDIUM"
-  },
-  {
-    "id": "rss_Cointelegraph_1774685627",
-    "timestamp": 1794825545000,
-    "title": "BTC price tags 18-week low into Nvidia earnings: Three things to know in Bitcoin this week",
-    "source": "Cointelegraph",
-    "category": "CRYPTO",
-    "url": "https://cointelegraph.com/markets/btc-price-18-week-low-nvidia-three-things-know-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "matchedNodes": [
-      "EQ_NVDA",
-      "CRYPTO_BTC"
-    ],
-    "surpriseScore": 0,
-    "impact": "HIGH"
-  },
-  {
-    "id": "rss_CoinDesk_1706008213",
-    "timestamp": 1794821658000,
-    "title": "Live updates: Bitcoin holds near weekend lows as Nasdaq sinks 2%",
-    "source": "CoinDesk",
-    "category": "CRYPTO",
-    "url": "https://www.coindesk.com/tech/2026/11/16/live-news-bitcoin-posts-sixth-weekly-loss-as-tech-stocks-and-metals-slide",
-    "matchedNodes": [
-      "EQ_QQQ",
-      "CRYPTO_BTC"
-    ],
-    "surpriseScore": 0,
-    "impact": "HIGH"
   }
 ]
