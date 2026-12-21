@@ -1,5 +1,189 @@
 [
   {
+    "id": "rss_Cointelegraph_702231615",
+    "timestamp": 1797877601000,
+    "title": "Bitmine reaches 5% of Ether supply despite $11B in paper losses",
+    "source": "Cointelegraph",
+    "category": "CRYPTO",
+    "url": "https://cointelegraph.com/news/bitmine-reaches-5-ether-supply-despite-11b-paper-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "matchedNodes": [],
+    "surpriseScore": 0,
+    "impact": "MEDIUM"
+  },
+  {
+    "id": "rss_Cointelegraph_1184158921",
+    "timestamp": 1797874976000,
+    "title": "Bitcoin falls toward $45K as Iran vows to break US naval blockade",
+    "source": "Cointelegraph",
+    "category": "CRYPTO",
+    "url": "https://cointelegraph.com/news/bitcoin-falls-toward-45k-as-iran-vows-to-break-us-naval-blockade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "matchedNodes": [
+      "CRYPTO_BTC"
+    ],
+    "surpriseScore": 0,
+    "impact": "HIGH"
+  },
+  {
+    "id": "rss_Cointelegraph_567819320",
+    "timestamp": 1797871695000,
+    "title": "TAC bridge suffers 3rd security breach of 2026 as token plunges 88%",
+    "source": "Cointelegraph",
+    "category": "CRYPTO",
+    "url": "https://cointelegraph.com/news/tac-bridge-suffers-3rd-security-breach-2026-token-plunges?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "matchedNodes": [],
+    "surpriseScore": -0.63,
+    "impact": "CRITICAL"
+  },
+  {
+    "id": "rss_CoinDesk_832552207",
+    "timestamp": 1797871559000,
+    "title": "Tom Lee says Bitmine is done buying ether after amassing 5% of its supply",
+    "source": "CoinDesk",
+    "category": "CRYPTO",
+    "url": "https://www.coindesk.com/business/2026/12/21/bitmine-s-eth-buying-spree-is-done-tom-lee-says-leaving-firm-with-usd11-billion-in-paper-loss",
+    "matchedNodes": [],
+    "surpriseScore": 0,
+    "impact": "MEDIUM"
+  },
+  {
+    "id": "rss_CoinDesk_2128332059",
+    "timestamp": 1797861570000,
+    "title": "Bitcoin developers propose new ways to protect BTC without retiring existing security",
+    "source": "CoinDesk",
+    "category": "CRYPTO",
+    "url": "https://www.coindesk.com/tech/2026/12/21/bitcoin-developers-propose-new-ways-to-protect-btc-without-retiring-existing-security",
+    "matchedNodes": [
+      "CRYPTO_BTC"
+    ],
+    "surpriseScore": 0,
+    "impact": "HIGH"
+  },
+  {
+    "id": "rss_Cointelegraph_1769755202",
+    "timestamp": 1797861060000,
+    "title": "Aptos community approves post-quantum signatures with 100% support",
+    "source": "Cointelegraph",
+    "category": "CRYPTO",
+    "url": "https://cointelegraph.com/news/aptos-approves-post-quantum-signatures-100-support?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "matchedNodes": [],
+    "surpriseScore": 0,
+    "impact": "MEDIUM"
+  },
+  {
+    "id": "rss_Cointelegraph_468309906",
+    "timestamp": 1797859687000,
+    "title": "Strategy triples Bitcoin buying to 1,500 BTC as stock sales raise $630M",
+    "source": "Cointelegraph",
+    "category": "CRYPTO",
+    "url": "https://cointelegraph.com/news/strategy-500-btc-buy-stock-sales-raise-630-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "matchedNodes": [
+      "CRYPTO_BTC"
+    ],
+    "surpriseScore": 0,
+    "impact": "HIGH"
+  },
+  {
+    "id": "rss_Cointelegraph_1956422518",
+    "timestamp": 1797857635000,
+    "title": "Hong Kong tells crypto brokers to halt withdrawals unless they meet safeguards",
+    "source": "Cointelegraph",
+    "category": "CRYPTO",
+    "url": "https://cointelegraph.com/news/hong-kong-crypto-brokers-halt-withdrawals-safeguards?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "matchedNodes": [],
+    "surpriseScore": 0,
+    "impact": "MEDIUM"
+  },
+  {
+    "id": "rss_CoinDesk_912298809",
+    "timestamp": 1797857368000,
+    "title": "Ethereum plans to suspend security penalty over quantum attack concerns",
+    "source": "CoinDesk",
+    "category": "CRYPTO",
+    "url": "https://www.coindesk.com/tech/2026/12/21/ethereum-plans-to-suspend-security-penalty-over-quantum-attack-concerns",
+    "matchedNodes": [
+      "CRYPTO_ETH"
+    ],
+    "surpriseScore": 0,
+    "impact": "HIGH"
+  },
+  {
+    "id": "rss_Cointelegraph_765017228",
+    "timestamp": 1797855292000,
+    "title": "Coinbase, Kakao Pay partner on Korean won stablecoin business",
+    "source": "Cointelegraph",
+    "category": "CRYPTO",
+    "url": "https://cointelegraph.com/news/coinbase-kakao-pay-korean-won-stablecoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "matchedNodes": [
+      "EQ_COIN"
+    ],
+    "surpriseScore": 0,
+    "impact": "HIGH"
+  },
+  {
+    "id": "rss_CoinDesk_803539212",
+    "timestamp": 1797854528000,
+    "title": "Coinbase CEO says crypto’s speculative token era is over. Industry leaders largely agree.",
+    "source": "CoinDesk",
+    "category": "CRYPTO",
+    "url": "https://www.coindesk.com/markets/2026/12/21/coinbase-ceo-says-crypto-s-speculative-token-era-is-over-industry-leaders-largely-agree",
+    "matchedNodes": [
+      "EQ_COIN"
+    ],
+    "surpriseScore": 0,
+    "impact": "HIGH"
+  },
+  {
+    "id": "rss_Cointelegraph_1370591747",
+    "timestamp": 1797849131000,
+    "title": "US Senate confirms four new SEC, CFTC commissioners",
+    "source": "Cointelegraph",
+    "category": "CRYPTO",
+    "url": "https://cointelegraph.com/news/us-senate-confirms-sec-cftc-commissioners-crypto-regulations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "matchedNodes": [
+      "ACTOR_SEC"
+    ],
+    "surpriseScore": -0.6,
+    "impact": "CRITICAL"
+  },
+  {
+    "id": "rss_Cointelegraph_504345908",
+    "timestamp": 1797848550000,
+    "title": "Late Ondo founder’s mother wins key ruling in battle for control: Report",
+    "source": "Cointelegraph",
+    "category": "CRYPTO",
+    "url": "https://cointelegraph.com/news/ondo-founder-mother-win-battle-control?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "matchedNodes": [],
+    "surpriseScore": 0,
+    "impact": "MEDIUM"
+  },
+  {
+    "id": "rss_Cointelegraph_44072269",
+    "timestamp": 1797847700000,
+    "title": "Bitcoin slips below $46k after $900M in weekly ETF outflows",
+    "source": "Cointelegraph",
+    "category": "CRYPTO",
+    "url": "https://cointelegraph.com/markets/bitcoin-slips-46k-900m-weekly-etf-outflows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "matchedNodes": [
+      "CRYPTO_BTC",
+      "NAR_SPOT_ETF"
+    ],
+    "surpriseScore": -0.74,
+    "impact": "CRITICAL"
+  },
+  {
+    "id": "rss_CoinDesk_699577207",
+    "timestamp": 1797847350000,
+    "title": "Live updates: Bitcoin is heading for its first-ever back-to-back annual loss",
+    "source": "CoinDesk",
+    "category": "CRYPTO",
+    "url": "https://www.coindesk.com/markets/2026/12/21/bitcoin-is-heading-for-its-first-ever-back-to-back-annual-loss",
+    "matchedNodes": [
+      "CRYPTO_BTC"
+    ],
+    "surpriseScore": 0,
+    "impact": "HIGH"
+  },
+  {
     "id": "rss_CoinDesk_552417724",
     "timestamp": 1797844690000,
     "title": "Bitcoin is again struggling to join the Wall Street recovery. Here's why",
@@ -12118,186 +12302,6 @@
     "matchedNodes": [
       "EQ_NVDA",
       "CRYPTO_BTC"
-    ],
-    "surpriseScore": 0,
-    "impact": "HIGH"
-  },
-  {
-    "id": "rss_Cointelegraph_983460906",
-    "timestamp": 1794860282000,
-    "title": "Boris Johnson says UK must lead blockchain development despite crypto doubts",
-    "source": "Cointelegraph",
-    "category": "CRYPTO",
-    "url": "https://cointelegraph.com/news/boris-johnson-uk-must-lead-blockchain-development-despite-crypto-doubts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "matchedNodes": [],
-    "surpriseScore": 0,
-    "impact": "MEDIUM"
-  },
-  {
-    "id": "rss_Cointelegraph_320274051",
-    "timestamp": 1794858978000,
-    "title": "Coinbase and Broadridge propose standard for tokenized stock disclosures",
-    "source": "Cointelegraph",
-    "category": "CRYPTO",
-    "url": "https://cointelegraph.com/news/coinbase-broadridge-tokenized-stock-shareholder-notices?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "matchedNodes": [
-      "EQ_COIN"
-    ],
-    "surpriseScore": 0,
-    "impact": "HIGH"
-  },
-  {
-    "id": "rss_CoinDesk_1830358881",
-    "timestamp": 1794855259000,
-    "title": "U.S. Senate Democrats tell CFTC to back off its demand prediction markets defy bans",
-    "source": "CoinDesk",
-    "category": "CRYPTO",
-    "url": "https://www.coindesk.com/policy/2026/11/16/u-s-senate-democrats-tell-cftc-to-back-off-its-demand-prediction-markets-defy-bans",
-    "matchedNodes": [
-      "ACTOR_SEC"
-    ],
-    "surpriseScore": -0.63,
-    "impact": "CRITICAL"
-  },
-  {
-    "id": "rss_Cointelegraph_986037114",
-    "timestamp": 1794852469000,
-    "title": "Nvidia turmoil tests Bitcoin miners’ AI funding plans",
-    "source": "Cointelegraph",
-    "category": "CRYPTO",
-    "url": "https://cointelegraph.com/news/nvidia-turmoil-tests-bitcoin-miners-ai-funding-plans?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "matchedNodes": [
-      "EQ_NVDA",
-      "CRYPTO_BTC"
-    ],
-    "surpriseScore": 0,
-    "impact": "HIGH"
-  },
-  {
-    "id": "rss_Cointelegraph_1012529295",
-    "timestamp": 1794851353000,
-    "title": "Safe wallet reportedly loses $6.5M as Zodiac suspects key compromise",
-    "source": "Cointelegraph",
-    "category": "CRYPTO",
-    "url": "https://cointelegraph.com/news/safe-wallet-reportedly-loses-millions-after-key-compromise?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "matchedNodes": [],
-    "surpriseScore": 0,
-    "impact": "MEDIUM"
-  },
-  {
-    "id": "rss_CoinDesk_1534948664",
-    "timestamp": 1794847302000,
-    "title": "Lighter suspends all withdrawals after $10.4 million crypto exploit",
-    "source": "CoinDesk",
-    "category": "CRYPTO",
-    "url": "https://www.coindesk.com/tech/2026/11/16/lighter-suspends-all-withdrawals-after-usd10-4-million-crypto-exploit",
-    "matchedNodes": [],
-    "surpriseScore": -0.66,
-    "impact": "CRITICAL"
-  },
-  {
-    "id": "rss_Cointelegraph_1981993994",
-    "timestamp": 1794846412000,
-    "title": "Bitcoin price fails to hold $65K as US stocks drop further on AI nerves",
-    "source": "Cointelegraph",
-    "category": "CRYPTO",
-    "url": "https://cointelegraph.com/markets/bitcoin-price-fails-to-hold-65k-us-stocks-drop-on-ai-nerves?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "matchedNodes": [
-      "CRYPTO_BTC"
-    ],
-    "surpriseScore": 0,
-    "impact": "HIGH"
-  },
-  {
-    "id": "rss_CoinDesk_1530647186",
-    "timestamp": 1794844451000,
-    "title": "Brazil's central bank faces backlash over stablecoin money laundering remarks",
-    "source": "CoinDesk",
-    "category": "CRYPTO",
-    "url": "https://www.coindesk.com/business/2026/11/16/brazil-s-central-bank-faces-backlash-over-stablecoin-money-laundering-remarks",
-    "matchedNodes": [],
-    "surpriseScore": -0.63,
-    "impact": "CRITICAL"
-  },
-  {
-    "id": "rss_CoinDesk_1038702803",
-    "timestamp": 1794843899000,
-    "title": "German parliament proposes crypto seizures without criminal charges",
-    "source": "CoinDesk",
-    "category": "CRYPTO",
-    "url": "https://www.coindesk.com/policy/2026/11/16/german-parliament-proposes-crypto-seizures-without-criminal-charges",
-    "matchedNodes": [],
-    "surpriseScore": 0,
-    "impact": "MEDIUM"
-  },
-  {
-    "id": "rss_Cointelegraph_490624921",
-    "timestamp": 1794840946000,
-    "title": "Zelle picks Solana for ZelleUSD stablecoin and international payments",
-    "source": "Cointelegraph",
-    "category": "CRYPTO",
-    "url": "https://cointelegraph.com/news/zelle-solana-zelleusd-stablecoin-international-payments?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "matchedNodes": [
-      "CRYPTO_SOL"
-    ],
-    "surpriseScore": 0,
-    "impact": "HIGH"
-  },
-  {
-    "id": "rss_Cointelegraph_1488757815",
-    "timestamp": 1794838790000,
-    "title": "Lighter pauses withdrawals after reported $10M account theft",
-    "source": "Cointelegraph",
-    "category": "CRYPTO",
-    "url": "https://cointelegraph.com/news/lighter-dex-pauses-withdrawals-10m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "matchedNodes": [],
-    "surpriseScore": 0,
-    "impact": "MEDIUM"
-  },
-  {
-    "id": "rss_Cointelegraph_1499698435",
-    "timestamp": 1794838790000,
-    "title": "Lighter recovers $5M after $10M exploit linked to compromised API keys",
-    "source": "Cointelegraph",
-    "category": "CRYPTO",
-    "url": "https://cointelegraph.com/news/lighter-dex-pauses-withdrawals-10m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "matchedNodes": [],
-    "surpriseScore": -0.66,
-    "impact": "CRITICAL"
-  },
-  {
-    "id": "rss_Cointelegraph_987201263",
-    "timestamp": 1794835800000,
-    "title": "Banks are banning AI agents over security... and competition concerns",
-    "source": "Cointelegraph",
-    "category": "CRYPTO",
-    "url": "https://cointelegraph.com/magazine/banks-are-banning-ai-agents-over-security-and-competition-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "matchedNodes": [],
-    "surpriseScore": -0.63,
-    "impact": "CRITICAL"
-  },
-  {
-    "id": "rss_Cointelegraph_2013755395",
-    "timestamp": 1794835751000,
-    "title": "Strategy buys $33M in Bitcoin, spends $228M on STRC buybacks",
-    "source": "Cointelegraph",
-    "category": "CRYPTO",
-    "url": "https://cointelegraph.com/news/strategy-buy-485-bitcoin-228-million-strc-buyback?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "matchedNodes": [
-      "CRYPTO_BTC"
-    ],
-    "surpriseScore": 0,
-    "impact": "HIGH"
-  },
-  {
-    "id": "rss_CoinDesk_2142010493",
-    "timestamp": 1794834196000,
-    "title": "Solana drops ‘beta’ label after more than six years",
-    "source": "CoinDesk",
-    "category": "CRYPTO",
-    "url": "https://www.coindesk.com/tech/2026/11/16/solana-drops-beta-label-after-more-than-six-years",
-    "matchedNodes": [
-      "CRYPTO_SOL"
     ],
     "surpriseScore": 0,
     "impact": "HIGH"
