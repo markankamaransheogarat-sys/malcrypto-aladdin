@@ -1,5 +1,176 @@
 [
   {
+    "id": "rss_Cointelegraph_194494909",
+    "timestamp": 1797948298000,
+    "title": "USDC issuer Circle commits $300M to Arc derivatives deal with Variational",
+    "source": "Cointelegraph",
+    "category": "CRYPTO",
+    "url": "https://cointelegraph.com/news/circle-300-million-variational-arc-derivatives-deal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "matchedNodes": [
+      "INFRA_USDC"
+    ],
+    "surpriseScore": 0,
+    "impact": "HIGH"
+  },
+  {
+    "id": "rss_CoinDesk_237064192",
+    "timestamp": 1797946969000,
+    "title": "Kraken parent names Abra, Virgo as first firms to raise capital through tokenization platform",
+    "source": "CoinDesk",
+    "category": "CRYPTO",
+    "url": "https://www.coindesk.com/tokenization/2026/12/22/kraken-parent-names-abra-virgo-as-first-firms-to-raise-capital-through-tokenization-platform",
+    "matchedNodes": [],
+    "surpriseScore": 0,
+    "impact": "MEDIUM"
+  },
+  {
+    "id": "rss_Cointelegraph_1584048407",
+    "timestamp": 1797946339000,
+    "title": "Stacks moves up post-quantum upgrade target to Q1 2027",
+    "source": "Cointelegraph",
+    "category": "CRYPTO",
+    "url": "https://cointelegraph.com/news/stacks-quantum-resistant-bitcoin-transactions-q1-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "matchedNodes": [],
+    "surpriseScore": 0,
+    "impact": "MEDIUM"
+  },
+  {
+    "id": "rss_Cointelegraph_1851308077",
+    "timestamp": 1797944400000,
+    "title": "Bitcoin’s quantum dilemma could split the network in two, Shaulov says",
+    "source": "Cointelegraph",
+    "category": "CRYPTO",
+    "url": "https://cointelegraph.com/magazine/bitcoin-split-freezing-coins-risk-quantum-theft-shaulov?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "matchedNodes": [
+      "CRYPTO_BTC"
+    ],
+    "surpriseScore": 0,
+    "impact": "HIGH"
+  },
+  {
+    "id": "rss_CoinDesk_903584592",
+    "timestamp": 1797944316000,
+    "title": "Live updates: Bitcoin steady near $45,000 as tech sector stumbles",
+    "source": "CoinDesk",
+    "category": "CRYPTO",
+    "url": "https://www.coindesk.com/tech/2026/12/22/live-updates-bitcoin-steady-near-usd45-000-as-tech-sector-stumbles",
+    "matchedNodes": [
+      "CRYPTO_BTC"
+    ],
+    "surpriseScore": 0,
+    "impact": "HIGH"
+  },
+  {
+    "id": "rss_CoinDesk_168271651",
+    "timestamp": 1797942201000,
+    "title": "VanEck targets fintechs, stablecoin firms with new tokenized money market fund",
+    "source": "CoinDesk",
+    "category": "CRYPTO",
+    "url": "https://www.coindesk.com/tokenization/2026/12/22/vaneck-targets-fintechs-stablecoin-firms-with-new-tokenized-money-market-fund",
+    "matchedNodes": [],
+    "surpriseScore": 0,
+    "impact": "MEDIUM"
+  },
+  {
+    "id": "rss_Cointelegraph_100241342",
+    "timestamp": 1797942110000,
+    "title": "Russia passes bill with up to 5 years in prison for illegal crypto mining",
+    "source": "Cointelegraph",
+    "category": "CRYPTO",
+    "url": "https://cointelegraph.com/news/russia-pass-bill-prison-illegal-crypto-mining?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "matchedNodes": [],
+    "surpriseScore": 0,
+    "impact": "MEDIUM"
+  },
+  {
+    "id": "rss_Cointelegraph_798471718",
+    "timestamp": 1797940917000,
+    "title": "Banks vs crypto: Who is more resilient to AI and quantum threats?",
+    "source": "Cointelegraph",
+    "category": "CRYPTO",
+    "url": "https://cointelegraph.com/news/banks-vs-crypto-ai-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "matchedNodes": [],
+    "surpriseScore": -0.63,
+    "impact": "CRITICAL"
+  },
+  {
+    "id": "rss_CoinDesk_926998186",
+    "timestamp": 1797940512000,
+    "title": "BitGo wins $100 million in lawsuit against Galaxy Digital",
+    "source": "CoinDesk",
+    "category": "CRYPTO",
+    "url": "https://www.coindesk.com/policy/2026/12/22/bitgo-wins-usd100-million-in-lawsuit-against-galaxy-digital",
+    "matchedNodes": [
+      "ACTOR_SEC"
+    ],
+    "surpriseScore": -0.63,
+    "impact": "CRITICAL"
+  },
+  {
+    "id": "rss_Cointelegraph_78903591",
+    "timestamp": 1797939644000,
+    "title": "South Korea’s top Bitcoin treasury firm plans to sell all its Bitcoin",
+    "source": "Cointelegraph",
+    "category": "CRYPTO",
+    "url": "https://cointelegraph.com/news/south-korea-bitmax-sell-551-5-btc?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "matchedNodes": [
+      "CRYPTO_BTC"
+    ],
+    "surpriseScore": 0,
+    "impact": "HIGH"
+  },
+  {
+    "id": "rss_Cointelegraph_1739775571",
+    "timestamp": 1797936792000,
+    "title": "Eclipse announces wind-down 2 years after mainnet launch",
+    "source": "Cointelegraph",
+    "category": "CRYPTO",
+    "url": "https://cointelegraph.com/news/eclipse-wind-down-two-years-mainnet-launch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "matchedNodes": [],
+    "surpriseScore": 0,
+    "impact": "MEDIUM"
+  },
+  {
+    "id": "rss_Cointelegraph_259143217",
+    "timestamp": 1797934455000,
+    "title": "Bitcoin rebounds above $45K as Asian stocks slide on US chip bill",
+    "source": "Cointelegraph",
+    "category": "CRYPTO",
+    "url": "https://cointelegraph.com/markets/bitcoin-falls-45k-us-passes-ai-chip-export-curbs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "matchedNodes": [
+      "CRYPTO_BTC"
+    ],
+    "surpriseScore": 0,
+    "impact": "HIGH"
+  },
+  {
+    "id": "rss_CoinDesk_887957517",
+    "timestamp": 1797931929000,
+    "title": "Binance responds to Coinbase's Armstrong: What looked like noise was actually progress in technology",
+    "source": "CoinDesk",
+    "category": "CRYPTO",
+    "url": "https://www.coindesk.com/markets/2026/12/22/binance-responds-to-coinbase-s-armstrong-what-looked-like-noise-was-actually-progress-in-technology",
+    "matchedNodes": [
+      "EQ_COIN",
+      "INFRA_BINANCE"
+    ],
+    "surpriseScore": 0,
+    "impact": "HIGH"
+  },
+  {
+    "id": "rss_Cointelegraph_336790475",
+    "timestamp": 1797931676000,
+    "title": "Ether ETFs notch 3-day inflow streak as Bitcoin outflows resume",
+    "source": "Cointelegraph",
+    "category": "CRYPTO",
+    "url": "https://cointelegraph.com/markets/ether-etf-three-day-inflow-bitcoin-outflows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "matchedNodes": [
+      "CRYPTO_BTC"
+    ],
+    "surpriseScore": -0.27,
+    "impact": "HIGH"
+  },
+  {
     "id": "rss_CoinDesk_1051971188",
     "timestamp": 1797927047000,
     "title": "U.S. seizes 48 domains tied to crypto-linked Ponzi scheme PO Wealth Sharing, Vantapeak",
@@ -38,6 +209,19 @@
     "id": "rss_CoinDesk_1869139899",
     "timestamp": 1797920877000,
     "title": "Speculation is part of markets and is maturing, not dying, crypto execs tell Coinbase's Brian Armstrong",
+    "source": "CoinDesk",
+    "category": "CRYPTO",
+    "url": "https://www.coindesk.com/markets/2026/12/22/speculation-is-part-of-markets-and-is-maturing-not-dying-crypto-execs-tell-coinbase-s-brian-armstrong",
+    "matchedNodes": [
+      "EQ_COIN"
+    ],
+    "surpriseScore": 0,
+    "impact": "HIGH"
+  },
+  {
+    "id": "rss_CoinDesk_606319550",
+    "timestamp": 1797920877000,
+    "title": "Speculation isn't dying, it's relocating, crypto execs tell Coinbase CEO Armstrong",
     "source": "CoinDesk",
     "category": "CRYPTO",
     "url": "https://www.coindesk.com/markets/2026/12/22/speculation-is-part-of-markets-and-is-maturing-not-dying-crypto-execs-tell-coinbase-s-brian-armstrong",
@@ -12102,196 +12286,5 @@
     ],
     "surpriseScore": 0,
     "impact": "HIGH"
-  },
-  {
-    "id": "rss_CoinDesk_1232974934",
-    "timestamp": 1794920400000,
-    "title": "Decentralized exchange Grvt looks to makes commodity trading more predictable with stable funding perps",
-    "source": "CoinDesk",
-    "category": "CRYPTO",
-    "url": "https://www.coindesk.com/markets/2026/11/17/decentralized-exchange-grvt-makes-commodity-trading-more-predictable-with-stable-funding-perps",
-    "matchedNodes": [],
-    "surpriseScore": 0,
-    "impact": "MEDIUM"
-  },
-  {
-    "id": "rss_Cointelegraph_1101350779",
-    "timestamp": 1794918260000,
-    "title": "Revolut plans four blockchain-based funds for private markets, chair says",
-    "source": "Cointelegraph",
-    "category": "CRYPTO",
-    "url": "https://cointelegraph.com/news/revolut-four-blockchain-funds-private-markets?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "matchedNodes": [],
-    "surpriseScore": 0,
-    "impact": "MEDIUM"
-  },
-  {
-    "id": "rss_CoinDesk_957551153",
-    "timestamp": 1794917813000,
-    "title": "Crypto's 'casino-chips' are disappearing, adding to pain from spot ETF outflows",
-    "source": "CoinDesk",
-    "category": "CRYPTO",
-    "url": "https://www.coindesk.com/daybook-us/2026/11/17/crypto-s-casino-chips-are-disappearing-adding-to-pain-from-spot-etf-outflows",
-    "matchedNodes": [
-      "NAR_SPOT_ETF"
-    ],
-    "surpriseScore": -0.74,
-    "impact": "CRITICAL"
-  },
-  {
-    "id": "rss_CoinDesk_1726844748",
-    "timestamp": 1794916855000,
-    "title": "Ex-OpenAI researcher fund dumps bitcoin miners, cuts IREN 94% after portfolio slump",
-    "source": "CoinDesk",
-    "category": "CRYPTO",
-    "url": "https://www.coindesk.com/business/2026/11/17/ex-openai-researcher-fund-dumps-bitcoin-miners-cuts-iren-94-after-portfolio-slump",
-    "matchedNodes": [
-      "CRYPTO_BTC",
-      "NAR_AI_COMPUTE"
-    ],
-    "surpriseScore": 0,
-    "impact": "HIGH"
-  },
-  {
-    "id": "rss_Cointelegraph_544724576",
-    "timestamp": 1794915386000,
-    "title": "US senators seek SEC answers on tokenized stock money laundering risks",
-    "source": "Cointelegraph",
-    "category": "CRYPTO",
-    "url": "https://cointelegraph.com/news/us-senators-sec-tokenized-stock-safeguards?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "matchedNodes": [
-      "ACTOR_SEC"
-    ],
-    "surpriseScore": 0,
-    "impact": "HIGH"
-  },
-  {
-    "id": "rss_CoinDesk_2109225315",
-    "timestamp": 1794915367000,
-    "title": "Bitcoin remains penned in near $64,000 even as ETF outflow streak ends",
-    "source": "CoinDesk",
-    "category": "CRYPTO",
-    "url": "https://www.coindesk.com/markets/2026/11/17/bitcoin-remains-penned-in-near-usd64-000-even-as-etf-outflow-streak-ends",
-    "matchedNodes": [
-      "CRYPTO_BTC",
-      "NAR_SPOT_ETF"
-    ],
-    "surpriseScore": -0.58,
-    "impact": "CRITICAL"
-  },
-  {
-    "id": "rss_CoinDesk_2091291663",
-    "timestamp": 1794914991000,
-    "title": "Solana Foundation takes majority stake in crypto data provider CoinGecko",
-    "source": "CoinDesk",
-    "category": "CRYPTO",
-    "url": "https://www.coindesk.com/business/2026/11/17/solana-foundation-takes-majority-stake-in-crypto-data-provider-coingecko",
-    "matchedNodes": [
-      "CRYPTO_SOL"
-    ],
-    "surpriseScore": 0,
-    "impact": "HIGH"
-  },
-  {
-    "id": "rss_CoinDesk_1233739215",
-    "timestamp": 1794914758000,
-    "title": "New DeFi-yield generation targets ‘scam-like’ bank accounts that keep all the interest",
-    "source": "CoinDesk",
-    "category": "CRYPTO",
-    "url": "https://www.coindesk.com/business/2026/11/16/new-defi-yield-generation-targets-scam-like-bank-accounts-that-keep-all-the-interest",
-    "matchedNodes": [],
-    "surpriseScore": -0.63,
-    "impact": "CRITICAL"
-  },
-  {
-    "id": "rss_Cointelegraph_1874587973",
-    "timestamp": 1794914298000,
-    "title": "BlackRock’s Bitcoin ETF snaps $2.35B outflow streak amid extreme fear",
-    "source": "Cointelegraph",
-    "category": "CRYPTO",
-    "url": "https://cointelegraph.com/markets/blackrock-ibit-outflow-streak-end-extreme-fear?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "matchedNodes": [
-      "ACTOR_BLACKROCK",
-      "CRYPTO_BTC"
-    ],
-    "surpriseScore": -0.58,
-    "impact": "CRITICAL"
-  },
-  {
-    "id": "rss_Cointelegraph_650354914",
-    "timestamp": 1794914045000,
-    "title": "Bitcoin realized loss metric beats June high as open interest eyes 2-year low",
-    "source": "Cointelegraph",
-    "category": "CRYPTO",
-    "url": "https://cointelegraph.com/markets/bitcoin-realized-loss-metric-beats-june-high-open-interest-eyes-2-year-low?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "matchedNodes": [
-      "CRYPTO_BTC"
-    ],
-    "surpriseScore": 0.76,
-    "impact": "CRITICAL"
-  },
-  {
-    "id": "rss_CoinDesk_1278638971",
-    "timestamp": 1794912492000,
-    "title": "Fed Governor Michael Barr warns AI agents could trigger bank runs in minutes",
-    "source": "CoinDesk",
-    "category": "CRYPTO",
-    "url": "https://www.coindesk.com/business/2026/11/17/fed-governor-michael-barr-warns-ai-agents-could-trigger-bank-runs-in-minutes",
-    "matchedNodes": [
-      "ACTOR_POWELL"
-    ],
-    "surpriseScore": -0.63,
-    "impact": "CRITICAL"
-  },
-  {
-    "id": "rss_CoinDesk_333104267",
-    "timestamp": 1794911606000,
-    "title": "Live updates: Bitcoin and stocks continue slump as Huang signals interest in returning to Nvidia",
-    "source": "CoinDesk",
-    "category": "CRYPTO",
-    "url": "https://www.coindesk.com/business/2026/11/17/live-updates-bitcoin-holds-near-usd64-000-as-tech-slides-ahead-of-nvidia-earnings",
-    "matchedNodes": [
-      "ACTOR_HUANG",
-      "EQ_NVDA",
-      "CRYPTO_BTC"
-    ],
-    "surpriseScore": 0,
-    "impact": "HIGH"
-  },
-  {
-    "id": "rss_CoinDesk_1706602507",
-    "timestamp": 1794910938000,
-    "title": "Hackers plant crypto-stealing code on 178 major websites, including HSBC and Ledger",
-    "source": "CoinDesk",
-    "category": "CRYPTO",
-    "url": "https://www.coindesk.com/tech/2026/11/17/hackers-planted-crypto-stealing-code-on-178-organizations-sites-including-hsbc-bbc-and-ledger",
-    "matchedNodes": [],
-    "surpriseScore": -0.66,
-    "impact": "CRITICAL"
-  },
-  {
-    "id": "rss_CoinDesk_1670521740",
-    "timestamp": 1794910621000,
-    "title": "Nvidia faces first earnings test without Jensen Huang as AI stocks slide",
-    "source": "CoinDesk",
-    "category": "CRYPTO",
-    "url": "https://www.coindesk.com/markets/2026/11/17/nvidia-faces-first-earnings-test-without-jensen-huang-as-ai-stocks-slide",
-    "matchedNodes": [
-      "ACTOR_HUANG",
-      "EQ_NVDA"
-    ],
-    "surpriseScore": 0,
-    "impact": "HIGH"
-  },
-  {
-    "id": "rss_Cointelegraph_779291805",
-    "timestamp": 1794909959000,
-    "title": "Google says hackers use AI agents to find and exploit software flaws",
-    "source": "Cointelegraph",
-    "category": "CRYPTO",
-    "url": "https://cointelegraph.com/news/google-ai-agents-automated-cyberattacks-software-flaws?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "matchedNodes": [],
-    "surpriseScore": -0.79,
-    "impact": "CRITICAL"
   }
 ]
