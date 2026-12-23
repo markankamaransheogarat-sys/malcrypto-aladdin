@@ -1,5 +1,40 @@
 [
   {
+    "id": "rss_Cointelegraph_64027027",
+    "timestamp": 1797987318000,
+    "title": "US lawmakers urge crypto, banks to go post-quantum in ‘no-fail mission’",
+    "source": "Cointelegraph",
+    "category": "CRYPTO",
+    "url": "https://cointelegraph.com/news/us-lawmakers-urge-crypto-banks-to-go-post-quantum-in-no-fail-mission?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "matchedNodes": [],
+    "surpriseScore": -0.76,
+    "impact": "CRITICAL"
+  },
+  {
+    "id": "rss_Cointelegraph_475988341",
+    "timestamp": 1797980548000,
+    "title": "Crypto exchange Paribu halts withdrawals after hot wallet incident",
+    "source": "Cointelegraph",
+    "category": "CRYPTO",
+    "url": "https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "matchedNodes": [],
+    "surpriseScore": 0,
+    "impact": "MEDIUM"
+  },
+  {
+    "id": "rss_CoinDesk_552972478",
+    "timestamp": 1797977069000,
+    "title": "Bitcoin jumps to $48,000 as Anthropic's Claude has good things to say on cryptography upgrades",
+    "source": "CoinDesk",
+    "category": "CRYPTO",
+    "url": "https://www.coindesk.com/markets/2026/12/22/bitcoin-jumps-to-usd48-000-as-anthropic-s-claude-has-good-things-to-say-on-cryptography-upgrades",
+    "matchedNodes": [
+      "CRYPTO_BTC"
+    ],
+    "surpriseScore": 0,
+    "impact": "HIGH"
+  },
+  {
     "id": "sec_MSTR_4@2026-12-22",
     "timestamp": 1797974928450,
     "title": "SEC EDGAR: MSTR — 10 инсайдерских форм Form 4/144 за 30д (последняя: 4@2026-12-22)",
@@ -147,6 +182,19 @@
     "id": "rss_CoinDesk_903584592",
     "timestamp": 1797944316000,
     "title": "Live updates: Bitcoin steady near $45,000 as tech sector stumbles",
+    "source": "CoinDesk",
+    "category": "CRYPTO",
+    "url": "https://www.coindesk.com/tech/2026/12/22/live-updates-bitcoin-steady-near-usd45-000-as-tech-sector-stumbles",
+    "matchedNodes": [
+      "CRYPTO_BTC"
+    ],
+    "surpriseScore": 0,
+    "impact": "HIGH"
+  },
+  {
+    "id": "rss_CoinDesk_888303151",
+    "timestamp": 1797944316000,
+    "title": "Live updates: Bitcoin jolted higher after Anthropic research note on cryptography",
     "source": "CoinDesk",
     "category": "CRYPTO",
     "url": "https://www.coindesk.com/tech/2026/12/22/live-updates-bitcoin-steady-near-usd45-000-as-tech-sector-stumbles",
@@ -12229,52 +12277,6 @@
     "source": "Cointelegraph",
     "category": "CRYPTO",
     "url": "https://cointelegraph.com/news/eastern-europe-crypto-activity-decline-chainalysis?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "matchedNodes": [],
-    "surpriseScore": 0,
-    "impact": "MEDIUM"
-  },
-  {
-    "id": "rss_CoinDesk_1502395025",
-    "timestamp": 1794944757000,
-    "title": "Coinbase CEO says AI agents will account for '99.9%' of transactions within a decade",
-    "source": "CoinDesk",
-    "category": "CRYPTO",
-    "url": "https://www.coindesk.com/markets/2026/11/17/coinbase-ceo-says-ai-agents-will-account-for-99-9-of-transactions-within-a-decade",
-    "matchedNodes": [
-      "EQ_COIN"
-    ],
-    "surpriseScore": 0,
-    "impact": "HIGH"
-  },
-  {
-    "id": "rss_CoinDesk_1638936940",
-    "timestamp": 1794942960000,
-    "title": "Predictions platform Kalshi complies with order to halt Trump mention contracts",
-    "source": "CoinDesk",
-    "category": "CRYPTO",
-    "url": "https://www.coindesk.com/policy/2026/11/17/predictions-platform-kalshi-complies-with-order-to-halt-trump-mention-contracts",
-    "matchedNodes": [],
-    "surpriseScore": 0,
-    "impact": "MEDIUM"
-  },
-  {
-    "id": "rss_Cointelegraph_1292469778",
-    "timestamp": 1794937913000,
-    "title": "Lighter incident exposes risks beyond withdrawal controls",
-    "source": "Cointelegraph",
-    "category": "CRYPTO",
-    "url": "https://cointelegraph.com/news/lighter-incident-exposes-risks-beyond-withdrawal-controls?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "matchedNodes": [],
-    "surpriseScore": 0,
-    "impact": "MEDIUM"
-  },
-  {
-    "id": "rss_CoinDesk_834643873",
-    "timestamp": 1794937360000,
-    "title": "Druckenmiller says he is short copper, warns of economic weakness in 2027",
-    "source": "CoinDesk",
-    "category": "CRYPTO",
-    "url": "https://www.coindesk.com/business/2026/11/17/druckenmiller-says-he-is-short-copper-warns-of-economic-weakness-in-2027",
     "matchedNodes": [],
     "surpriseScore": 0,
     "impact": "MEDIUM"
