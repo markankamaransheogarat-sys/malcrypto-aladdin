@@ -1,5 +1,55 @@
 [
   {
+    "id": "rss_CoinDesk_1939353",
+    "timestamp": 1798008182000,
+    "title": "Inside Claude's review of bitcoin's quantum defenses and the gaps it found",
+    "source": "CoinDesk",
+    "category": "CRYPTO",
+    "url": "https://www.coindesk.com/tech/2026/12/23/anthropic-s-claude-flags-gaps-in-bitcoin-s-plan-to-guard-against-quantum-computers",
+    "matchedNodes": [
+      "CRYPTO_BTC"
+    ],
+    "surpriseScore": 0,
+    "impact": "HIGH"
+  },
+  {
+    "id": "rss_CoinDesk_1054863062",
+    "timestamp": 1798005751000,
+    "title": "Ethereum's plan to survive quantum computers favors its biggest ETH stakers",
+    "source": "CoinDesk",
+    "category": "CRYPTO",
+    "url": "https://www.coindesk.com/tech/2026/12/23/ethereum-s-plan-to-survive-quantum-computers-favors-its-biggest-eth-stakers",
+    "matchedNodes": [
+      "CRYPTO_ETH"
+    ],
+    "surpriseScore": 0,
+    "impact": "HIGH"
+  },
+  {
+    "id": "rss_CoinDesk_1942416112",
+    "timestamp": 1798003299000,
+    "title": "Zcash outperformed bitcoin in crypto's latest bounce. That's only half the story.",
+    "source": "CoinDesk",
+    "category": "CRYPTO",
+    "url": "https://www.coindesk.com/markets/2026/12/23/zcash-outperformed-bitcoin-in-crypto-s-latest-bounce-that-s-only-half-the-story",
+    "matchedNodes": [
+      "CRYPTO_BTC"
+    ],
+    "surpriseScore": 0,
+    "impact": "HIGH"
+  },
+  {
+    "id": "rss_Cointelegraph_125570766",
+    "timestamp": 1797998843000,
+    "title": "Governments take services offline as AI hackers threaten Christmas",
+    "source": "Cointelegraph",
+    "category": "CRYPTO",
+    "url": "https://cointelegraph.com/news/governments-take-services-offline-as-ai-hackers-threaten-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "matchedNodes": [],
+    "surpriseScore": -0.66,
+    "impact": "CRITICAL"
+  },
+  {
     "id": "rss_Cointelegraph_64027027",
     "timestamp": 1797987318000,
     "title": "US lawmakers urge crypto, banks to go post-quantum in ‘no-fail mission’",
@@ -14,6 +64,17 @@
     "id": "rss_Cointelegraph_475988341",
     "timestamp": 1797980548000,
     "title": "Crypto exchange Paribu halts withdrawals after hot wallet incident",
+    "source": "Cointelegraph",
+    "category": "CRYPTO",
+    "url": "https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "matchedNodes": [],
+    "surpriseScore": 0,
+    "impact": "MEDIUM"
+  },
+  {
+    "id": "rss_Cointelegraph_2022947529",
+    "timestamp": 1797980548000,
+    "title": "Crypto exchange Paribu to cover losses after hot wallet theft",
     "source": "Cointelegraph",
     "category": "CRYPTO",
     "url": "https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -12219,66 +12280,5 @@
     ],
     "surpriseScore": 0,
     "impact": "HIGH"
-  },
-  {
-    "id": "rss_Cointelegraph_763154017",
-    "timestamp": 1794954004000,
-    "title": "CFTC halts some Kalshi Trump mention markets over manipulation concerns",
-    "source": "Cointelegraph",
-    "category": "CRYPTO",
-    "url": "https://cointelegraph.com/news/cftc-kalshi-trump-mention-markets-review?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "matchedNodes": [
-      "ACTOR_SEC"
-    ],
-    "surpriseScore": 0,
-    "impact": "HIGH"
-  },
-  {
-    "id": "rss_Cointelegraph_453590283",
-    "timestamp": 1794952595000,
-    "title": "Maple Finance CEO targets up to $15B in assets by the end of 2027",
-    "source": "Cointelegraph",
-    "category": "CRYPTO",
-    "url": "https://cointelegraph.com/news/maple-finance-15b-assets-target-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "matchedNodes": [],
-    "surpriseScore": 0,
-    "impact": "MEDIUM"
-  },
-  {
-    "id": "rss_CoinDesk_1921427987",
-    "timestamp": 1794950750000,
-    "title": "Nvidia tops estimates, issues strong guidance; shares rise",
-    "source": "CoinDesk",
-    "category": "CRYPTO",
-    "url": "https://www.coindesk.com/markets/2026/11/17/nvidia-tops-estimates-issues-strong-guidance-adds-usd150-billion-to-buyback-authorization",
-    "matchedNodes": [
-      "EQ_NVDA"
-    ],
-    "surpriseScore": 0,
-    "impact": "HIGH"
-  },
-  {
-    "id": "rss_CoinDesk_1268717122",
-    "timestamp": 1794950750000,
-    "title": "Nvidia shares rise on earnings beat, raised outlook despite leadership uncertainty",
-    "source": "CoinDesk",
-    "category": "CRYPTO",
-    "url": "https://www.coindesk.com/markets/2026/11/17/nvidia-tops-estimates-issues-strong-guidance-adds-usd150-billion-to-buyback-authorization",
-    "matchedNodes": [
-      "EQ_NVDA"
-    ],
-    "surpriseScore": 0.62,
-    "impact": "CRITICAL"
-  },
-  {
-    "id": "rss_Cointelegraph_1528954939",
-    "timestamp": 1794945904000,
-    "title": "Eastern Europe crypto flows fall 7.9% as Ukraine draws $12B in stablecoins",
-    "source": "Cointelegraph",
-    "category": "CRYPTO",
-    "url": "https://cointelegraph.com/news/eastern-europe-crypto-activity-decline-chainalysis?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "matchedNodes": [],
-    "surpriseScore": 0,
-    "impact": "MEDIUM"
   }
 ]
