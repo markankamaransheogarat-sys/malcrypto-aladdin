@@ -1,5 +1,128 @@
 [
   {
+    "id": "rss_CoinDesk_1936726556",
+    "timestamp": 1798030581000,
+    "title": "Live updates: Bitcoin slips back to $46,000 as inflation data points to more rate hikes",
+    "source": "CoinDesk",
+    "category": "CRYPTO",
+    "url": "https://www.coindesk.com/tech/2026/12/23/live-updates-bitcoin-trading-near-usd47-000-ahead-of-key-inflation-data",
+    "matchedNodes": [
+      "MACRO_US10Y",
+      "CRYPTO_BTC"
+    ],
+    "surpriseScore": -0.63,
+    "impact": "CRITICAL"
+  },
+  {
+    "id": "rss_Cointelegraph_430475255",
+    "timestamp": 1798030494000,
+    "title": "UAE investor exits 49% WLFI stake ahead of US probes: Report",
+    "source": "Cointelegraph",
+    "category": "CRYPTO",
+    "url": "https://cointelegraph.com/news/uae-investor-exit-world-liberty-stake-us-probes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "matchedNodes": [],
+    "surpriseScore": 0,
+    "impact": "MEDIUM"
+  },
+  {
+    "id": "rss_Cointelegraph_370572237",
+    "timestamp": 1798029044000,
+    "title": "Ethereum devs back PQ Orbit for post-quantum consensus upgrade",
+    "source": "Cointelegraph",
+    "category": "CRYPTO",
+    "url": "https://cointelegraph.com/news/ethereum-devs-pq-orbit-post-quantum-consensus-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "matchedNodes": [
+      "CRYPTO_ETH"
+    ],
+    "surpriseScore": 0,
+    "impact": "HIGH"
+  },
+  {
+    "id": "rss_CoinDesk_1823704755",
+    "timestamp": 1798027741000,
+    "title": "XRP falls 19% in a month as sellers keep the upper hand on Binance",
+    "source": "CoinDesk",
+    "category": "CRYPTO",
+    "url": "https://www.coindesk.com/markets/2026/12/23/xrp-falls-19-in-a-month-as-sellers-keep-the-upper-hand-on-binance",
+    "matchedNodes": [
+      "INFRA_BINANCE"
+    ],
+    "surpriseScore": 0,
+    "impact": "HIGH"
+  },
+  {
+    "id": "rss_Cointelegraph_1552230155",
+    "timestamp": 1798026368000,
+    "title": "Paribu puts hot wallet theft at $13.6M as withdrawals resume",
+    "source": "Cointelegraph",
+    "category": "CRYPTO",
+    "url": "https://cointelegraph.com/news/paribu-13-6-million-hot-wallet-theft-withdrawals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "matchedNodes": [],
+    "surpriseScore": 0,
+    "impact": "MEDIUM"
+  },
+  {
+    "id": "rss_CoinDesk_1392649582",
+    "timestamp": 1798023930000,
+    "title": "Bitcoin traders cling to hedges down to $35,000 as $10.6 billion expiry nears",
+    "source": "CoinDesk",
+    "category": "CRYPTO",
+    "url": "https://www.coindesk.com/markets/2026/12/23/bitcoin-traders-cling-to-hedges-down-to-usd35-000-as-usd10-6-billion-expiry-nears",
+    "matchedNodes": [
+      "CRYPTO_BTC"
+    ],
+    "surpriseScore": 0,
+    "impact": "HIGH"
+  },
+  {
+    "id": "rss_Cointelegraph_1117420207",
+    "timestamp": 1798023600000,
+    "title": "How to survive a merry little crypto interrogation this Christmas",
+    "source": "Cointelegraph",
+    "category": "CRYPTO",
+    "url": "https://cointelegraph.com/magazine/how-to-survive-a-merry-little-crypto-interrogation-this-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "matchedNodes": [],
+    "surpriseScore": 0,
+    "impact": "MEDIUM"
+  },
+  {
+    "id": "rss_Cointelegraph_1156678525",
+    "timestamp": 1798022696000,
+    "title": "French working group wants Paris to become a tokenized stock hub by 2030",
+    "source": "Cointelegraph",
+    "category": "CRYPTO",
+    "url": "https://cointelegraph.com/news/paris-tokenized-stock-hub-2030-working-group?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "matchedNodes": [],
+    "surpriseScore": 0,
+    "impact": "MEDIUM"
+  },
+  {
+    "id": "rss_Cointelegraph_1602739948",
+    "timestamp": 1798018694000,
+    "title": "Bitcoin pares gains after rallying to $49K on Anthropic quantum review",
+    "source": "Cointelegraph",
+    "category": "CRYPTO",
+    "url": "https://cointelegraph.com/markets/bitcoin-pares-rallying-49k-anthropic-quantum-review?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "matchedNodes": [
+      "CRYPTO_BTC"
+    ],
+    "surpriseScore": 0.58,
+    "impact": "CRITICAL"
+  },
+  {
+    "id": "rss_Cointelegraph_801089679",
+    "timestamp": 1798016417000,
+    "title": "China takes another swing at Bitcoin mining, this time targets rig production",
+    "source": "Cointelegraph",
+    "category": "CRYPTO",
+    "url": "https://cointelegraph.com/news/china-hardware-sales-crypto-mining-ban?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "matchedNodes": [
+      "CRYPTO_BTC"
+    ],
+    "surpriseScore": 0,
+    "impact": "HIGH"
+  },
+  {
     "id": "rss_CoinDesk_1939353",
     "timestamp": 1798008182000,
     "title": "Inside Claude's review of bitcoin's quantum defenses and the gaps it found",
@@ -12154,131 +12277,5 @@
     "matchedNodes": [],
     "surpriseScore": -0.66,
     "impact": "CRITICAL"
-  },
-  {
-    "id": "rss_CoinDesk_47343079",
-    "timestamp": 1794986868000,
-    "title": "Live updates: Bitcoin stuck near $65,000 as popular 'basis trade' returns dry up",
-    "source": "CoinDesk",
-    "category": "CRYPTO",
-    "url": "https://www.coindesk.com/business/2026/11/18/live-updates-bitcoin-stuck-near-usd65-000-as-popular-basis-trade-returns-dry-up",
-    "matchedNodes": [
-      "CRYPTO_BTC"
-    ],
-    "surpriseScore": 0,
-    "impact": "HIGH"
-  },
-  {
-    "id": "rss_CoinDesk_1977146311",
-    "timestamp": 1794986868000,
-    "title": "Live updates: Bitcoin falls below $63,000, with Strategy’s STRC hitting lowest since August",
-    "source": "CoinDesk",
-    "category": "CRYPTO",
-    "url": "https://www.coindesk.com/business/2026/11/18/live-updates-bitcoin-stuck-near-usd65-000-as-popular-basis-trade-returns-dry-up",
-    "matchedNodes": [
-      "CRYPTO_BTC"
-    ],
-    "surpriseScore": 0,
-    "impact": "HIGH"
-  },
-  {
-    "id": "rss_CoinDesk_2093699204",
-    "timestamp": 1794986868000,
-    "title": "Bitcoin falls below $63,000 as Anthropic prices IPO at $83, raising nearly $100 billion",
-    "source": "CoinDesk",
-    "category": "CRYPTO",
-    "url": "https://www.coindesk.com/business/2026/11/18/live-updates-bitcoin-stuck-near-usd65-000-as-popular-basis-trade-returns-dry-up",
-    "matchedNodes": [
-      "CRYPTO_BTC"
-    ],
-    "surpriseScore": 0,
-    "impact": "HIGH"
-  },
-  {
-    "id": "rss_CoinDesk_2127370786",
-    "timestamp": 1794979810000,
-    "title": "U.S. judge says Ethereum has ‘no terms of use,’ clears MIT brothers of $25 million fraud",
-    "source": "CoinDesk",
-    "category": "CRYPTO",
-    "url": "https://www.coindesk.com/policy/2026/11/18/u-s-judge-says-ethereum-has-no-terms-of-use-clears-mit-brothers-of-usd25-million-fraud",
-    "matchedNodes": [
-      "CRYPTO_ETH"
-    ],
-    "surpriseScore": 0,
-    "impact": "HIGH"
-  },
-  {
-    "id": "rss_CoinDesk_733640115",
-    "timestamp": 1794976461000,
-    "title": "Bitcoin's 12% slide through key support looks scary, but history says give it 3 months.",
-    "source": "CoinDesk",
-    "category": "CRYPTO",
-    "url": "https://www.coindesk.com/markets/2026/11/18/bitcoin-s-rare-12-crash-through-its-200-week-average-has-a-bullish-track-record",
-    "matchedNodes": [
-      "CRYPTO_BTC"
-    ],
-    "surpriseScore": 0,
-    "impact": "HIGH"
-  },
-  {
-    "id": "rss_CoinDesk_392888145",
-    "timestamp": 1794976117000,
-    "title": "XRP whales moved $270 million during the selloff. The coins didn’t go to exchanges",
-    "source": "CoinDesk",
-    "category": "CRYPTO",
-    "url": "https://www.coindesk.com/markets/2026/11/18/xrp-whales-moved-usd270-million-during-the-selloff-the-coins-didn-t-go-to-exchanges",
-    "matchedNodes": [],
-    "surpriseScore": 0,
-    "impact": "MEDIUM"
-  },
-  {
-    "id": "rss_Cointelegraph_89055706",
-    "timestamp": 1794969592000,
-    "title": "Ledger hardware implant saga reaches Dubai’s Virgin Megastore",
-    "source": "Cointelegraph",
-    "category": "CRYPTO",
-    "url": "https://cointelegraph.com/news/ledger-hardware-implant-saga-reaches-dubais-virgin-megastore?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "matchedNodes": [],
-    "surpriseScore": 0,
-    "impact": "MEDIUM"
-  },
-  {
-    "id": "rss_CoinDesk_1485639268",
-    "timestamp": 1794962785000,
-    "title": "CFTC nominee questions public benefit of prediction markets as legal fight grows",
-    "source": "CoinDesk",
-    "category": "CRYPTO",
-    "url": "https://www.coindesk.com/policy/2026/11/17/nominee-says-u-s-cftc-must-think-hard-about-public-benefit-of-prediction-markets",
-    "matchedNodes": [
-      "ACTOR_SEC"
-    ],
-    "surpriseScore": 0,
-    "impact": "HIGH"
-  },
-  {
-    "id": "sec_COIN_4@2026-11-17",
-    "timestamp": 1794962183825,
-    "title": "SEC EDGAR: COIN — 1 инсайдерских форм Form 4/144 за 30д (последняя: 4@2026-11-17)",
-    "source": "SEC EDGAR",
-    "category": "INSIDER",
-    "matchedNodes": [
-      "EQ_COIN"
-    ],
-    "surpriseScore": 0.1,
-    "impact": "MEDIUM"
-  },
-  {
-    "id": "rss_Cointelegraph_2041760248",
-    "timestamp": 1794961003000,
-    "title": "Nvidia board rejects Huang comeback despite record $116B quarter",
-    "source": "Cointelegraph",
-    "category": "CRYPTO",
-    "url": "https://cointelegraph.com/markets/nvidia-board-rejects-huang-comeback-amid-record-116b-quarter?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "matchedNodes": [
-      "ACTOR_HUANG",
-      "EQ_NVDA"
-    ],
-    "surpriseScore": 0,
-    "impact": "HIGH"
   }
 ]
