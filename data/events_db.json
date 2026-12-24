@@ -1,5 +1,16 @@
 [
   {
+    "id": "rss_Cointelegraph_95029454",
+    "timestamp": 1798071648000,
+    "title": "5 unsettling ways AI could change privacy forever",
+    "source": "Cointelegraph",
+    "category": "CRYPTO",
+    "url": "https://cointelegraph.com/magazine/5-unsettling-ai-privacy-never-be-the-same?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "matchedNodes": [],
+    "surpriseScore": 0,
+    "impact": "MEDIUM"
+  },
+  {
     "id": "rss_Cointelegraph_427480041",
     "timestamp": 1798052413000,
     "title": "Crypto wallet tracker Cielo to shut down five months after trading bot acquisition",
@@ -12265,17 +12276,6 @@
       "CRYPTO_BTC"
     ],
     "surpriseScore": 0.62,
-    "impact": "CRITICAL"
-  },
-  {
-    "id": "rss_CoinDesk_1997219736",
-    "timestamp": 1794994301000,
-    "title": "Strategy stock could plunge 76% to $23, chart analyst warns",
-    "source": "CoinDesk",
-    "category": "CRYPTO",
-    "url": "https://www.coindesk.com/markets/2026/11/18/strategy-stock-could-crash-76-to-usd23-chart-analyst-warns",
-    "matchedNodes": [],
-    "surpriseScore": -0.63,
     "impact": "CRITICAL"
   }
 ]
