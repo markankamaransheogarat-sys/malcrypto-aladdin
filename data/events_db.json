@@ -1,5 +1,78 @@
 [
   {
+    "id": "rss_CoinDesk_864839239",
+    "timestamp": 1798092738000,
+    "title": "Experimental crypto projects are ditching decimals to let miners train AI",
+    "source": "CoinDesk",
+    "category": "CRYPTO",
+    "url": "https://www.coindesk.com/markets/2026/12/24/experimental-crypto-projects-are-ditching-decimals-to-let-miners-train-ai",
+    "matchedNodes": [],
+    "surpriseScore": 0,
+    "impact": "MEDIUM"
+  },
+  {
+    "id": "rss_CoinDesk_1338457994",
+    "timestamp": 1798091983000,
+    "title": "A proposed bitcoin quantum fix could take more than 1% of small balances in fees",
+    "source": "CoinDesk",
+    "category": "CRYPTO",
+    "url": "https://www.coindesk.com/tech/2026/12/24/a-proposed-bitcoin-quantum-fix-could-take-more-than-1-of-small-balances-in-fees",
+    "matchedNodes": [
+      "CRYPTO_BTC"
+    ],
+    "surpriseScore": 0,
+    "impact": "HIGH"
+  },
+  {
+    "id": "rss_CoinDesk_1784143201",
+    "timestamp": 1798090095000,
+    "title": "SOL Strategies has sold 35% of its Solana tokens since September to keep its lenders paid",
+    "source": "CoinDesk",
+    "category": "CRYPTO",
+    "url": "https://www.coindesk.com/markets/2026/12/24/sol-strategies-has-sold-35-of-its-solana-tokens-since-september-to-keep-its-lenders-paid",
+    "matchedNodes": [
+      "CRYPTO_SOL"
+    ],
+    "surpriseScore": 0,
+    "impact": "HIGH"
+  },
+  {
+    "id": "rss_Cointelegraph_628655243",
+    "timestamp": 1798086425000,
+    "title": "Over 70% of surveyed Korean banks, brokers eye stablecoin deals",
+    "source": "Cointelegraph",
+    "category": "CRYPTO",
+    "url": "https://cointelegraph.com/news/over-70-of-surveyed-korean-banks-brokers-eye-stablecoin-deals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "matchedNodes": [],
+    "surpriseScore": -0.63,
+    "impact": "CRITICAL"
+  },
+  {
+    "id": "rss_Cointelegraph_1929442435",
+    "timestamp": 1798080787000,
+    "title": "Singapore police, Tether recover $3.8M in stolen crypto in 6 hours",
+    "source": "Cointelegraph",
+    "category": "CRYPTO",
+    "url": "https://cointelegraph.com/news/singapore-police-tether-recover-38m-in-stolen-crypto-in-6-hours?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "matchedNodes": [
+      "ACTOR_TETHER",
+      "INFRA_USDT"
+    ],
+    "surpriseScore": 0,
+    "impact": "HIGH"
+  },
+  {
+    "id": "rss_Cointelegraph_2143128258",
+    "timestamp": 1798075706000,
+    "title": "Evernode to shut down and relaunch after hack, warns against buying EVR",
+    "source": "Cointelegraph",
+    "category": "CRYPTO",
+    "url": "https://cointelegraph.com/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "matchedNodes": [],
+    "surpriseScore": -0.66,
+    "impact": "CRITICAL"
+  },
+  {
     "id": "rss_Cointelegraph_95029454",
     "timestamp": 1798071648000,
     "title": "5 unsettling ways AI could change privacy forever",
@@ -12197,85 +12270,6 @@
     "url": "https://www.coindesk.com/markets/2026/11/18/bullish-beats-revenue-estimates-as-institutional-services-offset-sluggish-spot-crypto-volumes",
     "matchedNodes": [],
     "surpriseScore": 0.76,
-    "impact": "CRITICAL"
-  },
-  {
-    "id": "rss_CoinDesk_714634204",
-    "timestamp": 1795004714000,
-    "title": "Circle turns to DBS as banks build rival digital payment systems across Asia",
-    "source": "CoinDesk",
-    "category": "CRYPTO",
-    "url": "https://www.coindesk.com/business/2026/11/18/circle-turns-to-dbs-as-banks-build-rival-digital-payment-systems-across-asia",
-    "matchedNodes": [
-      "INFRA_USDC"
-    ],
-    "surpriseScore": -0.63,
-    "impact": "CRITICAL"
-  },
-  {
-    "id": "rss_CoinDesk_229547993",
-    "timestamp": 1795004100000,
-    "title": "Blaming Anthropic’s IPO for bitcoin’s slide is 'easy to believe,' but flawed, analysts say",
-    "source": "CoinDesk",
-    "category": "CRYPTO",
-    "url": "https://www.coindesk.com/daybook-us/2026/11/18/blaming-anthropic-s-ipo-for-bitcoin-s-slide-is-easy-to-believe-but-flawed-analysts-say",
-    "matchedNodes": [
-      "CRYPTO_BTC"
-    ],
-    "surpriseScore": 0,
-    "impact": "HIGH"
-  },
-  {
-    "id": "rss_CoinDesk_526853116",
-    "timestamp": 1795002172000,
-    "title": "Bitcoin drops as Nvidia earnings report drives stock index futures higher",
-    "source": "CoinDesk",
-    "category": "CRYPTO",
-    "url": "https://www.coindesk.com/markets/2026/11/18/bitcoin-drops-as-nvidia-earnings-report-drives-stock-index-futures-higher",
-    "matchedNodes": [
-      "EQ_NVDA",
-      "CRYPTO_BTC"
-    ],
-    "surpriseScore": 0,
-    "impact": "HIGH"
-  },
-  {
-    "id": "rss_CoinDesk_1956739894",
-    "timestamp": 1794999516000,
-    "title": "Bitcoin outpaces gold even as both assets tumble ahead of a likely Fed rate hike",
-    "source": "CoinDesk",
-    "category": "CRYPTO",
-    "url": "https://www.coindesk.com/markets/2026/11/18/bitcoin-outpaces-gold-even-as-both-assets-tumble-ahead-of-a-likely-fed-rate-hike",
-    "matchedNodes": [
-      "ACTOR_POWELL",
-      "CRYPTO_BTC"
-    ],
-    "surpriseScore": -0.63,
-    "impact": "CRITICAL"
-  },
-  {
-    "id": "rss_Cointelegraph_170373433",
-    "timestamp": 1794997987000,
-    "title": "Bitwise seeks Texas Stock Exchange listing for Zcash ETF",
-    "source": "Cointelegraph",
-    "category": "CRYPTO",
-    "url": "https://cointelegraph.com/news/bitwise-zcash-etf-texas-stock-exchange-listing?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "matchedNodes": [],
-    "surpriseScore": 0,
-    "impact": "MEDIUM"
-  },
-  {
-    "id": "rss_Cointelegraph_1950218901",
-    "timestamp": 1794997880000,
-    "title": "Bitcoin steadies after Nvidia’s earnings beat as $60K bids stand out",
-    "source": "Cointelegraph",
-    "category": "CRYPTO",
-    "url": "https://cointelegraph.com/markets/bitcoin-60k-liquidity-stocks-gain-nvidia-1158b-earnings-beat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "matchedNodes": [
-      "EQ_NVDA",
-      "CRYPTO_BTC"
-    ],
-    "surpriseScore": 0.62,
     "impact": "CRITICAL"
   }
 ]
