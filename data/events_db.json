@@ -1,5 +1,116 @@
 [
   {
+    "id": "rss_CoinDesk_1065101227",
+    "timestamp": 1798210800000,
+    "title": "It’s time to update the store-of-value definition in the age of AI and hacking",
+    "source": "CoinDesk",
+    "category": "CRYPTO",
+    "url": "https://www.coindesk.com/opinion/2026/12/25/it-s-time-to-update-the-store-of-value-definition-in-the-age-of-ai-and-hacking",
+    "matchedNodes": [],
+    "surpriseScore": -0.66,
+    "impact": "CRITICAL"
+  },
+  {
+    "id": "rss_CoinDesk_255848120",
+    "timestamp": 1798208670000,
+    "title": "Coinbase exploited for more than $80 million through deposit-processing bug",
+    "source": "CoinDesk",
+    "category": "CRYPTO",
+    "url": "https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million",
+    "matchedNodes": [
+      "EQ_COIN"
+    ],
+    "surpriseScore": -0.66,
+    "impact": "CRITICAL"
+  },
+  {
+    "id": "rss_Cointelegraph_991726997",
+    "timestamp": 1798205501000,
+    "title": "Coinbase confirms exploit on Christmas, says user funds safe",
+    "source": "Cointelegraph",
+    "category": "CRYPTO",
+    "url": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "matchedNodes": [
+      "EQ_COIN"
+    ],
+    "surpriseScore": -0.66,
+    "impact": "CRITICAL"
+  },
+  {
+    "id": "rss_CoinDesk_376984453",
+    "timestamp": 1798203600000,
+    "title": "The SEC is breaking down the barriers between Wall Street and crypto",
+    "source": "CoinDesk",
+    "category": "CRYPTO",
+    "url": "https://www.coindesk.com/tokenization/2026/12/25/the-sec-is-breaking-down-the-barriers-between-wall-street-and-crypto",
+    "matchedNodes": [
+      "ACTOR_SEC"
+    ],
+    "surpriseScore": 0,
+    "impact": "HIGH"
+  },
+  {
+    "id": "rss_CoinDesk_948059293",
+    "timestamp": 1798201800000,
+    "title": "Sanctioned Russian banking giant Sberbank rolls out bitcoin trading to all clients",
+    "source": "CoinDesk",
+    "category": "CRYPTO",
+    "url": "https://www.coindesk.com/markets/2026/12/25/sanctioned-russian-banking-giant-sberbank-rolls-out-bitcoin-trading-to-all-clients",
+    "matchedNodes": [
+      "CRYPTO_BTC"
+    ],
+    "surpriseScore": -0.63,
+    "impact": "CRITICAL"
+  },
+  {
+    "id": "rss_CoinDesk_1120957500",
+    "timestamp": 1798198200000,
+    "title": "Ripple brings forward XRP’s quantum security upgrade with March 2027 vote target",
+    "source": "CoinDesk",
+    "category": "CRYPTO",
+    "url": "https://www.coindesk.com/tech/2026/12/24/ripple-brings-forward-xrp-s-quantum-security-upgrade-with-march-2027-vote-target",
+    "matchedNodes": [],
+    "surpriseScore": 0,
+    "impact": "MEDIUM"
+  },
+  {
+    "id": "rss_Cointelegraph_1573877953",
+    "timestamp": 1798191745000,
+    "title": "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds",
+    "source": "Cointelegraph",
+    "category": "CRYPTO",
+    "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "matchedNodes": [
+      "CRYPTO_BTC"
+    ],
+    "surpriseScore": 0.58,
+    "impact": "CRITICAL"
+  },
+  {
+    "id": "rss_CoinDesk_565605996",
+    "timestamp": 1798191478000,
+    "title": "Cardano asks ADA voters to update its constitution ahead of a major upgrade",
+    "source": "CoinDesk",
+    "category": "CRYPTO",
+    "url": "https://www.coindesk.com/policy/2026/12/24/cardano-asks-ada-voters-to-update-its-constitution-ahead-of-a-major-upgrade",
+    "matchedNodes": [],
+    "surpriseScore": 0,
+    "impact": "MEDIUM"
+  },
+  {
+    "id": "rss_Cointelegraph_934770409",
+    "timestamp": 1798188247000,
+    "title": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
+    "source": "Cointelegraph",
+    "category": "CRYPTO",
+    "url": "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "matchedNodes": [
+      "CRYPTO_BTC"
+    ],
+    "surpriseScore": -0.74,
+    "impact": "CRITICAL"
+  },
+  {
     "id": "rss_CoinDesk_2082378782",
     "timestamp": 1798181119000,
     "title": "China moves to ban building, selling and even storing bitcoin mining machines",
@@ -16,6 +127,19 @@
     "id": "rss_CoinDesk_1462919282",
     "timestamp": 1798179141000,
     "title": "Bitcoin climbs toward $50,000 as oil slides and tech stocks bounce",
+    "source": "CoinDesk",
+    "category": "CRYPTO",
+    "url": "https://www.coindesk.com/markets/2026/12/25/bitcoin-climbs-toward-usd50-000-as-oil-slides-and-tech-stocks-bounce",
+    "matchedNodes": [
+      "CRYPTO_BTC"
+    ],
+    "surpriseScore": 0,
+    "impact": "HIGH"
+  },
+  {
+    "id": "rss_CoinDesk_1444947110",
+    "timestamp": 1798179141000,
+    "title": "Bitcoin jumps above $50,000 in Christmas trading as risk aversion eases",
     "source": "CoinDesk",
     "category": "CRYPTO",
     "url": "https://www.coindesk.com/markets/2026/12/25/bitcoin-climbs-toward-usd50-000-as-oil-slides-and-tech-stocks-bounce",
@@ -12148,125 +12272,6 @@
     "url": "https://cointelegraph.com/markets/fed-officials-saw-october-rate-hold-as-close-call-minutes-show?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "matchedNodes": [
       "ACTOR_POWELL"
-    ],
-    "surpriseScore": 0,
-    "impact": "HIGH"
-  },
-  {
-    "id": "rss_CoinDesk_2091252420",
-    "timestamp": 1795048426000,
-    "title": "Another U.S. appellate court goes against Kalshi, building the industry's legal headwinds",
-    "source": "CoinDesk",
-    "category": "CRYPTO",
-    "url": "https://www.coindesk.com/policy/2026/11/18/another-u-s-appellate-court-goes-against-kalshi-building-the-industry-s-legal-headwinds",
-    "matchedNodes": [],
-    "surpriseScore": 0,
-    "impact": "MEDIUM"
-  },
-  {
-    "id": "rss_Federal Reserve_764968165",
-    "timestamp": 1795044230003,
-    "title": "Minutes of the Federal Open Market Committee, October 27-28, 2026",
-    "source": "Federal Reserve",
-    "category": "MACRO",
-    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm",
-    "matchedNodes": [],
-    "surpriseScore": 0,
-    "impact": "MEDIUM"
-  },
-  {
-    "id": "rss_CoinDesk_1400104981",
-    "timestamp": 1795041000000,
-    "title": "Payward, the owner of crypto exchange Kraken, is buying its CEO’s venture capital business, Tribe",
-    "source": "CoinDesk",
-    "category": "CRYPTO",
-    "url": "https://www.coindesk.com/business/2026/11/18/payward-the-owner-of-crypto-exchange-kraken-is-buying-its-ceo-s-venture-capital-business-tribe",
-    "matchedNodes": [],
-    "surpriseScore": 0,
-    "impact": "MEDIUM"
-  },
-  {
-    "id": "rss_Cointelegraph_2132331461",
-    "timestamp": 1795039055000,
-    "title": "Tether invokes The Big Short in swipe at S&P over USDT reserve risks",
-    "source": "Cointelegraph",
-    "category": "CRYPTO",
-    "url": "https://cointelegraph.com/news/tether-usdt-sp-stability-assessment-reserve-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "matchedNodes": [
-      "ACTOR_TETHER",
-      "INFRA_USDT"
-    ],
-    "surpriseScore": 0,
-    "impact": "HIGH"
-  },
-  {
-    "id": "rss_Cointelegraph_877282814",
-    "timestamp": 1795036438000,
-    "title": "Ledger warns Berlin customers as hardware wallet tampering investigation expands",
-    "source": "Cointelegraph",
-    "category": "CRYPTO",
-    "url": "https://cointelegraph.com/news/ledger-warns-berlin-customers-hardware-wallet-investigation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "matchedNodes": [],
-    "surpriseScore": 0,
-    "impact": "MEDIUM"
-  },
-  {
-    "id": "rss_Cointelegraph_299766743",
-    "timestamp": 1795033926000,
-    "title": "Bain Capital Crypto leads $110M Variational round at $1.5B valuation",
-    "source": "Cointelegraph",
-    "category": "CRYPTO",
-    "url": "https://cointelegraph.com/news/variational-series-b-bain-capital-crypto?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "matchedNodes": [],
-    "surpriseScore": 0,
-    "impact": "MEDIUM"
-  },
-  {
-    "id": "rss_Cointelegraph_459142820",
-    "timestamp": 1795033237000,
-    "title": "Binance says it obtained $6.5B worldwide freezing order after hack",
-    "source": "Cointelegraph",
-    "category": "CRYPTO",
-    "url": "https://cointelegraph.com/news/binance-says-won-65b-worldwide-freezing-order-after-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "matchedNodes": [
-      "INFRA_BINANCE"
-    ],
-    "surpriseScore": -0.66,
-    "impact": "CRITICAL"
-  },
-  {
-    "id": "rss_Cointelegraph_1130656674",
-    "timestamp": 1795026472000,
-    "title": "MARA prices $185M debt offering after $1.1B Bitcoin sale",
-    "source": "Cointelegraph",
-    "category": "CRYPTO",
-    "url": "https://cointelegraph.com/markets/mara-long-ridge-debt-offering-bitcoin-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "matchedNodes": [
-      "CRYPTO_BTC"
-    ],
-    "surpriseScore": 0,
-    "impact": "HIGH"
-  },
-  {
-    "id": "rss_CoinDesk_1372305344",
-    "timestamp": 1795022523000,
-    "title": "A $1.5 billion crypto startup is taking on Hyperliquid with a Wall Street playbook",
-    "source": "CoinDesk",
-    "category": "CRYPTO",
-    "url": "https://www.coindesk.com/business/2026/11/18/a-usd1-5-billion-crypto-startup-is-taking-on-hyperliquid-with-a-wall-street-playbook",
-    "matchedNodes": [],
-    "surpriseScore": 0,
-    "impact": "MEDIUM"
-  },
-  {
-    "id": "rss_Cointelegraph_2139255795",
-    "timestamp": 1795021504000,
-    "title": "$25M Ethereum MEV acquittal tests criminal enforcement limits",
-    "source": "Cointelegraph",
-    "category": "CRYPTO",
-    "url": "https://cointelegraph.com/news/25m-ethereum-mev-acquittal-tests-criminal-enforcement-limits?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "matchedNodes": [
-      "CRYPTO_ETH"
     ],
     "surpriseScore": 0,
     "impact": "HIGH"
