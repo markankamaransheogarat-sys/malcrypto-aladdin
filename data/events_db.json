@@ -1,5 +1,29 @@
 [
   {
+    "id": "rss_CoinDesk_1498497768",
+    "timestamp": 1798288200000,
+    "title": "AI models built to catch bitcoin criminals look far better on paper than they are",
+    "source": "CoinDesk",
+    "category": "CRYPTO",
+    "url": "https://www.coindesk.com/tech/2026/12/23/ai-models-built-to-catch-bitcoin-criminals-look-far-better-on-paper-than-they-are",
+    "matchedNodes": [
+      "CRYPTO_BTC"
+    ],
+    "surpriseScore": 0,
+    "impact": "HIGH"
+  },
+  {
+    "id": "rss_Cointelegraph_1971152422",
+    "timestamp": 1798286400000,
+    "title": "EU’s MiCA crypto register shows cracks 2 years after rollout",
+    "source": "Cointelegraph",
+    "category": "CRYPTO",
+    "url": "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "matchedNodes": [],
+    "surpriseScore": 0,
+    "impact": "MEDIUM"
+  },
+  {
     "id": "rss_CoinDesk_2102964994",
     "timestamp": 1798250400000,
     "title": "Japan’s biggest power company sold its bitcoin miner business. An onsen may give it a second life.",
@@ -12253,29 +12277,5 @@
     ],
     "surpriseScore": 0.62,
     "impact": "CRITICAL"
-  },
-  {
-    "id": "rss_CoinDesk_641051555",
-    "timestamp": 1795066746000,
-    "title": "Ethereum block builders received the most in a $3.4 million vault hack, data shows",
-    "source": "CoinDesk",
-    "category": "CRYPTO",
-    "url": "https://www.coindesk.com/tech/2026/11/19/ethereum-block-builders-received-the-most-in-a-usd3-4-million-vault-hack-data-shows",
-    "matchedNodes": [
-      "CRYPTO_ETH"
-    ],
-    "surpriseScore": -0.66,
-    "impact": "CRITICAL"
-  },
-  {
-    "id": "rss_Cointelegraph_1561976570",
-    "timestamp": 1795066065000,
-    "title": "Senators warn GENIUS Act rules could push stablecoin firms toward federal oversight",
-    "source": "Cointelegraph",
-    "category": "CRYPTO",
-    "url": "https://cointelegraph.com/news/us-senators-genius-act-rules-favor-federal-stablecoin-issuers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "matchedNodes": [],
-    "surpriseScore": 0,
-    "impact": "MEDIUM"
   }
 ]
