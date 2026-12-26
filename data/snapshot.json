@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "exportedAt": 1798245386522,
+  "exportedAt": 1798267319168,
   "nodes": [
     {
       "id": "ACTOR_HUANG",
@@ -255,7 +255,7 @@
         "tether"
       ],
       "systemicWeight": 0.96,
-      "price": 0.99924
+      "price": 0.9992
     },
     {
       "id": "INFRA_USDC",
@@ -268,7 +268,7 @@
         "circle"
       ],
       "systemicWeight": 0.89,
-      "price": 0.9998695619999999
+      "price": 0.9998195180999999
     },
     {
       "id": "INFRA_BINANCE",
