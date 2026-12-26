@@ -1,5 +1,29 @@
 [
   {
+    "id": "rss_Cointelegraph_1613231536",
+    "timestamp": 1798308000000,
+    "title": "US crypto regulation: The year in review and what’s at stake in 2027",
+    "source": "Cointelegraph",
+    "category": "CRYPTO",
+    "url": "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "matchedNodes": [],
+    "surpriseScore": 0,
+    "impact": "MEDIUM"
+  },
+  {
+    "id": "rss_CoinDesk_1888980184",
+    "timestamp": 1798306200000,
+    "title": "Bitcoin’s 'Santa rally' reputation is mostly a myth, an 11-year review finds",
+    "source": "CoinDesk",
+    "category": "CRYPTO",
+    "url": "https://www.coindesk.com/markets/2026/12/26/bitcoin-s-santa-rally-reputation-is-mostly-a-myth-an-11-year-review-finds",
+    "matchedNodes": [
+      "CRYPTO_BTC"
+    ],
+    "surpriseScore": 0.58,
+    "impact": "CRITICAL"
+  },
+  {
     "id": "rss_CoinDesk_1498497768",
     "timestamp": 1798288200000,
     "title": "AI models built to catch bitcoin criminals look far better on paper than they are",
@@ -12251,31 +12275,5 @@
     ],
     "surpriseScore": 0,
     "impact": "HIGH"
-  },
-  {
-    "id": "rss_CoinDesk_113709029",
-    "timestamp": 1795069399000,
-    "title": "Fed's rate hike push may be a mistake. Here's why",
-    "source": "CoinDesk",
-    "category": "CRYPTO",
-    "url": "https://www.coindesk.com/markets/2026/11/19/fed-s-push-for-more-rate-hikes-leans-on-backward-looking-data-as-gas-prices-slide-analysts-argue",
-    "matchedNodes": [
-      "ACTOR_POWELL"
-    ],
-    "surpriseScore": -0.63,
-    "impact": "CRITICAL"
-  },
-  {
-    "id": "rss_Cointelegraph_2077033971",
-    "timestamp": 1795068000000,
-    "title": "Bitcoin carry trades could beat Treasury bills in 2027, Sygnum predicts",
-    "source": "Cointelegraph",
-    "category": "CRYPTO",
-    "url": "https://cointelegraph.com/markets/sygnum-bitcoin-carry-trades-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "matchedNodes": [
-      "CRYPTO_BTC"
-    ],
-    "surpriseScore": 0.62,
-    "impact": "CRITICAL"
   }
 ]
