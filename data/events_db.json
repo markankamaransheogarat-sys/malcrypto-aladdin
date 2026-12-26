@@ -1,5 +1,19 @@
 [
   {
+    "id": "rss_Cointelegraph_1569494057",
+    "timestamp": 1798235446000,
+    "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
+    "source": "Cointelegraph",
+    "category": "CRYPTO",
+    "url": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "matchedNodes": [
+      "CRYPTO_ETH",
+      "PROTO_LIDO"
+    ],
+    "surpriseScore": 0,
+    "impact": "HIGH"
+  },
+  {
     "id": "rss_Cointelegraph_1627962504",
     "timestamp": 1798221600000,
     "title": "Bitcoin went mainstream, but can it stay revolutionary?",
@@ -12263,18 +12277,5 @@
     ],
     "surpriseScore": -0.66,
     "impact": "CRITICAL"
-  },
-  {
-    "id": "rss_CoinDesk_134103708",
-    "timestamp": 1795063570000,
-    "title": "Bitcoin miner that sold its last BTC warns it may run short of cash for $1.2 billion AI deal",
-    "source": "CoinDesk",
-    "category": "CRYPTO",
-    "url": "https://www.coindesk.com/markets/2026/11/19/bitcoin-miner-that-sold-its-last-btc-warns-it-may-run-short-of-cash-for-usd1-2-billion-ai-deal",
-    "matchedNodes": [
-      "CRYPTO_BTC"
-    ],
-    "surpriseScore": 0,
-    "impact": "HIGH"
   }
 ]
