@@ -1,5 +1,27 @@
 [
   {
+    "id": "rss_CoinDesk_1494501317",
+    "timestamp": 1798399800000,
+    "title": "How to talk to journalists: State of Crypto",
+    "source": "CoinDesk",
+    "category": "CRYPTO",
+    "url": "https://www.coindesk.com/policy/2026/12/27/how-to-talk-to-journalists-state-of-crypto",
+    "matchedNodes": [],
+    "surpriseScore": 0,
+    "impact": "MEDIUM"
+  },
+  {
+    "id": "rss_Cointelegraph_1625607482",
+    "timestamp": 1798394400000,
+    "title": "The $10B question: Where is crypto safe after 2026?",
+    "source": "Cointelegraph",
+    "category": "CRYPTO",
+    "url": "https://cointelegraph.com/magazine/the-10b-question-where-crypto-safe-after-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "matchedNodes": [],
+    "surpriseScore": 0,
+    "impact": "MEDIUM"
+  },
+  {
     "id": "rss_Cointelegraph_881870387",
     "timestamp": 1798380000000,
     "title": "The West is building walls. Build your plan B first",
@@ -12250,29 +12272,5 @@
     ],
     "surpriseScore": 0,
     "impact": "HIGH"
-  },
-  {
-    "id": "rss_Cointelegraph_1438066215",
-    "timestamp": 1795078498000,
-    "title": "Singapore settles $77.5M tokenized bill sale with wholesale CBDC",
-    "source": "Cointelegraph",
-    "category": "CRYPTO",
-    "url": "https://cointelegraph.com/news/mas-issues-77m-tokenized-bills-singapore-dollar-test-network?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "matchedNodes": [],
-    "surpriseScore": 0,
-    "impact": "MEDIUM"
-  },
-  {
-    "id": "rss_Cointelegraph_187003961",
-    "timestamp": 1795076779000,
-    "title": "Bitcoin ETF assets fall to three-month low as 2026 net outflows top $2.5B",
-    "source": "Cointelegraph",
-    "category": "CRYPTO",
-    "url": "https://cointelegraph.com/markets/bitcoin-etf-assets-three-month-low-78-billion?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "matchedNodes": [
-      "CRYPTO_BTC"
-    ],
-    "surpriseScore": -0.74,
-    "impact": "CRITICAL"
   }
 ]
