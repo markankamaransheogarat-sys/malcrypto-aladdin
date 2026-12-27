@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "exportedAt": 1798401803525,
+  "exportedAt": 1798415626056,
   "nodes": [
     {
       "id": "ACTOR_HUANG",
@@ -268,7 +268,7 @@
         "circle"
       ],
       "systemicWeight": 0.89,
-      "price": 0.9998145696499999
+      "price": 0.9997546022
     },
     {
       "id": "INFRA_BINANCE",
