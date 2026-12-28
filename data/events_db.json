@@ -1,5 +1,56 @@
 [
   {
+    "id": "rss_Cointelegraph_177869769",
+    "timestamp": 1798433419000,
+    "title": "No ‘Merry Christmas’ for crypto as holiday hacks hit record high",
+    "source": "Cointelegraph",
+    "category": "CRYPTO",
+    "url": "https://cointelegraph.com/news/no-merry-christmas-for-crypto-as-holiday-hacks-hit-record-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "matchedNodes": [],
+    "surpriseScore": -0.07,
+    "impact": "MEDIUM"
+  },
+  {
+    "id": "rss_CoinDesk_831440474",
+    "timestamp": 1798430665000,
+    "title": "Bitcoin slips under $48,500 as Trump clears way for China chip curbs",
+    "source": "CoinDesk",
+    "category": "CRYPTO",
+    "url": "https://www.coindesk.com/markets/2026/12/28/bitcoin-slips-under-usd48-500-as-trump-clears-way-for-china-chip-curbs",
+    "matchedNodes": [
+      "CRYPTO_BTC"
+    ],
+    "surpriseScore": 0,
+    "impact": "HIGH"
+  },
+  {
+    "id": "rss_Cointelegraph_744236742",
+    "timestamp": 1798428504000,
+    "title": "Bitcoin slips to $48.5K as Christmas rally loses steam again",
+    "source": "Cointelegraph",
+    "category": "CRYPTO",
+    "url": "https://cointelegraph.com/markets/bitcoin-slips-to-485k-as-christmas-rally-loses-steam?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "matchedNodes": [
+      "CRYPTO_BTC"
+    ],
+    "surpriseScore": 0.58,
+    "impact": "CRITICAL"
+  },
+  {
+    "id": "rss_Cointelegraph_814987638",
+    "timestamp": 1798422083000,
+    "title": "Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest",
+    "source": "Cointelegraph",
+    "category": "CRYPTO",
+    "url": "https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "matchedNodes": [
+      "EQ_COIN",
+      "CRYPTO_BTC"
+    ],
+    "surpriseScore": -0.12,
+    "impact": "HIGH"
+  },
+  {
     "id": "rss_CoinDesk_1494501317",
     "timestamp": 1798399800000,
     "title": "How to talk to journalists: State of Crypto",
@@ -12221,54 +12272,6 @@
     "url": "https://www.coindesk.com/markets/2026/11/19/live-updates-bitcoin-nears-usd64-000-as-anthropic-s-record-ipo-lifts-tech",
     "matchedNodes": [
       "CRYPTO_BTC"
-    ],
-    "surpriseScore": 0,
-    "impact": "HIGH"
-  },
-  {
-    "id": "rss_CoinDesk_356998519",
-    "timestamp": 1795085306000,
-    "title": "Live updates: Bitcoin plunges to lowest since July as Anthropic gains, but broader markets tumble",
-    "source": "CoinDesk",
-    "category": "CRYPTO",
-    "url": "https://www.coindesk.com/markets/2026/11/19/live-updates-bitcoin-nears-usd64-000-as-anthropic-s-record-ipo-lifts-tech",
-    "matchedNodes": [
-      "CRYPTO_BTC"
-    ],
-    "surpriseScore": -0.63,
-    "impact": "CRITICAL"
-  },
-  {
-    "id": "rss_CoinDesk_1258918246",
-    "timestamp": 1795084776000,
-    "title": "Singapore settles $77.5 million tokenized bill sale in local CBDC",
-    "source": "CoinDesk",
-    "category": "CRYPTO",
-    "url": "https://www.coindesk.com/business/2026/11/19/singapore-settles-usd77-5-million-tokenized-bill-sale-in-local-cbdc",
-    "matchedNodes": [],
-    "surpriseScore": 0,
-    "impact": "MEDIUM"
-  },
-  {
-    "id": "rss_Cointelegraph_752447337",
-    "timestamp": 1795084325000,
-    "title": "IOSCO warns quantum upgrades could slow blockchains, leave security gaps",
-    "source": "Cointelegraph",
-    "category": "CRYPTO",
-    "url": "https://cointelegraph.com/news/iosco-quantum-blockchain-upgrades-security-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "matchedNodes": [],
-    "surpriseScore": 0,
-    "impact": "MEDIUM"
-  },
-  {
-    "id": "rss_CoinDesk_1664318281",
-    "timestamp": 1795083732000,
-    "title": "Roundhill scraps Solana and XRP income ETFs as rival funds indicate low demand",
-    "source": "CoinDesk",
-    "category": "CRYPTO",
-    "url": "https://www.coindesk.com/markets/2026/11/19/roundhill-scraps-solana-and-xrp-income-etfs-as-rival-funds-attract-just-usd12-million",
-    "matchedNodes": [
-      "CRYPTO_SOL"
     ],
     "surpriseScore": 0,
     "impact": "HIGH"

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T23:53:49.380Z",
+  "generatedAt": "2026-12-28T04:57:04.090Z",
   "systemHealthStatus": "НЕТ_ДАННЫХ",
   "liveVerdicts": {
     "total": 0,
@@ -9,7 +9,7 @@
     "avgReturnPct": 0
   },
   "liveHorizons24h": {
-    "total": 126,
+    "total": 127,
     "resolved": 0,
     "p10p90CoveragePct": 0,
     "avgBrierScore": 0,
