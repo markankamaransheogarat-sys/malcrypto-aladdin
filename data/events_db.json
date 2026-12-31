@@ -1,5 +1,68 @@
 [
   {
+    "id": "rss_Cointelegraph_1378188305",
+    "timestamp": 1798712750000,
+    "title": "Bitcoin active addresses fall 11% in a week to lowest since 2019",
+    "source": "Cointelegraph",
+    "category": "CRYPTO",
+    "url": "https://cointelegraph.com/markets/bitcoin-active-addresses-fall-2019-levels-return?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "matchedNodes": [
+      "CRYPTO_BTC"
+    ],
+    "surpriseScore": 0,
+    "impact": "HIGH"
+  },
+  {
+    "id": "rss_Cointelegraph_817248785",
+    "timestamp": 1798706309000,
+    "title": "Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026",
+    "source": "Cointelegraph",
+    "category": "CRYPTO",
+    "url": "https://cointelegraph.com/news/bitcoin-etfs-53m-inflows-final-trading-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "matchedNodes": [
+      "CRYPTO_BTC"
+    ],
+    "surpriseScore": 0.74,
+    "impact": "CRITICAL"
+  },
+  {
+    "id": "rss_CoinDesk_77230653",
+    "timestamp": 1798702155000,
+    "title": "U.S. agencies, led by NSA, call for urgent post-quantum upgrade as older encryption faces faster phase-out",
+    "source": "CoinDesk",
+    "category": "CRYPTO",
+    "url": "https://www.coindesk.com/markets/2026/12/31/u-s-agencies-led-by-nsa-call-for-urgent-post-quantum-upgrade-as-older-encryption-faces-faster-phase-out",
+    "matchedNodes": [],
+    "surpriseScore": 0,
+    "impact": "MEDIUM"
+  },
+  {
+    "id": "rss_Cointelegraph_947028891",
+    "timestamp": 1798693747000,
+    "title": "Bitcoin dev stands by Waystone compromise despite NSA warning",
+    "source": "Cointelegraph",
+    "category": "CRYPTO",
+    "url": "https://cointelegraph.com/news/bitcoin-dev-stands-by-waystone-compromise-despite-nsa-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "matchedNodes": [
+      "CRYPTO_BTC"
+    ],
+    "surpriseScore": -0.6,
+    "impact": "CRITICAL"
+  },
+  {
+    "id": "rss_CoinDesk_1149696551",
+    "timestamp": 1798691991000,
+    "title": "Bitcoin jumps above $51,000, and ZEC and DASH steal the show",
+    "source": "CoinDesk",
+    "category": "CRYPTO",
+    "url": "https://www.coindesk.com/markets/2026/12/31/bitcoin-jumps-above-usd51-000-and-zec-and-dash-steal-the-show",
+    "matchedNodes": [
+      "CRYPTO_BTC"
+    ],
+    "surpriseScore": 0,
+    "impact": "HIGH"
+  },
+  {
     "id": "rss_Cointelegraph_1101547210",
     "timestamp": 1798683245000,
     "title": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated",
@@ -16,6 +79,17 @@
     "id": "rss_Cointelegraph_1588003424",
     "timestamp": 1798673218000,
     "title": "US agencies name cryptographic algorithms at risk from AI advances",
+    "source": "Cointelegraph",
+    "category": "CRYPTO",
+    "url": "https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "matchedNodes": [],
+    "surpriseScore": 0,
+    "impact": "MEDIUM"
+  },
+  {
+    "id": "rss_Cointelegraph_72118526",
+    "timestamp": 1798673218000,
+    "title": "NSA names cryptographic algorithms at risk from AI advances",
     "source": "Cointelegraph",
     "category": "CRYPTO",
     "url": "https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -12198,79 +12272,5 @@
     "matchedNodes": [],
     "surpriseScore": 0,
     "impact": "MEDIUM"
-  },
-  {
-    "id": "rss_Cointelegraph_869471485",
-    "timestamp": 1795421332000,
-    "title": "Bitcoin ETFs shed $1.8B in third-largest weekly outflow",
-    "source": "Cointelegraph",
-    "category": "CRYPTO",
-    "url": "https://cointelegraph.com/markets/bitcoin-etfs-third-largest-weekly-outflows-1-8-billion?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "matchedNodes": [
-      "CRYPTO_BTC"
-    ],
-    "surpriseScore": -0.58,
-    "impact": "CRITICAL"
-  },
-  {
-    "id": "rss_CoinDesk_1882273973",
-    "timestamp": 1795419930000,
-    "title": "Crypto thieves are using online ads to infect iPhones with a single tap, research finds",
-    "source": "CoinDesk",
-    "category": "CRYPTO",
-    "url": "https://www.coindesk.com/tech/2026/11/23/moldyroost-malvertizing-campaign-uses-one-tap-iphone-hacks-to-hunt-crypto-wallet-keys-research-shows",
-    "matchedNodes": [],
-    "surpriseScore": 0,
-    "impact": "MEDIUM"
-  },
-  {
-    "id": "rss_CoinDesk_701575063",
-    "timestamp": 1795418325000,
-    "title": "This Swedish bitcoin treasury firm lost 30 BTC trading part of its own stack",
-    "source": "CoinDesk",
-    "category": "CRYPTO",
-    "url": "https://www.coindesk.com/markets/2026/11/23/this-swedish-bitcoin-treasury-firm-lost-30-btc-trading-part-of-its-own-stack",
-    "matchedNodes": [
-      "CRYPTO_BTC"
-    ],
-    "surpriseScore": 0,
-    "impact": "HIGH"
-  },
-  {
-    "id": "rss_CoinDesk_637254152",
-    "timestamp": 1795414545000,
-    "title": "Cardano holders are turning down a $4 million request for running its flagship event",
-    "source": "CoinDesk",
-    "category": "CRYPTO",
-    "url": "https://www.coindesk.com/markets/2026/11/23/cardano-holders-are-turning-down-a-usd4-million-request-for-running-its-flagship-event",
-    "matchedNodes": [],
-    "surpriseScore": 0,
-    "impact": "MEDIUM"
-  },
-  {
-    "id": "rss_CoinDesk_1796163040",
-    "timestamp": 1795412542000,
-    "title": "Bitcoin sold for $17,000 on Kraken's Canadian dollar market, and the trades stand",
-    "source": "CoinDesk",
-    "category": "CRYPTO",
-    "url": "https://www.coindesk.com/markets/2026/11/23/bitcoin-sold-for-usd17-000-on-kraken-s-canadian-dollar-market-and-the-trades-stand",
-    "matchedNodes": [
-      "CRYPTO_BTC"
-    ],
-    "surpriseScore": 0,
-    "impact": "HIGH"
-  },
-  {
-    "id": "rss_CoinDesk_1661840196",
-    "timestamp": 1795409147000,
-    "title": "Market rout kills 50 basis points December Fed rate hike bets",
-    "source": "CoinDesk",
-    "category": "CRYPTO",
-    "url": "https://www.coindesk.com/markets/2026/11/23/market-rout-kills-50-basis-points-december-fed-rate-hike-bets",
-    "matchedNodes": [
-      "ACTOR_POWELL"
-    ],
-    "surpriseScore": -0.63,
-    "impact": "CRITICAL"
   }
 ]
