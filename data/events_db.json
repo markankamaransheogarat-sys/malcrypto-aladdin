@@ -1,5 +1,42 @@
 [
   {
+    "id": "rss_Cointelegraph_1332719597",
+    "timestamp": 1798810383000,
+    "title": "US Bitcoin ETFs post first annual net outflows as investors pull $7.3B",
+    "source": "Cointelegraph",
+    "category": "CRYPTO",
+    "url": "https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "matchedNodes": [
+      "CRYPTO_BTC"
+    ],
+    "surpriseScore": -0.74,
+    "impact": "CRITICAL"
+  },
+  {
+    "id": "rss_Cointelegraph_986749035",
+    "timestamp": 1798806041000,
+    "title": "Bitcoin starts 2027 below $50K as economist warns of familiar risks",
+    "source": "Cointelegraph",
+    "category": "CRYPTO",
+    "url": "https://cointelegraph.com/markets/bitcoin-starts-2027-50k-analyst-warns-old-macro-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "matchedNodes": [
+      "CRYPTO_BTC"
+    ],
+    "surpriseScore": 0,
+    "impact": "HIGH"
+  },
+  {
+    "id": "rss_Cointelegraph_937546784",
+    "timestamp": 1798803793000,
+    "title": "Relay halts services as 2027 kicks off with suspected $11M exploit",
+    "source": "Cointelegraph",
+    "category": "CRYPTO",
+    "url": "https://cointelegraph.com/news/relay-protocol-halts-services-zachxbt-11m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "matchedNodes": [],
+    "surpriseScore": -0.66,
+    "impact": "CRITICAL"
+  },
+  {
     "id": "rss_Cointelegraph_463459927",
     "timestamp": 1798740000000,
     "title": "Crypto’s New Year’s resolutions: What industry leaders want to see in 2027",
@@ -12229,45 +12266,6 @@
     "matchedNodes": [
       "ACTOR_HUANG",
       "EQ_QQQ",
-      "CRYPTO_BTC"
-    ],
-    "surpriseScore": 0,
-    "impact": "HIGH"
-  },
-  {
-    "id": "rss_CoinDesk_605665862",
-    "timestamp": 1795437025000,
-    "title": "Bitcoin's losing streak is second-longest ever, and some observers see more downside",
-    "source": "CoinDesk",
-    "category": "CRYPTO",
-    "url": "https://www.coindesk.com/daybook-us/2026/11/23/bitcoin-s-losing-streak-is-second-longest-ever-and-some-observers-see-more-downside",
-    "matchedNodes": [
-      "CRYPTO_BTC"
-    ],
-    "surpriseScore": 0,
-    "impact": "HIGH"
-  },
-  {
-    "id": "rss_CoinDesk_1040560351",
-    "timestamp": 1795436015000,
-    "title": "Ethereum wallets holding $72 billion ETH are under threat of a future quantum attack",
-    "source": "CoinDesk",
-    "category": "CRYPTO",
-    "url": "https://www.coindesk.com/markets/2026/11/23/ethereum-wallets-holding-usd72-billion-eth-are-under-threat-of-a-future-quantum-attack",
-    "matchedNodes": [
-      "CRYPTO_ETH"
-    ],
-    "surpriseScore": 0,
-    "impact": "HIGH"
-  },
-  {
-    "id": "rss_CoinDesk_1814771507",
-    "timestamp": 1795434669000,
-    "title": "Bitcoin rebounds from 2-year low as Wall Street futures recover",
-    "source": "CoinDesk",
-    "category": "CRYPTO",
-    "url": "https://www.coindesk.com/markets/2026/11/23/bitcoin-rebounds-from-2-year-low-as-wall-street-futures-recover",
-    "matchedNodes": [
       "CRYPTO_BTC"
     ],
     "surpriseScore": 0,
