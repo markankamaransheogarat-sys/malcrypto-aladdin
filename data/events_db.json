@@ -1,5 +1,51 @@
 [
   {
+    "id": "rss_Cointelegraph_345667737",
+    "timestamp": 1798823619000,
+    "title": "Where crypto’s biggest predictions went wrong in 2026",
+    "source": "Cointelegraph",
+    "category": "CRYPTO",
+    "url": "https://cointelegraph.com/magazine/where-cryptos-biggest-predictions-went-wrong-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "matchedNodes": [],
+    "surpriseScore": 0,
+    "impact": "MEDIUM"
+  },
+  {
+    "id": "rss_Cointelegraph_2060609145",
+    "timestamp": 1798820053000,
+    "title": "Bitcoin mining difficulty posts first annual decline as AI reshapes the industry",
+    "source": "Cointelegraph",
+    "category": "CRYPTO",
+    "url": "https://cointelegraph.com/magazine/bitcoin-mining-difficulty-posts-first-annual-decline-ai-reshapes-industry?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "matchedNodes": [
+      "CRYPTO_BTC"
+    ],
+    "surpriseScore": 0,
+    "impact": "HIGH"
+  },
+  {
+    "id": "rss_CoinDesk_53106590",
+    "timestamp": 1798819996000,
+    "title": "If Senate Banking Committee returns to crypto gatekeeping, here's who the industry faces",
+    "source": "CoinDesk",
+    "category": "CRYPTO",
+    "url": "https://www.coindesk.com/policy/2027/01/01/if-senate-banking-committee-returns-to-crypto-gatekeeping-here-s-who-the-industry-faces",
+    "matchedNodes": [],
+    "surpriseScore": -0.63,
+    "impact": "CRITICAL"
+  },
+  {
+    "id": "rss_CoinDesk_1524042225",
+    "timestamp": 1798818413000,
+    "title": "10 outrageous forecasts for 2027",
+    "source": "CoinDesk",
+    "category": "CRYPTO",
+    "url": "https://www.coindesk.com/opinion/2027/01/01/10-outrageous-forecasts-for-2027",
+    "matchedNodes": [],
+    "surpriseScore": 0,
+    "impact": "MEDIUM"
+  },
+  {
     "id": "rss_Cointelegraph_1332719597",
     "timestamp": 1798810383000,
     "title": "US Bitcoin ETFs post first annual net outflows as investors pull $7.3B",
@@ -12215,58 +12261,6 @@
     "url": "https://www.coindesk.com/business/2026/11/23/fidelity-investments-strive-etoro-join-okx-ice-tokenized-securities-venue",
     "matchedNodes": [
       "PROTO_OKX"
-    ],
-    "surpriseScore": 0,
-    "impact": "HIGH"
-  },
-  {
-    "id": "rss_Cointelegraph_2088856477",
-    "timestamp": 1795441456000,
-    "title": "Trump-linked American Bitcoin secures $150M credit line from FalconX",
-    "source": "Cointelegraph",
-    "category": "CRYPTO",
-    "url": "https://cointelegraph.com/news/trumps-american-bitcoin-rises-150m-credit-falconx?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "matchedNodes": [
-      "CRYPTO_BTC"
-    ],
-    "surpriseScore": 0,
-    "impact": "HIGH"
-  },
-  {
-    "id": "rss_Cointelegraph_1687305892",
-    "timestamp": 1795440661000,
-    "title": "Strategy buys 457 Bitcoin, spends $212M on preferred share buybacks",
-    "source": "Cointelegraph",
-    "category": "CRYPTO",
-    "url": "https://cointelegraph.com/news/strategy-buy-457-bitcoin-btc-treasury-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "matchedNodes": [
-      "CRYPTO_BTC"
-    ],
-    "surpriseScore": 0,
-    "impact": "HIGH"
-  },
-  {
-    "id": "rss_Cointelegraph_68286022",
-    "timestamp": 1795440600000,
-    "title": "AI agents are using credit cards. Where does that leave crypto?",
-    "source": "Cointelegraph",
-    "category": "CRYPTO",
-    "url": "https://cointelegraph.com/magazine/ai-agents-are-using-credit-cards-where-does-that-leave-crypto?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "matchedNodes": [],
-    "surpriseScore": 0,
-    "impact": "MEDIUM"
-  },
-  {
-    "id": "rss_CoinDesk_1167443958",
-    "timestamp": 1795438880000,
-    "title": "Live updates: Bitcoin climbs only modestly as Nasdaq soars 6% on Huang return",
-    "source": "CoinDesk",
-    "category": "CRYPTO",
-    "url": "https://www.coindesk.com/tech/2026/11/23/live-news-wall-street-rebounds-as-dollar-index-hits-highest-since-march-2025",
-    "matchedNodes": [
-      "ACTOR_HUANG",
-      "EQ_QQQ",
-      "CRYPTO_BTC"
     ],
     "surpriseScore": 0,
     "impact": "HIGH"
