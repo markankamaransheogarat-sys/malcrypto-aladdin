@@ -1,5 +1,38 @@
 [
   {
+    "id": "rss_CoinDesk_1047196114",
+    "timestamp": 1798905883000,
+    "title": "Iran’s largest crypto exchange paused withdrawals as U.S. and Israel launched airstrikes",
+    "source": "CoinDesk",
+    "category": "CRYPTO",
+    "url": "https://www.coindesk.com/business/2027/01/02/iran-s-largest-crypto-exchange-freezes-withdrawals-just-as-users-may-need-them-most",
+    "matchedNodes": [],
+    "surpriseScore": 0,
+    "impact": "MEDIUM"
+  },
+  {
+    "id": "rss_CoinDesk_1521853512",
+    "timestamp": 1798897663000,
+    "title": "Oil surges 10% in weekend trading as U.S., Israel attack Iran",
+    "source": "CoinDesk",
+    "category": "CRYPTO",
+    "url": "https://www.coindesk.com/markets/2027/01/02/oil-surges-10-in-weekend-trading-on-hyperliquid-as-u-s-israel-attack-iran",
+    "matchedNodes": [],
+    "surpriseScore": 0.58,
+    "impact": "CRITICAL"
+  },
+  {
+    "id": "rss_Cointelegraph_359576797",
+    "timestamp": 1798897080000,
+    "title": "Washington judge holds Kalshi in contempt, levies fines for breaching betting injunction",
+    "source": "Cointelegraph",
+    "category": "CRYPTO",
+    "url": "https://cointelegraph.com/news/washington-judge-holds-kalshi-in-contempt-levies-fines-for-breaching-betting-injunction?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "matchedNodes": [],
+    "surpriseScore": 0,
+    "impact": "MEDIUM"
+  },
+  {
     "id": "rss_Cointelegraph_948089355",
     "timestamp": 1798879860000,
     "title": "December crypto hack losses fall 25% to $206M, PeckShield says",
@@ -12218,46 +12251,5 @@
     ],
     "surpriseScore": -0.66,
     "impact": "CRITICAL"
-  },
-  {
-    "id": "rss_CoinDesk_248660021",
-    "timestamp": 1795446152000,
-    "title": "Eric Trump-backed American Bitcoin secures $150 million loan against its bitcoin",
-    "source": "CoinDesk",
-    "category": "CRYPTO",
-    "url": "https://www.coindesk.com/business/2026/11/23/eric-trump-backed-american-bitcoin-secures-usd150-million-loan-against-its-bitcoin",
-    "matchedNodes": [
-      "CRYPTO_BTC"
-    ],
-    "surpriseScore": 0,
-    "impact": "HIGH"
-  },
-  {
-    "id": "rss_Cointelegraph_2125738763",
-    "timestamp": 1795445220000,
-    "title": "Nvidia reinstates Jensen Huang as CEO amid ongoing intelligence probe",
-    "source": "Cointelegraph",
-    "category": "CRYPTO",
-    "url": "https://cointelegraph.com/news/nvidia-reinstates-jensen-huang-ceo-intelligence-probe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "matchedNodes": [
-      "ACTOR_HUANG",
-      "EQ_NVDA"
-    ],
-    "surpriseScore": 0,
-    "impact": "HIGH"
-  },
-  {
-    "id": "rss_CoinDesk_429748339",
-    "timestamp": 1795444998000,
-    "title": "Bitcoin's 5-year return is nearly zero, great narratives are fading and what's left is the Fed",
-    "source": "CoinDesk",
-    "category": "CRYPTO",
-    "url": "https://www.coindesk.com/opinion/2026/11/23/bitcoin-s-5-year-return-is-nearly-zero-great-narratives-are-fading-and-what-s-left-is-the-fed",
-    "matchedNodes": [
-      "ACTOR_POWELL",
-      "CRYPTO_BTC"
-    ],
-    "surpriseScore": 0,
-    "impact": "HIGH"
   }
 ]
